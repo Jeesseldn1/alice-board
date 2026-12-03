@@ -1,0 +1,48 @@
+# Everand page 41 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Troisième principe et monde vivant
+Selon le troisième principe, les êtres vivants sont des structures dissi-
+patives complexes qui s'auto-organisent pour capter un maximum d'én-
+ergie, à commencer par l'énergie chimique provenant des aliments.
+Puisque les structures dissipatives sont imbriquées, ils font partie de
+structures plus vastes, des espèces, qui se comportent aussi comme des
+convertisseurs.
+Une espèce maximise sa capture d'énergie de deux façons. D'une part
+en multipliant le nombre des individus par la reproduction, d'autre part
+en optimisant la captation d'énergie de ces individus par l'évolution.
+L'évolution nécessite le cycle de naissance et de mort qui caractérise les
+êtres vivants. Sans la mort comme corollaire indispensable de l'évolution,
+la surdensité de population imposerait rapidement la loi des rendements
+décroissants* au processus de maximisation.
+Avec l'évolution, l'espèce en tant que structure dissipative peut se com-
+plexifier et son évolution devient moins prévisible. Elle réduit son en-
+tropie en l'exportant pour partie vers son environnement. La complexité
+croissante permet à l'énergie d'explorer une plus grande diversité de
+chemins possibles, comme en témoigne la représentation de l'évolution
+sous la forme de l'arbre du vivant.
+
+----- RIGHT COLUMN -----
+;
+CP ma viseme ns ! /
+
+En intégrant le cycle de naissance et de mort, le principe d'auto-
+organisation a donné lieu au phénomène d'homéostasie, où plusieurs
+
+Eucarya
+
+réactions entrent en jeu et dont les effets se compensent pour maintenir
+un équilibre dynamique. En d'autres termes, l'homéostasie est la capacité
+de l'organisme à maintenir une relative constance de son milieu interne
+en réaction à des perturbations externes.
+
+l'homéostasie apparaît avec la complexité. Il s'agit d'une auto-
+organisation orientée vers l'augmentation de la durée (pour intégrer
+davantage d'énergie dans le temps), plutôt qu'une augmentation de la
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: tree of life (phylogenetic tree)
+Text inside: Bactéries | Chloroflexi Bacteroidetes Gemmatimonadetes Verrucomicrobia Thermotogae WS6 Firmicutes Chlorobi Acidobacteria Actinobacteria TM7 Cyanobacteria chloroplast Proteobacteria mitochondria OP11 BRC1 | l'origine | Archaea | Crenarchaeota Euryarchaeota | Eucarya | Fungi Animals Choanoflagellates Red Algae Plants Stramenopiles Alveolates Acanthamoebae Euglenozoa Heterolobosea BOL3 BAQ1 Diplomonads Trichomonads | legend (tiny, partly illegible): ... Changement de séquence | Ordre de ramification non résolu
+Caption: (none)
+Sentence before: La complexité croissante permet à l'énergie d'explorer une plus grande diversité de chemins possibles, comme en témoigne la représentation de l'évolution sous la forme de l'arbre du vivant.
+Sentence after: En intégrant le cycle de naissance et de mort, le principe d'auto-organisation a donné lieu au phénomène d'homéostasie ...

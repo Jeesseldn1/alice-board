@@ -1,0 +1,65 @@
+# Everand page 151 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+15. Spéculation
+Spéculation : « Opération consistant à acheter un bien en vue de réaliser un
+bénéfice lors de sa revente ultérieure. »
+Le mot spéculation s'est tellement chargé d'une connotation négative
+qu'il est désormais employé aussi pour désigner une « construction ab-
+straite, commentaire arbitraire et invérifiable », synonyme de suppu-
+tation.
+La spéculation peut désigner l'investissement tout comme la manipu-
+lation remplace parfois la persuasion : seule l'intention permet de les dis-
+tinguer. L'investissement est censé viser un bénéfice à long terme tandis
+que la spéculation serait essentiellement à courte vue et prédatrice.
+Si la préférence temporelle se définit comme la différence perçue entre
+la valeur présente et la valeur future d'un bien ou d'un service, il n'existe
+pas de seuil de préférence temporelle qui permettrait de distinguer un
+investisseur d'un spéculateur.
+Les spéculateurs sont en fait des investisseurs comme les autres, qui
+utilisent les informations dont ils disposent pour parier sur un déroule-
+ment futur. Par exemple, si vous avez étudié le fonctionnement des
+monnaies fiat traditionnelles, vous avez constaté que leur masse circu-
+lante augmente considérablement année après année.
+
+----- RIGHT COLUMN -----
+Evolution du bilan de ta BCE
+9020020
+
+#c0000œ
+7050 000
+8.200.000
+8000000
+4000000
+
+1000000
+
+æc0s 2207 2008 2000 200 205 202 2013 2064 205 7016 7077 208 70K 2000 20m 2082 20m
+
+Vous pouvez donc parier qu'elles vont se déprécier au fil du temps et
+miser plutôt sur un actif qui, lui, va s'apprécier à cause de sa rareté com-
+binée à une utilité. La spéculation consiste à discerner ce qui sera utile
+avec un horizon temporel plus ou moins lointain, qui dépend du spécu-
+lateur.
+
+Les économistes orthodoxes distinguent la dette publique et la dette
+privée en prétendant que l'État a une durée de vie infinie (garantie par
+les institutions publiques) alors que ménages et entreprises ont une
+durée de vie finie. Le Trésor public peut donc constamment refinancer la
+dette publique, ce qu'on appelle en langage parlé « rouler la dette ».
+Mais cette hypothèse est discutable car de nombreux cas de faillite d'État
+ont démontré que la valeur d'une monnaie-promesse nationale peut
+tomber à zéro. Entre autres, dans l'Allemagne de la république de
+Weimar en 1923, en Amérique latine (notamment Argentine, Bolivie,
+Brésil et Chili) dans les années 70 et 80, au Zimbabwe en 2008.
+
+En réalité, lorsque la dette d'une banque centrale dépasse le seuil au-
+delà duquel son remboursement est très improbable, elle devient une
+fiction. Une fiction qu'il faut entretenir et qui ne doit être examinée que
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: line chart 2006-2023 (ECB balance sheet)
+Text inside: Évolution du bilan de la BCE | Bilan, en millions d'euros (vertical axis) | 0 .. 9.000.000 | 2006 2007 ... 2023
+Caption: (none)
+Sentence before: Par exemple, si vous avez étudié le fonctionnement des monnaies fiat traditionnelles, vous avez constaté que leur masse circulante augmente considérablement année après année.
+Sentence after: Vous pouvez donc parier qu'elles vont se déprécier au fil du temps et miser plutôt sur un actif qui, lui, va s'apprécier à cause de sa rareté combinée à une utilité.

@@ -1,0 +1,58 @@
+# Everand page 212 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+par l'expérience. Le lanceur d'alerte pratique une politique de vérité mo-
+tivée par une éthique, s'en tenir à la « force du vrai », le vrai étant défini
+comme ce qui résiste à l'épreuve de l'expérience réelle.
+
+Selon Michel Foucault, les parrèsiastes (comme Platon) entreprennent
+de dire le vrai à un prix indéterminé, qui peut aller jusqu'à leur propre
+mort. En tout cas, une simple contestation de la doxa ou du résultat
+d'une « pensée de groupe », est rarement récompensée.
+
+Yuval Harari remarque que la religion répond au besoin d'ordre, alors
+que la science vise davantage le pouvoir (pouvoir de guérir, pouvoir de
+voyager, etc.). Mais on peut aussi énoncer l'inverse. La religion vise le
+pouvoir sur les gens quand la science procure un pouvoir aux gens sur
+leur environnement, même si ces pouvoirs se rejoignent. La science
+répond aussi au besoin d'ordre par l'explication des phénomènes na-
+turels. Elle est une méthode pour réduire l'entropie de l'humanité,
+permettant ainsi de réduire l'incertitude de l'humanité sur l'évolution de
+son environnement observable.
+
+Dans les sciences dites expérimentales, la connaissance se fait ou se dé-
+fait par l'expérimentation alors que dans les mathématiques, elle se con-
+struit sur des axiomes, notamment les axiomes de Peano pour l'arith-
+métique et les axiomes d'Euclide pour la géométrie.
+
+Les deux fameux théorèmes de Gôdel sont parfois invoqués, à tort, pour
+contester la science. Le premier théorème d'incomplétude de Gôdel
+énonce qu'un système d'axiomes ne peut pas être à la fois complet (si
+quelque chose est vrai, c'est démontrable) et cohérent (on ne peut pas
+démontrer une chose et son contraire).
+
+Le second théorème d'incomplétude de Gôdel nous dit que la cohérence
+d'un système d'axiomes ne peut pas être démontrée en restant à l'in-
+térieur du système, en écho à la seconde loi de la thermodynamique.
+
+----- RIGHT COLUMN -----
+En d'autres termes, on ne peut réduire la connaissance mathématique à
+un ensemble fini d'axiomes. De même, on ne peut pas démontrer que
+les mathématiques ne sont pas contradictoires.
+
+Tout comme la connaissance du monde réel est suspendue à l'ex-
+périence, elle peut donc aussi contenir, en mathématiques, une part
+d'incertitude sur ce qui est démontrable ou une part d’incohérence sur
+ce qui est démontré.
+
+Il est un domaine que la science, en tant que méthode, a du mal à ex-
+plorer, c'est celui du vide, bien plus élusif que le réel (ce que nous
+percevons). Si l'énergie est tout et partout, le vide est simplement l'ab-
+sence d'énergie, au sens probabiliste plutôt que déterministe. Le vide,
+c'est la quasi-certitude de l'absence d'énergie.
+
+Une autre façon de « voir le vide » scientifiquement, c'est de le penser
+comme résultant de la coexistence ou de la collision entre particule et
+antiparticule (la collision entre un électron et un positron résulte dans la
+disparition des deux particules avec émission de lumière), matière et
+antimatière, entre énergie visible et énergie noire.

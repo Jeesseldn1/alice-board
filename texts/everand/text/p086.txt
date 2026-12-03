@@ -1,0 +1,65 @@
+# Everand page 86 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+considérablement sa valeur et équivaut à une création de richesse. On
+attendra d'une monnaie qu'elle soit facilement et instantanément trans-
+férable - contrairement à l'eau - et qu'elle ait à peu près la même valeur
+à deux endroits différents.
+
+Idéalement, pour éviter des perturbations dans la formation des prix,
+l'offre de monnaie ne devrait pas être impactée par une demande non
+monétaire. L'or possède une utilité industrielle comme la plupart des
+métaux, mais sa rareté relative implique que son offre reste inélastique
+face à une hausse de la demande qui pourrait être affectée par cette
+utilité.
+
+Bitcoin est encore mieux armé pour faire face au problème de l'utilité
+non monétaire, grâce à son offre limitée et fixe. Même si la demande
+augmente, l'offre reste inélastique grâce aux ajustements périodiques
+de la difficulté tous les 2016 blocs, qui permettent de limiter la produc-
+tion à un niveau maximum prédéfini.
+
+Bitcoin et énergie
+Le protocole Bitcoin incite les mineurs à réaliser un arbitrage géo-
+graphique permanent pour obtenir l'électricité la moins chère. En raison
+des imperfections du marché de l'électricité, même s'il peut y avoir des
+exceptions, dans la plupart des cas, l'électricité la moins chère provient
+d'excédents de production.
+Contrairement aux énergies renouvelables, les énergies à base de stock,
+uranium ou fossiles, sont dites pilotables en ce qu’elles ne génèrent pas
+de surplus. Quand la demande baisse, il est toujours possible de dimin-
+uer la production en conservant le stock plutôt que de le brûler à perte
+ou avec un manque à gagner.
+Les énergies renouvelables, quant à elles, sont intermittentes et ne
+
+----- RIGHT COLUMN -----
+peuvent pas s'ajuster en permanence à une demande elle aussi fluc-
+tuante. L'électricité étant difficile à stocker ou à transporter sur de
+grandes distances, il existe donc des surplus spécifiques aux renouve-
+lables.
+
+Comparé à une production électrique mondiale de plus de 27 000 TWh
+par an en 2021”, Bitcoin utilise environ 140 TWh?. Autrement dit, si la pro-
+duction d'électricité ne générait que 1 % de surplus, ce qui est une hy-
+pothèse très basse, Bitcoin n'en monétiserait aujourd'hui que la moitié.
+
+Bitcoin et dollar
+
+Si l'on compare les capacités des États à s'endetter, on remarque que les
+États-Unis jouissent d'une position privilégiée du fait qu'ils possèdent la
+monnaie de réserve utilisée par de nombreuses banques centrales dans
+le monde, ce qui leur permet de s'endetter davantage que les autres
+pays avancés. L'Union européenne, pour sa part, n'a jamais réussi à im-
+poser l'euro comme monnaie de réserve internationale. Se « dédollariser
+» grâce à Bitcoin, comme le Salvador qui a adopté Bitcoin comme mon-
+naie officielle complémentaire au dollar américain depuis septembre
+2021, est donc une option que l'Europe pourrait considérer pour regag-
+
+ner sa souveraineté. Encore faudrait-il que la souveraineté soit enfin
+reconnue comme un enjeu politique par les partis. Sans cela, elle sera de
+plus en plus vassalisée économiquement, technologiquement et mili-
+tairement par les États-Unis.
+
+Bitcoin et histoire
+Si l'histoire est écrite par les vainqueurs, les banquiers centraux aspirent
+à influencer l'histoire de la monnaie. En 2014, j'ai été invité à faire une

@@ -1,0 +1,75 @@
+# Everand page 236 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+La connaissance de la présence d'un animal sur la voie ferrée est une
+information qui réduit l'entropie de l'observateur car elle lui permet de
+
+prédire que le train sera en retard. A contrario, si la présence de l'animal
+n'est pas détectée, l'ignorance génère une augmentation de l'entropie
+
+pour l'observateur.
+
+Le sens d'une responsabilité est la seule chose qui semblerait distinguer
+un humain d'un algorithme. Un algorithme ne se sent pas naturellement
+solidaire d'un autre algorithme et encore moins d’un humain. Les hu-
+mains ont ce sens inné ou acquis mais pas tous, loin de là, ce qui rend la
+distinction entre humain et intelligence artificielle hasardeuse. De plus,
+un protocole informatique, notamment pour un réseau de pair à pair
+comme Bitcoin, peut mettre en place une forme de coopération entre
+
+les machines. On peut dire que les humains ont une capacité naturelle à
+faire société qui doit encore être appréhendée par les machines, mais
+gageons que c'est à leur portée.
+
+L'intelligence n'est pas non plus un critère pour distinguer l'humain à
+
+mesure que l'IA progresse. Les capacités d'apprentissage et donc d'adap-
+tation de la machine ont dépassé celles des humains.
+
+L'agilité, la capacité à pivoter d'une spécialisation à une autre reste un
+atout des humains, peut être difficilement transposable à la machine qui
+ne peut se reprogrammer sans changer d'usage et de nature.
+
+Dans ses Adages, Érasme nous parle de libre arbitre, un autre caractère
+supposément distinctif de l'humain. Érasme y critique le protestantisme
+de Luther au motif que le déni du libre arbitre compromet l'éthique. Il
+
+n'y aurait pas d'éthique sans responsabilité, et pas de responsabilité sans
+libre arbitre.
+
+Dans son essai sur le pouvoir des automates L'homme sans politique,
+Frédéric Spinhirny compare l'approche politique avec l'approche
+
+----- RIGHT COLUMN -----
+pragmatique du solutionnisme. En matière de santé publique, les algo-
+rithmes optimisent les traitements sur des critères qui ne sont pas forcé-
+ment alignés avec la politique de santé voulue par les décideurs.
+
+La condition humaine ne se distingue vraiment de la condition dite « ani-
+male » que par la complexité et l'étendue de nos capacités, qui nous im-
+pose la recherche de l'excellence. La complexité est elle-même une con-
+séquence du troisième principe qui énonce que les structures dissi-
+patives, en commençant par les particules élémentaires, s'auto-
+organisent en formant de nouvelles structures toujours plus complexes.
+Ce que nous appelons culture est l'émanation spectaculaire de cette
+complexité. La culture réduit l'entropie de l'espèce par la transmission
+des connaissances d'une génération aux suivantes. L'évolution culturelle
+décuple l'effet des capacités cognitives augmentées par l'évolution bi-
+ologique.
+
+Selon le compositeur Edgar Varèse (1883-1965) cité par John Welford : «
+Un artiste n'est jamais en avance sur son temps mais la plupart des gens sont
+en retard sur le leur. »
+
+Pour l'anthropologue David Graeber, « renoncer au narratif de l'innocence
+primordiale ne signifie pas abandonner les rêves d'émancipation de l'hu-
+manité, c'est-à-dire d'une société où personne ne peut se prévaloir de sa for-
+tune pour asservir les autres ou pour dire que leurs vies et leurs besoins ne
+comptent pas ».
+
+Les guerres, souvent qualifiées d'inhumaines alors qu'elles sont les mar-
+queurs récurrents de l'histoire, apparaissent comme un phénomène
+d'expansion-contraction des sociétés humaines, typique du comporte-
+ment de l'énergie. L'énergie « yang » s'exprime par l'esprit de conquête
+mais se sacrifie ainsi pour le yin, l'esprit de coopération qui émerge de la
+nécessité d’une reconstruction après les destructions.

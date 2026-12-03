@@ -1,0 +1,73 @@
+# Everand page 83 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+C'est pourquoi la preuve de travail doit porter sur un calcul qui n’a
+d'autre utilisation que la sécurité du réseau Bitcoin. Ceux qui n'ont pas
+compris ce point fondamental, regrettent que le calcul n'ait pas une
+application qui serait utile à leurs yeux, par exemple le calcul de grands
+nombres premiers utilisables par les cryptographes.
+
+En effet, si le calcul pouvait générer des revenus directs et non plus
+seulement les revenus indirects liés à la sécurité de Bitcoin, alors les
+mineurs pourraient entrer en concurrence avec d'autres usages indus-
+triels de l'électricité. On perdrait donc partiellement cette qualité env-
+
+ironnementale du minage de Bitcoin, à savoir la collecte des surplus
+d'énergie.
+
+Actuellement, seules des distorsions du marché de l'énergie, comme l'ac-
+cès à une énergie fossile subventionnée, justifieraient que certains
+mineurs utilisent autre chose que des surplus. L'intérêt de cette collecte
+
+se trouve dans le signal envoyé aux industriels utilisant de l'énergie élec-
+trique. En effet, lorsque des mineurs de Bitcoin s'installent quelque part,
+ils indiquent une source de surplus d'électricité.
+
+Un équilibre peut donc être trouvé entre la production de monnaie et la
+
+fabrication de biens ou de services. Voici comment. La mondialisation a
+démarré dans les années 70 afin de trouver de la main d'œuvre meilleure
+marché qui compenserait le renchérissement du pétrole. Le travail hu-
+main étant massivement remplacé par celui des robots, la production
+industrielle est aujourd'hui intrinsèquement liée à celle de l'électricité.
+Comme l'électricité est plus difficilement transportable que les usines de
+production automatisée, ce sont les usines qui se déplacent vers les cen-
+trales électriques.
+
+En vendant une partie de leur électricité aux mineurs de Bitcoin, les pro-
+ducteurs d'électricité signalent aux industriels qu'ils peuvent fournir de
+
+----- RIGHT COLUMN -----
+l'électricité bon marché et ces derniers ne tarderont pas à prendre le re-
+lais des mineurs. Puisque les mineurs installent leurs équipements dans
+des conteneurs, ils ont tôt fait de déménager vers des contrées où la de-
+mande industrielle ne s'est pas encore manifestée. Et le processus peut
+se répéter pour une prochaine centrale en situation de surplus d'énergie
+renouvelable.
+
+L'économiste allemand Guido Hülsmann explique ainsi l'arbitrage entre
+production industrielle et minage d'une monnaie-marchandise :
+
+« Comme dans toute industrie, les mineurs-créateurs de monnaie vont pou-
+voir investir et augmenter leur capacité de production, si et seulement si leur
+retour sur investissement est au moins égal à ce qu'ils auraient pu obtenir
+dans d'autres domaines ou industries. »
+
+La fusion nucléaire pourrait véritablement changer la donne en pro-
+duisant des surplus abondants. Cela provoquerait soit une dévaluation
+du coût d'émission des bitcoins, soit une augmentation de la difficulté du
+minage. Bitcoin serait donc affecté mais sans doute pas plus que tous les
+autres secteurs de l'économie pour lesquels cette perspective d'énergie
+surabondante est vertigineuse.
+
+La fusion sera au point de rentabilité quand le fameux seuil d'ignition
+sera atteint, c'est-à-dire quand l'énergie libérée par les atomes d'hy-
+drogène (comme dans une étoile) sera supérieure à l'énergie d'activation
+qui leur est apportée (par des lasers ou par confinement magnétique).
+l'utilité industrielle, comme celle d’une marchandise ou d’une matière
+première, est-elle un avantage ou un inconvénient pour un système
+monétaire ?
+
+L'eau a une utilité industrielle si grande qu’elle la rend impropre à être
+utilisée comme monnaie. Le fait de la mettre en bouteille puis la dé-
+placer d'une rivière (où elle est abondante) à un désert accroît

@@ -1,0 +1,56 @@
+# Everand page 149 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+de transactions que les précédentes, parfois surchargées.
+
+En réalité, la quantité globale de monnaie à preuve d'enjeu, sans con-
+trepartie énergétique, ne peut pas prétendre à la rareté qui suppose la
+représentation d'une énergie par une preuve de travail.
+
+La rareté des monnaies à preuve de travail est directement liée à leur
+contrepartie énergétique, de sorte qu'un bitcoin (la puissance de calcul
+du réseau Bitcoin est d'environ 500 EH/s environ au moment où j'écris
+ces lignes) est beaucoup plus rare qu'un litecoin (750 TH/s au même mo-
+ment). Plus précisément, en faisant l'hypothèse simplificatrice que la
+puissance de calcul du réseau Litecoin est fondée sur des circuits
+(Antminer L7) utilisant 361 000 Joules par TH, on peut estimer la puis-
+sance de calcul du réseau Litecoin est de 750 x 361000 ]/s = 270 MW.
+
+De même, en faisant l'hypothèse que la puissance de calcul de Bitcoin
+est fondée sur des circuits (Antminer S19 XP) avec une efficacité énergé-
+tique de 21.50 J/TH, on estime la puissance de calcul du réseau Bitcoin
+autour de 500 x 21.50 Mj/s = 10,750 GW.
+
+Avec ces hypothèses, la puissance de calcul du réseau Bitcoin serait donc
+40 fois supérieure à celle de Litecoin. Autrement dit, le réseau Bitcoin est
+40 fois plus rare, selon notre définition énergétique de la rareté, que le
+réseau Litecoin. Sachant que la valeur cumulée des bitcoins est 200 fois
+plus élevée que celle des litecoins, on peut en tirer 2 conclusions.
+Premièrement, la dimension énergétique du réseau Bitcoin ne suffit pas
+à expliquer cet écart, sa dimension sociale (taille de l'écosystème, nom-
+bre de relais indépendants, etc.) doit être prise en compte également
+pour le comparer à d'autres systèmes.
+
+Deuxièmement, il semble beaucoup plus profitable de cloner le réseau
+Bitcoin ou de miner sur le réseau Bitcoin que sur le réseau Litecoin si un
+coût 40 fois supérieur crée une valeur 200 fois supérieure. Bien entendu,
+
+----- RIGHT COLUMN -----
+cette incitation apparente est questionnable par la théorie de jeux mais
+elle pose de manière évidente l'avantage de Bitcoin sur tout autre
+réseau fonctionnant avec la preuve de travail.
+
+Pour être complet sur cette question épineuse, reconnaissons que la
+dimension sociale de ces réseaux, au-delà de leur dimension énergé-
+tique, est difficile à mesurer. Seuls Bitcoin et, dans une bien moindre
+mesure, Ethereum ont acquis le statut de réseau social planétaire, en
+complément de leur infrastructure de réseau physique. La plupart des
+autres cryptomonnaies vivotent grâce aux efforts marketing et aux ma-
+nipulations de prix de leurs fondateurs.
+
+En combinant sa rareté, telle que définie en termes thermodynamiques,
+son adoption et son immutabilité, Bitcoin se distingue des autres sys-
+tèmes monétaires. Les autres réseaux PoW (preuve d'énergie) peinent à
+s'en rapprocher et les réseaux PoS (preuve d'enjeu), reproductibles à l'in-
+fini car dépourvus d'infrastructures de minage, ne peuvent prétendre à
+la rareté.

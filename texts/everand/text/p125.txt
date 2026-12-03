@@ -1,0 +1,74 @@
+# Everand page 125 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+modifier ce comportement de son propre chef. Cette propriété est
+
+essentielle pour une infrastructure de paiement mondiale comme le
+réseau Bitcoin. En effet, dans une société numérisée, le contrôle des
+moyens de paiement permet une surveillance accrue qui peut se trans-
+former en censure dès lors que ce contrôle tombe dans les mains d'un
+gouvernement autoritaire.
+
+Concernant les coûts, le gisement des économies potentielles permises
+par le réseau Bitcoin sur les frais de paiement est gigantesque, de l'ordre
+de 1 000 milliards par an pour les entreprises et les particuliers’*.
+
+En effet, selon une étude récente du BCG, les réseaux de paiement cen-
+tralisés traditionnels collectent dans le monde environ 1 000 milliards de
+commissions chaque année contre 200 millions pour le réseau Bitcoin
+(5000 fois moins !).
+
+On peut objecter que si le nombre de transactions Bitcoin augmente
+pour atteindre le niveau des moyens de paiement traditionnels, soit
+plusieurs dizaines de milliers de transactions par secondes grâce au
+protocole Lightning”, il faudra rajouter le coût des intérêts. Cependant,
+les banques collectent par ailleurs 1000 milliards par an environ d'in-
+térêts sur les paiements (cf. même étude du cabinet BCG).
+
+Même si les intermédiaires du réseau Lightning (ceux qui ouvrent des
+canaux de paiement en bitcoin) prélèvent des frais de liquidité, ces frais
+n'ont aucune raison d'atteindre et encore moins dépasser ce niveau ver-
+
+tigineux.
+
+Un jeton de monnaie-promesse peut aussi représenter une action d’une
+société ou une part de la propriété d'un bien. Son émission doit alors
+être assortie d'un contrat ou cadre juridique liant le jeton à une action
+ou un titre de propriété. Ce lien juridique doit s'appuyer sur une entité
+
+juridique qui devient alors un point de contrôle centralisé.
+
+----- RIGHT COLUMN -----
+La décentralisation de Bitcoin provient du fait que sa valeur, comme
+celle d'une monnaie métallique, s'affranchit du besoin de ce lien ju-
+ridique.
+
+La décentralisation permet de réduire les privilèges économiques des in-
+termédiaires financiers traditionnels. Elle permet en effet de s'affranchir
+des passages obligés. En effet, chacun peut participer directement au
+réseau en émettant des transactions et en conservant soi-même ses bit-
+coins, et peut choisir de recourir ou non à un intermédiaire pour ces ser-
+vices de conservation et de paiement.
+
+La décentralisation favorise aussi la responsabilité plutôt que le transfert
+des risques, car si un intermédiaire doit convaincre ses clients de la
+valeur ajoutée par ses services, il ne peut plus leur imposer sans discus-
+sion des contrats d'utilisation léonins. Tout transfert de responsabilité
+doit désormais être justifié.
+
+Enfin, la décentralisation facilite l'accès à la création monétaire puisque
+chacun peut participer au minage, soit directement soit via une coopéra-
+tive de minage’®. L'accès discrétionnaire au crédit, en pratique réservé
+aux plus riches, n'est plus la seule façon de bénéficier d’une création
+monétaire.
+
+Avec une monnaie centralisée, un lien juridique est établi entre le jeton
+et l'énergie sous-jacente. L'entité portant ce contrat peut être l'État ou
+une société privée (actions comme monnaie-promesse).
+
+Pour une monnaie décentralisée comme Bitcoin, en l'absence d'une
+entité juridique identifiant clairement un émetteur, ce lien ne peut être
+que physique sous la forme d'une preuve de travail.
+
+Un monopole de la monnaie ?
+En distribuant la création monétaire prioritairement aux banques et aux

@@ -1,0 +1,89 @@
+# Everand page 95 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+monétaire ne coûte rien aux banquiers, qui peuvent engranger des
+promesses de remboursement en prélevant au passage toutes sortes de
+frais et intérêts. Ils peuvent aussi attribuer les prêts en toute discrétion
+de préférence à ceux qui détiennent déjà un patrimoine et qui devi-
+ennent ainsi leurs obligés.
+
+Enfin et surtout, ils peuvent acquérir des actifs, soit directement en se
+prêtant à eux-mêmes, soit indirectement en prêtant à leurs obligés
+avant que les prix de ces actifs n'augmentent sous l'effet de l'inflation
+monétaire.
+
+L'augmentation progressive des prix remplace petit à petit la propriété
+des biens par leur usage, au profit de groupes qui dispensent ces ser-
+vices. Le développement de la location s'étend à presque tous les
+secteurs.
+
+La génération née après 1980, les « millenials », ne peut déjà pratique-
+ment plus posséder son logement, condamnée à payer des loyers
+jusqu'à ce qu'elle hérite, dans le meilleur des cas. L'inflation des prix de
+l'immobilier est directement liée à la création monétaire issue des crédits
+qui dilue la valeur de la monnaie, et à l'augmentation de la population,
+qui accroît la demande de logement, par la natalité dans les pays émer-
+gents et par l'immigration dans les pays développés.
+
+Mais ce processus d'augmentation des prix de l'immobilier peut se
+généraliser à l'ensemble des biens pour les rendre plus facilement acces-
+sibles par la location que par l'achat. Dans ce cas, les prêteurs (qui
+permettent aux bailleurs d'acheter) et les bailleurs s'enrichissent au
+détriment des autres acteurs économiques.
+
+----- RIGHT COLUMN -----
+Dévaluation monétaire contre inflation « officielle »
+
++400%
+
+Inflation monétaire
+
+L'ampleur réelle de la
+dévaluaton du dollar
+
++363% depuis 2000
+
+RIVER
+
++300%
+
++200%
+
+Inflation des prix
+à la consommation
+
++100% La mesure + officielle »
+des variatons de prix
+
++88% depuis 2000
+
+2000 2005 2010 2015 2020 2025
+Source: FRED
+
+Dans un monopole monétaire, l'inflation de la masse monétaire se
+traduit par une augmentation des prix des actifs acquis par les premiers
+bénéficiaires de la monnaie nouvellement créée, un phénomène décrit
+en 1730 par l'économiste Richard Cantillon dans son ouvrage Essai sur la
+Nature du Commerce en Général, que l'on appelle l'effet Cantillon.
+
+Le prix de l'immobilier et des actions augmente en suivant les points
+d'entrée de la monnaie dans le circuit économique, principalement par
+l'émission des prêts immobiliers et des prêts aux entreprises cotées en
+bourse.
+
+Les salaires dans la finance new-yorkaise sont très élevés parce que New
+York est le point d'entrée de la création monétaire de la banque centrale
+
+américaine. De même, Francfort, siège de la Banque centrale eu-
+ropéenne (BCE), est plus riche que Berlin, la capitale politique, une situ-
+ation unique en Europe.
+
+La formation des prix est faussée par la création de monnaie-promesse
+sans limite, comme ce fut le cas en URSS avec la planification centrale de
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: line chart, 2000-2025 (River / FRED)
+Text inside: Dévaluation monétaire contre inflation « officielle » | +400% +300% +200% +100% | RIVER | 2000 2005 2010 2015 2020 2025 | Inflation monétaire | L'ampleur réelle de la dévaluation du dollar | +363% depuis 2000 | Inflation des prix à la consommation | La mesure « officielle » des variations de prix | +88% depuis 2000 | Source: FRED
+Caption: (none besides Source: FRED)
+Sentence before: Mais ce processus d'augmentation des prix de l'immobilier peut se généraliser à l'ensemble des biens pour les rendre plus facilement accessibles par la location que par l'achat. Dans ce cas, les prêteurs (qui permettent aux bailleurs d'acheter) et les bailleurs s'enrichissent au détriment des autres acteurs économiques.
+Sentence after: Dans un monopole monétaire, l'inflation de la masse monétaire se traduit par une augmentation des prix des actifs acquis par les premiers bénéficiaires de la monnaie nouvellement créée, un phénomène décrit en 1730 par l'économiste Richard Cantillon ...

@@ -1,0 +1,69 @@
+# Everand page 72 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+d'un réseau décentralisé s'observe partout dans la nature, non seule-
+ment au niveau des neurones mais aussi chez certaines espèces comme
+les lucioles. Chaque luciole possède une horloge interne qui lui fait
+émettre un signal lumineux à un intervalle de temps plus ou moins
+régulier.
+
+Au lieu de se synchroniser à l’aide d’un chef d'orchestre central, chaque
+luciole exécute un algorithme d'ajustement d'une simplicité remar-
+quable. À la tombée de la nuit, elle démarre lentement, puis, quand elle
+aperçoit la lumière d'une luciole proche, elle accélère très légèrement
+son propre rythme. Comme l'a démontré Nicky Case avec sa simulationé,
+cela suffit à synchroniser rapidement toute la nuée de lucioles sur des
+kilomètres à la ronde !
+
+Plus généralement, ce phénomène d'émergence, cette synchronisation
+d'apparence spontanée se produit lorsqu'une multitude d'acteurs (neu-
+rones, bactéries, nuée d'insectes ou d'oiseaux, foule d'humains, etc)
+adopte un comportement prévisible sur la base de décisions individu-
+elles immédiates, comme tourner à gauche ou à droite, attaquer ou
+reculer, acheter ou vendre, etc.
+
+Ces décisions simples et immédiates relèvent de ce que le psychologue
+et économiste Daniel Kahneman appelle la pensée rapide, suscitant des
+réflexes rapides liés aux émotions, par opposition aux décisions
+réfléchies.
+
+Finalement, notre perception du temps est intimement liée à la com-
+plexité. Une molécule d'eau ne se demande pas si elle peut remonter le
+temps car elle à une durée de vie infiniment longue comparée à la nôtre.
+Une configuration ayant eu lieu dans le passé possède une probabilité
+extrêmement faible mais non nulle de se reproduire. Si cette probabilité
+est intégrée sur un temps infini, elle devient une certitude : la particule
+
+----- RIGHT COLUMN -----
+retrouvera forcément dans le futur une configuration du passé. L'én-
+ergie n'a donc pas le sens du temps, et le fait qu’elle soit condensée sous
+la forme d'un organisme vivant représente seulement une occurrence
+d'un événement qui se reproduira une infinité de fois.
+
+Notre cerveau n'a pas évolué pour manipuler avec aisance le concept
+d'infini car, contrairement au concept du temps qui passe, il ne possède
+pas d'applications pratiques immédiates pour un humain. Au contraire,
+l'évolution de l'espèce nécessite un cycle de naissances, qui induit la per-
+ception du temps qui passe. L'évolution suscite ainsi les deux effets du
+troisième principe ; l'auto-organisation par la sélection naturelle à long
+terme, et la motivation de chaque individu pour maximiser le flux d'én-
+ergie captée à court terme.
+
+Notre perception du temps est aussi limitée par la difficulté - pour la
+même raison darwinienne - à concevoir des intervalles de temps infin-
+iment courts ou des vitesses proches de celle de la lumière.
+
+Ainsi, le célèbre dialogue entre Bergson et Einstein a révélé les erre-
+ments du philosophe, ne maîtrisant ni le langage mathématique du
+physicien ni son raisonnement scientifique.
+
+Leur discussion portait principalement sur les implications
+philosophiques de la relativité restreinte à travers le paradoxe des hor-
+loges (imaginé par le physicien français Langevin, contemporain d'Ein-
+stein), qui consiste à comparer l'heure donnée par deux horloges, l’une
+restant sur Terre et l'autre faisant un voyage aller-retour dans le cosmos.
+En comparant les indications des deux horloges à l'aller et au retour, on
+doit pouvoir vérifier que le temps se dilate (passe plus lentement) à
+haute vitesse. En pratique, l'expérience reste difficile à réaliser car la
+vitesse d'une fusée est très inférieure à la vitesse de la lumière, même si
+les preuves de la dilatation du temps sont observables grâce aux

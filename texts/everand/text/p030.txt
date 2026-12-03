@@ -1,0 +1,70 @@
+# Everand page 30 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+production d'entropie et qui sera développé dans la suite du livre.
+
+Le flux d'énergie capté est aussi un flux d'énergie partiellement dissipé,
+la dissipation signifiant ici la transformation partielle de l'énergie en
+chaleur, d'où l'expression structure dissipative. Le terme de structure
+dissipative doit se comprendre aussi comme « convertisseur » d'énergie
+au sens large.
+
+Un vélo convertit le flux d'énergie mécanique fourni par le cycliste en
+énergie cinétique. C'est sa raison d'être : quand le flux cesse, le vélo s'ar-
+rête et peut tomber. Quand le flux d'énergie chimique contenue dans
+l'alimentation du cycliste s’interrompt, il peut mourir de faim. Le vélo et
+le cycliste sont ainsi des structures dissipatives.
+
+Une partie du flux d'énergie capté par la structure dissipative est stock-
+ée, une autre partie convertie en un flux d'énergie libre, le reste étant
+dissipé sous forme de chaleur. Dans certains cas, la dissipation est quasi
+totale, par exemple dans la conversion d'une énergie électrique en
+chaleur par un appareil de chauffage. Dans d'autres cas la dissipation est
+faible, comme dans la transformation d'une énergie électrique en
+énergie mécanique par un moteur.
+
+Dans tous les cas, le transfert de chaleur vers l'extérieur du système ou-
+vert correspond à une production d'entropie. Notre énoncé sur la capta-
+tion d'énergie fait donc un parallèle avec le principe de production d'en-
+tropie maximale.
+
+Comme nous l'avons remarqué avec le deuxième principe, la chaleur est
+une forme d'énergie diffuse, difficilement convertible en une autre
+forme d'énergie. L'énergie libre est par définition une énergie directe-
+ment convertible en énergie mécanique.
+
+L'entropie (donc l'information, l'entropie négative) fait le lien entre le
+temps et l'énergie. La monnaie est un genre d'information très spéciale
+
+----- RIGHT COLUMN -----
+car la plus proche de ce qu'elle représente, c'est-à-dire de l'énergie et du
+temps. Les gens dits riches ont généralement plus de temps « libre »
+(notez l'expression qui rappelle la notion d'énergie libre) que les autres.
+Temps libre n'est pas synonyme d'oisiveté mais d'optionalité, c'est-à-dire
+la capacité de choisir ce qu'on fait de ce temps.
+
+C'est parce que le temps libre est rare qu'il est précieux. Le temps con-
+sacré à capter une énergie vitale, homéostatique, n'est pas « libre ». Si
+nous vivions indéfiniment, il deviendrait impossible de prioriser nos
+activités. Nous passerions forcément, statistiquement, dans un temps in-
+fini, par tous les états et toutes les situations, sauf à rester immobile
+pour toujours, ce qui correspond à notre définition de la mort, ou à
+tourner en rond dans un cercle d'activités fini, ce qui définit l'ennui, voire
+l'enfer.
+
+Le temps et l'énergie sont reliés par le concept de puissance avec la for-
+mule :E=PxT.
+
+On peut énoncer le troisième principe en soulignant qu'une structure
+dissipative s'auto-organise pour maximiser sa puissance, puisque la
+mesure du flux d'énergie qui la traverse est précisément la puissance de
+la structure. Dans le cas d'une structure dissipative non-biologique
+comme une voiture, elle bénéficie d'une structure vivante, son concep-
+teur, pour aboutir à une optimisation de ses performances. L'auto-
+organisation du couple concepteur-machine bénéficie en retour au con-
+cepteur-util-isa-teur aussi bien qu'à la machine, dans un cercle vertueux.
+En réalité, tout système ouvert est une structure dissipative puisque l'én-
+ergie elle-même s'auto-organise récursivement sous forme de structures
+dissipatives. Une structure dissipative désigne donc aussi bien un pre-
+mier niveau de condensation de l'énergie comme une particule élémen-
+taire, qu'un atome, une molécule, un être vivant, une planète voire un

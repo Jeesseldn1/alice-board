@@ -1,0 +1,68 @@
+# Everand page 81 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+par une création monétaire monopolistique fléchée vers une oligarchie,
+le capitalisme de progrès a tôt fait de devenir un capitalisme de con-
+nivence et de prédation.
+
+On observe deux conséquences majeures du monopole de la monnaie-
+promesse via les monnaies étatiques, à savoir le développement de l'É-
+tat-provi-dence et l'accroissement des inégalités, l’un étant le miroir de
+l'autre. L'État-providence résulte directement de la capacité donnée à la
+puissance publique de financer toujours plus de programmes d'aides so-
+ciales. Le financement des campagnes électorales par les banques pré-
+figure les besoins de financement des programmes politiques et du
+clientélisme.
+
+L'accès au crédit, facile pour certains, impossible pour d'autres, entraîne
+l'accroissement des inégalités de patrimoine. En favorisant la grosse en-
+treprise au détriment de la petite, il accentue la concentration du capital.
+En modifiant les règles de la création monétaire et surtout en les met-
+tant hors de portée d'une capture réglementaire, Bitcoin représente un
+réel changement de paradigme monétaire. Son adoption en complé-
+ment des monnaies étatiques, comme au Salvador, premier pays à le
+reconnaître comme monnaie légale en septembre 2021, offre la per-
+spective d'un équilibre possible entre la monétisation du futur par la
+dette (monnaie étatique) et l'ancrage de la monnaie dans la réalité par
+l'énergie (Bitcoin).
+
+Bitcoin ouvre ainsi la voie à une forme de capitalisme raisonné,
+préservée des distorsions causées par une création monétaire illimitée.
+Lancé en 1991, Linux est un modèle d'adoption de solution Open Source
+(dont le code est public) pour Bitcoin. Grâce à Linux, la position domi-
+nante de Microsoft avec son système propriétaire Windows a périclité
+alors que l'entreprise semblait indétrônable. La concurrence des
+
+----- RIGHT COLUMN -----
+systèmes d'exploitation a amélioré la résilience du Web, la souveraineté
+numérique et a permis une réduction des coûts logiciels.
+
+La mondialisation enclenchée dans les années 90 a résulté dans une spé-
+cialisation de la production par pays, ce qui tendait à centraliser la pro-
+duction de chaque bien et service autour de pôles géographiques. Le
+mouvement inverse consiste à lui préférer la résilience inhérente à la
+décentralisation, synonyme de souveraineté locale dans les domaines
+stratégiques, fût-ce au prix d'une efficacité moindre. La liberté n'a pas de
+prix mais elle a un coût, et il n'est pas surprenant que la décentralisation
+le reflète.
+
+Pour compenser l'effet de la raréfaction de l'énergie fossile sur les prix
+des biens et des services, le coût du travail doit diminuer. Pour cela, l'of-
+fre de travail doit augmenter soit par la multiplication des machines, soit
+par l'immigration de masse.
+
+Actuellement, seule l'énergie nucléaire (fission aujourd'hui puis fusion
+lorsqu'elle sera au point) peut compenser la raréfaction de l'énergie fos-
+sile sans détériorer davantage le climat et, surtout, sans exiger un
+changement des comportements (captation d'énergie, natalité), aussi
+radical qu'improbable puisqu'il irait à l'encontre du troisième principe.
+Malheureusement, ces sujets stratégiques, comme l'immigration, la
+robotisation et l'environnement, sont instrumentalisés par des politiques
+qui jouent sur des émotions.
+
+Dans le domaine monétaire, la peur du changement, entretenue par le
+contrôle absolu du pouvoir monétaire exercé par les banques centrales,
+empêche tout débat sur les conséquences et les coûts de ce monopole.
+Le protocole Bitcoin, pour sa part, incite les mineurs (validateurs du
+réseau) à utiliser l'électricité la moins chère possible, principalement des
+surplus de production dont personne ne veut.

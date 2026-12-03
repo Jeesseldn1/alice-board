@@ -1,0 +1,70 @@
+# Everand page 113 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Lorsqu'un salaire est payé, la monnaie représente l'énergie consacrée à
+un travail, elle devient alors une réserve d'énergie, que le salarié pourra
+dépenser dans le futur pour obtenir une quantité d'énergie équivalente
+en valeur (pas forcément en quantité), notamment sous forme d'un bien
+qui a lui-même nécessité de l'énergie pour être produit.
+
+Plus généralement, une unité monétaire correspond à la « monétisation
+» (« tokenization » est le terme anglais, plus précis) d'une énergie (puis-
+sance multipliée par le temps pendant laquelle elle est appliquée). La
+monnaie est utilisée pour payer un salaire en échange d'un travail (puis-
+sance déployée sur une période) ou pour acheter un objet, le prix de
+l'objet additionnant son utilité (l'énergie qu'il va permettre de libérer ou
+d'économiser) et le coût de l'énergie dépensée pour le concevoir, le pro-
+duire, le distribuer.
+
+Dans le cas d'un bien tangible ou intangible, on peut parler d'un stock
+d'énergie tandis que dans le cas d'un service, il s'agit d’un flux d'énergie,
+en l'occurrence le travail qui est fourni dans l'exécution du service.
+
+La définition d'Aristote pour la monnaie suggérait déjà cette distinction,
+entre la réserve de valeur, qui représente un stock d'énergie, et le
+moyen d'échange, qui représente un flux d'énergie.
+
+Un système monétaire est donc une modélisation des flux et des
+réserves d'énergie qui s'échangent entre les humains.
+
+Pour que le système soit fonctionnel, la modélisation doit être consen-
+suelle parmi les utilisateurs. Pour parvenir à un monopole, ce consensus
+ne peut être fabriqué que par la manipulation et la coercition.
+
+À l'inverse d'une démarche monopolistique et pour assurer un con-
+sensus, Bitcoin associe à chaque valeur monétaire une quantité d'én-
+ergie vérifiable, dépensée par les mineurs, c'est-à-dire les validateurs des
+transactions sur le réseau Bitcoin, jouant collectivement le rôle de tiers
+
+----- RIGHT COLUMN -----
+de confiance.
+
+Bitcoin établit le lien entre monnaie et énergie en s'appuyant sur le
+principe de la preuve de travail qui combine les mathématiques (cryp-
+tographie et théorie des jeux) et la physique (thermodynamique). On
+peut dire que Bitcoin, comme l'or, transfère de manière vérifiable une
+énergie passée, celle qui a servi à produire la pièce, dans le présent
+d'une transaction.
+
+Comme chaque fraction de bitcoin ou d'or est porteur de sa propre
+preuve d'énergie, nous pouvons ranger l'or et Bitcoin dans une caté-
+gorie de monnaie-preuve.
+
+Dans le cas d'une monnaie traditionnelle comme l'euro, l'association
+entre la valeur monétaire et l'énergie échangée est assurée par le droit
+et non par les mathématiques. Le cadre juridique (notamment le code
+monétaire et financier et le statut des banques centrales) donne mandat
+aux banquiers centraux pour déterminer une politique monétaire, asso-
+ciant une certaine quantité de monnaie fiat à la quantité d'énergie que
+les usagers ont besoin d'échanger.
+
+Un autre mécanisme connu de monétisation de l'énergie est à l'œuvre
+lorsqu'une société émet des actions. Les actions cotées et liquides con-
+stituent une forme de monnaie-valeur. Les sociétés du CAC 40 ou les
+GAFAM utilisent couramment cette forme de monnaie centralisée pour
+racheter d'autres entreprises, concurrentes ou innovantes. Comme pour
+la monnaie fiat, sans preuve de travail, le lien entre une action cotée et
+l'énergie sous-jacente (l'énergie que représente la valeur de la société en
+question) est purement juridique. Une action transfère les profits futurs
+de la société dans le présent d'une transaction exactement comme la
+monnaie-promesse transfère l'énergie future de l'emprunteur.

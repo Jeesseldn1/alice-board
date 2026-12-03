@@ -1,0 +1,74 @@
+# Everand page 238 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Pour illustrer la capture d'énergie croissante de l'espèce, la marine
+marchande anglaise avait en 1582 une capacité de 68 000 tonnes et em-
+ployait 16 000 marins. En 2017, le porte-conteneur OOCL Hong Kong, le
+plus gros jamais construit à ce jour avec une capacité de 200 000
+tonnes, nécessite un équipage de seulement 22 marins.
+
+La notion de gaspillage est intimement liée à celle du monopole. Sans
+monopole, chacun utilise la monnaie de son choix et toute monnaie inu-
+tilisée par un individu peut être vue par lui comme un gaspillage.
+
+Toute émission de monnaie est la monétisation d'une forme d'énergie et
+de crédit social. Le crédit social représente l'acceptation de ladite mon-
+
+naie par une communauté, nécessaire à toute donnée pour devenir
+information. Si la monnaie est devenue aujourd'hui une donnée
+numérique, elle n'échappe pas à cette exigence pour être considérée
+
+comme information. La monnaie-promesse a besoin d’un maximum de
+croyants alors que la monnaie-preuve s'appuie seulement sur des vérifi-
+cateurs. N'oublions pas en effet que l'entropie se mesure pour un obser-
+vateur (un individu ou un groupe). Sans utilisateurs, pas d'observateur et
+donc pas de réduction d'entropie.
+
+Pour la monnaie-promesse, la réduction d'entropie se fait à travers les
+banques. Elles retirent un bénéfice énergétique en prélevant des in-
+térêts sur une création monétaire par le crédit, puisque la contrepartie
+énergétique n’est pas fournie par la banque mais par l'emprunteur. C'est
+en effet le travail de l'emprunteur qui fonde la promesse du paiement
+des mensualités à venir.
+
+Pour la monnaie-preuve, chaque utilisateur peut vérifier lui-même ses
+transactions et donc réduire son entropie avec le bénéfice thermody-
+
+namique qui en découle. La création monétaire de la monnaie-preuve se
+distingue fondamentalement de la monnaie-promesse par la
+
+----- RIGHT COLUMN -----
+contrepartie énergétique et par les marges bénéficiaires.
+
+Contrairement aux banques, les mineurs de Bitcoin fournissent eux-
+mêmes la contrepartie énergétique de la création monétaire, car ils
+doivent utiliser de l'électricité pour valider chaque nouveau bloc par le
+calcul. Le mineur qui valide un bloc reçoit une récompense en bitcoin
+mais doit en revendre une grande partie pour payer ses factures d'élec-
+tricité. Ce faisant, il injecte cette création monétaire dans l'économie via
+la filière de l'énergie.
+
+Les banques injectent la création monétaire par l'octroi de crédit à des
+emprunteurs mais ce sont bien les emprunteurs qui fournissent la con-
+trepartie énergétique en travaillant pour rembourser leurs dettes. Et
+contrairement aux banques commerciales qui sont en situation
+d'oligopole de la création monétaire par le crédit, les validateurs Bitcoin
+opèrent avec des marges faibles puisqu'ils sont dans une concurrence
+mondiale. Ils sont incités par le protocole à un arbitrage géographique
+permanent pour trouver l'électricité la moins chère, généralement des
+surplus de production inexploités.
+
+L'évolution a fait émerger des dispositions complémentaires parmi les
+humains, entre croyants et sceptiques mais aussi entre introvertis et ex-
+travertis. Les différences semblent relever davantage de l'inné que de
+l'acquis.
+
+Ainsi, des recherches récentes“ ont mis en évidence le rôle de deux sub-
+stances produites par le cerveau (neurotransmetteurs), la dopamine et
+l'acétylcholine, qui détermineraient tel ou tel type de personnalité.
+
+La dopamine excite et satisfait les extravertis quand ils prennent des
+risques ou rencontrent de nouvelles personnes, mais les introvertis
+ressentent une sur-stimulation qui les rend mal à l'aise et anxieux.
+
+Pour libérer l'acétylcholine dans leur cerveau, les introvertis lisent, se

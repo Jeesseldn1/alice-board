@@ -1,0 +1,26 @@
+# Everand page 5 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+©
+L'ÉNERGIE, FACE CACHÉE DE LA MONNAIE
+Tous droits réservés.
+
+Mise en page : Konsensus Network
+Conception de la couverture: Konsensus Network
+Edition : Edouard Gallego
+ISBN 978-9916-723-85-2Hardcover
+978-9916-723-86-9Paperback
+
+K
+
+https://kKonsensus.network
+
+----- RIGHT COLUMN -----
+
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: publisher star glyph on copyright page (tiny logo, not an illustration)
+Text inside: (no text, black star)
+Caption: (none)
+Sentence before: 978-9916-723-86-9Paperback
+Sentence after: https://konsensus.network

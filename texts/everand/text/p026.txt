@@ -1,0 +1,12 @@
+# Everand page 26 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+grande probabilité de passer par cette ouverture, du chaud vers le froid,
+que dans le sens inverse. Nous pouvons prédire le mouvement des
+molécules de gaz à travers ce trou avec une forte probabilité. Une fois
+que le gaz chaud s'est diffusé vers le gaz froid, l'incertitude de l'obser-
+vateur a augmenté : le passage d'une molécule d’un compartiment à
+l'autre devient aléatoire et imprévisible. L'entropie est maximale.
+
+----- RIGHT COLUMN -----
+

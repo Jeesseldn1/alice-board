@@ -1,0 +1,69 @@
+# Everand page 123 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Le problème de la définition aristotélicienne est la fonction d'unité de
+
+compte, qui la rend normative, la comptabilité servant de base à la fis-
+calité. En privilégiant explicitement un « stablecoin » de préférence à
+toute autre forme de monnaie, elle désigne implicitement une monnaie
+reconnue par une autorité fiscale. Nous approchons de la définition de
+l'euro, ce qui explique probablement pourquoi les banquiers centraux
+
+invoquent bien souvent Aristote, pour définir la monnaie à leur façon
+tout en s'arrogeant l'argument d'autorité.
+
+Tout ramener à l'histoire quand on parle d'innovation, qu'elle soit moné-
+taire ou autre, est un réflexe autoritaire. Un individu autoritaire n'est pas
+à l'aise avec ce qui remet en question l'ordre établi, c'est-à-dire par défi-
+
+nition et précisément, l'innovation en général. Il n’est pas non plus à
+l'aise avec la situation d'apprenant, nécessaire pour appréhender l’inno-
+vation.
+
+Monnaie-preuve et monnaie-promesse
+
+Le peuple n'est pas invité aux débats sur les systèmes monétaires car les
+responsables ne veulent pas ouvrir la boîte de Pandore en éduquant le
+public au fonctionnement de la monnaie-dette. Les débats ne sont donc
+pas démocratiques mais épistocratiques, réservés aux experts auto-
+proclamés et cooptés, dans le « cercle de la raison » défini par Alain Minc.
+Confidentiels, ils se tiennent, ironie de l'histoire, à Davos, sur la Mon-
+tagne magique de Thomas Mann.
+
+La monnaie-promesse, émise par le crédit, est une représentation de
+l'énergie future d'un emprunteur qui a promis de la rembourser. Elle est
+parfois caractérisée d'élastique, étant donné qu'il n'existe en théorie, pas
+de limite à la quantité de monnaie-promesse qui peut être ainsi créée.
+Les besoins de financement règlent le flux des prêts et de leurs
+
+----- RIGHT COLUMN -----
+remboursements, flux qui déterminent la quantité de monnaie-
+promesse en circulation. À l'inverse, l'or et Bitcoin se rangent dans la
+catégorie des monnaies inélastiques dont la quantité maximale varie peu
+ou pas du tout.
+
+La monnaie-preuve se définit comme une technologie où, contrairement
+à la monnaie-promesse, les jetons de valeur qui sont échangés ne
+représentent pas une énergie future (comme celle d'un emprunteur)
+mais la preuve d'une énergie passée. De manière générale, la monnaie-
+preuve est inélastique car le sous-jacent - une énergie passée - ne peut
+pas être ajusté rapidement et arbitrairement pour répondre à une vari-
+ation de la demande.
+
+Dans le cas de Bitcoin ou des monnaies métalliques, la représentation de
+l'énergie est une preuve de l'énergie dépensée pour produire une pièce,
+énergie qui se retrouve dans sa valeur d'usage.
+
+Valeur d'usage des bitcoins
+Avant d'être une monnaie, Bitcoin est un réseau de paiement. La valeur
+des bitcoins s'appuie sur la nécessité de détenir des bitcoins pour utiliser
+ce réseau qui offre une combinaison unique de cinq propriétés souhaita-
+bles pour un réseau de paiement.
+Il est mondial, résistant à la censure (décentralisé), résilient (si un partic-
+ipant disparaît, il continue à fonctionner), hautement disponible (taux de
+disponibilité proche de 100 % depuis plus de 12 ans, une performance
+inégalée en matière de réseaux informatiques) et beaucoup moins coû-
+teux que les réseaux de paiement traditionnels.
+La décentralisation d'un réseau signifie qu'il n'a ni point de passage
+obligé ni point de contrôle central. Autrement dit, si un participant quitte
+le réseau, ce dernier continue à fonctionner comme prévu et nul ne peut

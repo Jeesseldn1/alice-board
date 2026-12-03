@@ -1,0 +1,61 @@
+# Everand page 39 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Énergie chimique
+Les aliments fournissent cette énergie aux êtres vivants. Les com-
+bustibles fossiles comme le pétrole sont des stocks d'énergie chimique
+qui peuvent libérer de la chaleur utile par la combustion qui est une
+réaction chimique avec l'oxygène.
+
+Énergie électrique
+Le courant électrique est facilement convertible en énergie mécanique
+par un moteur. La conversion inverse se fait par une dynamo qui utilise
+de l'énergie mécanique pour la convertir en électricité.
+
+Énergie potentielle
+Arrivé au sommet d'un col, un cycliste a accumulé une énergie poten-
+tielle gravitationnelle en pédalant. Il peut récupérer ce stock d'énergie
+potentielle sous forme d'un flux d'énergie cinétique dans la descente.
+
+Énergie cinétique
+L'énergie que possède un corps du fait de son mouvement par rapport à
+un référentiel donné. Sa valeur dépend donc du choix de ce référentiel.
+
+Énergie thermique
+Cette énergie, appelée chaleur dans le langage courant, représente
+selon le principe de conservation, ce qui reste lorsque l'énergie libre
+n'est plus disponible.
+Dans tous les cas, la quantité d'énergie se mesure en joules (J), du nom
+du physicien anglais James Prescott Joule qui a découvert la formule
+calculant la chaleur dissipée par une résistance traversée par un courant
+
+----- RIGHT COLUMN -----
+électrique. La quantité d'énergie peut aussi s'exprimer en watts-heures
+(Wh). Le watt est l'unité de la puissance physique, c'est-à-dire d’un flux
+d'énergie, et vaut un joule par seconde. Un watt-heure représente l'én-
+ergie produite par une puissance d'un watt pendant une heure, soit
+3600 joules. Il s'agit de l'unité d'énergie couramment utilisée, ainsi que
+par ses multiples méga (MWh, un million), giga (GWh, un milliard) ou téra
+(TWh, mille milliards).
+
+Exemple de conversion d'énergie : la photosynthèse
+Les plantes transforment l'énergie lumineuse en énergie chimique.
+Grâce à la lumière, elles combinent du dioxyde de carbone (COy) prélevé
+dans l'atmosphère au niveau des feuilles avec l'eau (HO), puisées dans le
+sol par les racines, pour synthétiser du glucose (C,H,,05), tout en
+relächant de l'oxygène (O7).
+La plante produit parfois plus d'énergie qu’elle n'en a besoin et libère
+alors du glucose à travers ses racines.
+
+Qu'est-ce qu'une structure dissipative ?
+
+Cette expression fondamentale dans l'énoncé du troisième principe
+désigne simplement un système ouvert, qui reçoit de l'énergie et la
+transforme pour partie en énergie libre et pour le reste en chaleur. La
+dissipation caractérise la transformation d'énergie en chaleur, une forme
+diffuse de l'énergie, difficile à utiliser.
+
+Un système fermé n'existe pas vraiment dans la vie réelle mais plutôt en
+laboratoire ou dans une expérience de pensée, car il s'avère très difficile
+en pratique d'isoler parfaitement un système de tout échange énergé-
+tique.

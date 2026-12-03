@@ -1,0 +1,84 @@
+# Everand page 160 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+une baguette. Il explicite ce lien intuitif que nous faisons entre le coût
+d'un bien ou d'un service et une quantité d'énergie. En effet, le temps de
+
+travail est relié à la quantité d'énergie utilisée à une puissance donnée
+par l'équation Puissance = Énergie / Temps.
+
+À ce stade, certains lecteurs pourraient objecter que la puissance de tra-
+vail varie d'un individu à un autre et ils auraient raison, le temps de travail
+est une approximation et la quantité d'énergie est une mesure plus pré-
+cise. Cependant, le temps de travail exprimé en minutes est une notion
+beaucoup plus parlante pour la plupart d'entre nous qu'une quantité
+d'énergie exprimée en joules, d'où l'intérêt pédagogique de l'indice
+
+baguette.
+
+La science de l'énergie est une source d'inspiration pour repenser l'é-
+
+conomie à la lumière des trois principes fondamentaux qui régissent les
+forces de la nature : nous allons voir comment elle permet notamment
+de reformuler la définition de l'utilité pour la rendre mesurable.
+
+Le travail est un flux d'énergie mécanique. En établissant une relation
+d'équivalence entre monnaie, travail et énergie, nous pouvons redéfinir
+une monnaie comme une représentation d'une quantité d'énergie, une
+
+information sous forme de preuve d'une énergie passée ou promesse
+d'une énergie future. Une monnaie est ainsi un système d'information
+permettant de transférer une quantité d'énergie (achetée avec la mon-
+
+naie) dans le temps et dans l'espace.
+
+Notons au passage, qu'une définition minimaliste se contenterait de
+poser qu'une monnaie est une technologie permettant de transférer
+
+une quantité d'énergie car la physique quantique nous apprend que
+tout transfert se fait à la fois dans le temps et dans l'espace. Si nous re-
+stons immobiles (vitesse nulle), nous nous déplaçons uniquement dans
+le temps. Si nous nous déplaçons dans l'espace à une vitesse non nulle,
+
+----- RIGHT COLUMN -----
+notre vitesse de déplacement dans le temps diminue.
+
+Entre la monnaie à preuve d'énergie qu'est Bitcoin et la monnaie-
+
+promesse d'énergie qu'est la monnaie fiat (euro, dollar, etc.), les mon-
+
+naies à preuve d'enjeu se positionnent comme écologiquement
+
+vertueuses (« green tech ») au motif qu'elles ne monétisent aucune
+énergie significative. Qu'en est-il en réalité ?
+
+Typiquement, une monnaie à preuve d'enjeu comme Tezos ou Cardano
+
+demande aux mineurs de prouver la possession d'une certaine quantité
+de cryptomonnaie pour pouvoir valider des blocs supplémentaires dans
+la chaîne de blocs. De ce fait, la preuve d'enjeu peut être vue comme une
+
+preuve d'énergie ne nécessitant aucune énergie, hormis celle qui est
+
+requise (et négligeable) pour calculer les signatures. En cela, elle est
+semblable à la monnaie fiat qui est une promesse d'énergie.
+
+Dépourvues de preuve d'énergie passée, les promesses d'énergie future
+
+peuvent être créées en quantité illimitée. Ces monnaies favorisent le
+court terme et la consommation en croissance illimitée plutôt que la fru-
+galité et l'investissement.
+
+En général, l'inflation incite les épargnants à se « débarrasser » au plus
+vite de leurs réserves de liquidités en réalisant des investissements de
+toutes sortes, y compris de court terme. La création monétaire en quan-
+
+tité illimitée conduit au financement d'un nombre illimité de projets avec
+épuisement progressif des ressources naturelles.
+
+À l'inverse, la preuve de travail de Bitcoin permet une création monétaire
+limitée, propice aux investissements de long terme. La valeur croissante
+de la monnaie rare évite aux investisseurs le souci de se protéger de l'hy-
+perinflation, caractéristique des monnaies créées en quantité illimitée.
+Ils peuvent donc se tourner plus sereinement vers le financement de
+projets durables.

@@ -1,0 +1,1275 @@
+{
+"survivors": [
+{
+"w": "échelle",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+17
+],
+"cap": 0,
+"body_s": 14,
+"body_p": 0,
+"front": 0,
+"back": 3,
+"tot_s": 18,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "libre",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+37
+],
+"cap": 0,
+"body_s": 33,
+"body_p": 0,
+"front": 0,
+"back": 3,
+"tot_s": 37,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "fossile",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+116
+],
+"cap": 0,
+"body_s": 6,
+"body_p": 7,
+"front": 0,
+"back": 0,
+"tot_s": 7,
+"tot_p": 7,
+"other": 0
+},
+{
+"w": "manuel",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+116
+],
+"cap": 0,
+"body_s": 1,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "physique",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+116
+],
+"cap": 0,
+"body_s": 27,
+"body_p": 12,
+"front": 0,
+"back": 8,
+"tot_s": 35,
+"tot_p": 13,
+"other": 0
+},
+{
+"w": "bilan",
+"fig_s": 2,
+"fig_p": 0,
+"figpages": [
+151
+],
+"cap": 0,
+"body_s": 11,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 13,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "indice",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+158
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 3,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "baguette",
+"fig_s": 3,
+"fig_p": 0,
+"figpages": [
+158
+],
+"cap": 0,
+"body_s": 4,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 7,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "acheter",
+"fig_s": 2,
+"fig_p": 0,
+"figpages": [
+158
+],
+"cap": 0,
+"body_s": 9,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 11,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "pluie",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+165
+],
+"cap": 0,
+"body_s": 1,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "soleil",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+165
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "joindre",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+244
+],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 1,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "métier",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+244
+],
+"cap": 0,
+"body_s": 1,
+"body_p": 3,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 3,
+"other": 0
+}
+],
+"dropped/other picture": [
+{
+"w": "énergie",
+"fig_s": 13,
+"fig_p": 0,
+"figpages": [
+2,
+17,
+37,
+116
+],
+"cap": 0,
+"body_s": 590,
+"body_p": 12,
+"front": 6,
+"back": 18,
+"tot_s": 627,
+"tot_p": 12,
+"other": 0
+},
+{
+"w": "travail",
+"fig_s": 3,
+"fig_p": 0,
+"figpages": [
+116,
+158
+],
+"cap": 0,
+"body_s": 73,
+"body_p": 0,
+"front": 0,
+"back": 3,
+"tot_s": 79,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "source",
+"fig_s": 3,
+"fig_p": 0,
+"figpages": [
+95,
+116,
+158
+],
+"cap": 1,
+"body_s": 18,
+"body_p": 4,
+"front": 0,
+"back": 0,
+"tot_s": 22,
+"tot_p": 4,
+"other": 0
+},
+{
+"w": "mesure",
+"fig_s": 2,
+"fig_p": 0,
+"figpages": [
+24,
+95
+],
+"cap": 1,
+"body_s": 35,
+"body_p": 2,
+"front": 0,
+"back": 3,
+"tot_s": 40,
+"tot_p": 3,
+"other": 5
+},
+{
+"w": "mondial",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [
+17
+],
+"cap": 0,
+"body_s": 8,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 8,
+"tot_p": 0,
+"other": 24
+},
+{
+"w": "futur",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [
+116
+],
+"cap": 0,
+"body_s": 12,
+"body_p": 6,
+"front": 0,
+"back": 0,
+"tot_s": 12,
+"tot_p": 6,
+"other": 21
+},
+{
+"w": "achat",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+244
+],
+"cap": 0,
+"body_s": 6,
+"body_p": 3,
+"front": 0,
+"back": 1,
+"tot_s": 7,
+"tot_p": 4,
+"other": 0
+},
+{
+"w": "passion",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+244
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 3,
+"tot_p": 1,
+"other": 0
+},
+{
+"w": "million",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+151
+],
+"cap": 1,
+"body_s": 2,
+"body_p": 8,
+"front": 0,
+"back": 1,
+"tot_s": 2,
+"tot_p": 11,
+"other": 0
+},
+{
+"w": "minute",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+158
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 5,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 6,
+"other": 0
+},
+{
+"w": "opinion",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+244
+],
+"cap": 0,
+"body_s": 6,
+"body_p": 4,
+"front": 0,
+"back": 1,
+"tot_s": 7,
+"tot_p": 5,
+"other": 0
+},
+{
+"w": "outil",
+"fig_s": 1,
+"fig_p": 2,
+"figpages": [
+50
+],
+"cap": 0,
+"body_s": 3,
+"body_p": 4,
+"front": 0,
+"back": 0,
+"tot_s": 4,
+"tot_p": 6,
+"other": 0
+},
+{
+"w": "nombreux",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+50
+],
+"cap": 0,
+"body_s": 8,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 10,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "ampleur",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+95
+],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 1,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "séquence",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+41
+],
+"cap": 0,
+"body_s": 0,
+"body_p": 2,
+"front": 0,
+"back": 0,
+"tot_s": 1,
+"tot_p": 2,
+"other": 0
+},
+{
+"w": "animal",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+41
+],
+"cap": 0,
+"body_s": 8,
+"body_p": 1,
+"front": 0,
+"back": 0,
+"tot_s": 8,
+"tot_p": 2,
+"other": 2
+},
+{
+"w": "automne",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 2,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "hiver",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 1,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "élève",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 4,
+"body_p": 4,
+"front": 0,
+"back": 0,
+"tot_s": 5,
+"tot_p": 4,
+"other": 6
+},
+{
+"w": "silence",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 3,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "parole",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 7,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 9,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "recevoir",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 3,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "donner",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 3,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "noble",
+"fig_s": 0,
+"fig_p": 1,
+"figpages": [
+291
+],
+"cap": 0,
+"body_s": 1,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 1,
+"tot_p": 1,
+"other": 0
+}
+],
+"cover": [
+{
+"w": "énergie",
+"fig_s": 13,
+"fig_p": 0,
+"figpages": [
+2,
+17,
+37,
+116
+],
+"cap": 0,
+"body_s": 590,
+"body_p": 12,
+"front": 6,
+"back": 18,
+"tot_s": 627,
+"tot_p": 12,
+"other": 0
+},
+{
+"w": "monnaie",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+2
+],
+"cap": 0,
+"body_s": 231,
+"body_p": 29,
+"front": 6,
+"back": 1,
+"tot_s": 239,
+"tot_p": 29,
+"other": 0
+},
+{
+"w": "pierre",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+2
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "sphère",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 4,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+}
+],
+"years": [
+{
+"w": "utopie",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vague",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 2,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 2,
+"other": 0
+},
+{
+"w": "vaillant",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "valable",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vaseux",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vedette",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "véloce",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "venimeux",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vernir",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "verser",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "veston",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vilain",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vipère",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "vision",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 8,
+"body_p": 1,
+"front": 0,
+"back": 0,
+"tot_s": 8,
+"tot_p": 1,
+"other": 0
+},
+{
+"w": "vitesse",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 18,
+"body_p": 2,
+"front": 0,
+"back": 0,
+"tot_s": 18,
+"tot_p": 2,
+"other": 0
+},
+{
+"w": "vitrine",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+}
+],
+"w17": [
+{
+"w": "accepter",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 5,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 5,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "pierre",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+2
+],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 1,
+"tot_s": 4,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "querelle",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "noisette",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "alchimie",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "agacer",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "amiral",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 0,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 0,
+"tot_p": 0,
+"other": 0
+}
+],
+"sommaire": [
+{
+"w": "énergie",
+"fig_s": 13,
+"fig_p": 0,
+"figpages": [
+2,
+17,
+37,
+116
+],
+"cap": 0,
+"body_s": 590,
+"body_p": 12,
+"front": 6,
+"back": 18,
+"tot_s": 627,
+"tot_p": 12,
+"other": 0
+},
+{
+"w": "économie",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 35,
+"body_p": 2,
+"front": 1,
+"back": 3,
+"tot_s": 39,
+"tot_p": 2,
+"other": 0
+},
+{
+"w": "monnaie",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+2
+],
+"cap": 0,
+"body_s": 231,
+"body_p": 29,
+"front": 6,
+"back": 1,
+"tot_s": 239,
+"tot_p": 29,
+"other": 0
+},
+{
+"w": "progrès",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 28,
+"body_p": 0,
+"front": 1,
+"back": 1,
+"tot_s": 29,
+"tot_p": 1,
+"other": 0
+},
+{
+"w": "amour",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 15,
+"body_p": 0,
+"front": 1,
+"back": 0,
+"tot_s": 16,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "bonheur",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 24,
+"body_p": 0,
+"front": 1,
+"back": 0,
+"tot_s": 25,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "science",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 32,
+"body_p": 12,
+"front": 1,
+"back": 6,
+"tot_s": 37,
+"tot_p": 14,
+"other": 0
+}
+],
+"openings": [
+{
+"w": "énergie",
+"fig_s": 13,
+"fig_p": 0,
+"figpages": [
+2,
+17,
+37,
+116
+],
+"cap": 0,
+"body_s": 590,
+"body_p": 12,
+"front": 6,
+"back": 18,
+"tot_s": 627,
+"tot_p": 12,
+"other": 0
+},
+{
+"w": "physique",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+116
+],
+"cap": 0,
+"body_s": 27,
+"body_p": 12,
+"front": 0,
+"back": 8,
+"tot_s": 35,
+"tot_p": 13,
+"other": 0
+},
+{
+"w": "monnaie",
+"fig_s": 1,
+"fig_p": 0,
+"figpages": [
+2
+],
+"cap": 0,
+"body_s": 231,
+"body_p": 29,
+"front": 6,
+"back": 1,
+"tot_s": 239,
+"tot_p": 29,
+"other": 0
+},
+{
+"w": "pièce",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 9,
+"body_p": 1,
+"front": 0,
+"back": 0,
+"tot_s": 9,
+"tot_p": 1,
+"other": 0
+},
+{
+"w": "métal",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 5,
+"body_p": 4,
+"front": 0,
+"back": 0,
+"tot_s": 5,
+"tot_p": 4,
+"other": 0
+},
+{
+"w": "mesure",
+"fig_s": 2,
+"fig_p": 0,
+"figpages": [
+24,
+95
+],
+"cap": 1,
+"body_s": 35,
+"body_p": 2,
+"front": 0,
+"back": 3,
+"tot_s": 40,
+"tot_p": 3,
+"other": 5
+},
+{
+"w": "épargne",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 0,
+"other": 4
+},
+{
+"w": "argent",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 9,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 9,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "cuivre",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 3,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 3,
+"tot_p": 0,
+"other": 0
+},
+{
+"w": "légal",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 2,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 2,
+"tot_p": 0,
+"other": 1
+},
+{
+"w": "papier",
+"fig_s": 0,
+"fig_p": 0,
+"figpages": [],
+"cap": 0,
+"body_s": 1,
+"body_p": 0,
+"front": 0,
+"back": 0,
+"tot_s": 1,
+"tot_p": 0,
+"other": 0
+}
+]
+}

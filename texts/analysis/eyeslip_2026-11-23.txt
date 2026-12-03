@@ -1,0 +1,44 @@
+Survivors (no credits, cross-picture repeats only):
+p17 ['échelle']
+p24 []
+p37 ['libre']
+p41 ['séquence']
+p50 ['nombreux']
+p95 ['ampleur']
+p116 ['source', 'fossile', 'manuel']
+p151 ['bilan']
+p158 ['indice', 'baguette', 'acheter']
+p165 ['pluie', 'soleil']
+p244 ['joindre', 'métier']
+p291 ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+30
+p17 p37 p41 p50 p116 p158 p165 | échelle libre séquence nombreux source fossile manuel indice baguette acheter pluie soleil 
+p17 p37 p41 p50 p116 p158 p244 | échelle libre séquence nombreux source fossile manuel indice baguette acheter joindre métier 
+p17 p37 p41 p95 p116 p158 p165 | échelle libre séquence ampleur source fossile manuel indice baguette acheter pluie soleil 
+p17 p37 p41 p95 p116 p158 p244 | échelle libre séquence ampleur source fossile manuel indice baguette acheter joindre métier 
+p17 p37 p41 p116 p151 p158 p165 | échelle libre séquence source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p37 p41 p116 p151 p158 p244 | échelle libre séquence source fossile manuel bilan indice baguette acheter joindre métier 
+p17 p37 p50 p95 p116 p158 p165 | échelle libre nombreux ampleur source fossile manuel indice baguette acheter pluie soleil 
+p17 p37 p50 p95 p116 p158 p244 | échelle libre nombreux ampleur source fossile manuel indice baguette acheter joindre métier 
+p17 p37 p50 p116 p151 p158 p165 | échelle libre nombreux source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p37 p50 p116 p151 p158 p244 | échelle libre nombreux source fossile manuel bilan indice baguette acheter joindre métier 
+p17 p37 p95 p116 p151 p158 p165 | échelle libre ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p37 p95 p116 p151 p158 p244 | échelle libre ampleur source fossile manuel bilan indice baguette acheter joindre métier 
+p17 p41 p50 p95 p116 p158 p165 | échelle séquence nombreux ampleur source fossile manuel indice baguette acheter pluie soleil 
+p17 p41 p50 p95 p116 p158 p244 | échelle séquence nombreux ampleur source fossile manuel indice baguette acheter joindre métier 
+p17 p41 p50 p116 p151 p158 p165 | échelle séquence nombreux source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p41 p50 p116 p151 p158 p244 | échelle séquence nombreux source fossile manuel bilan indice baguette acheter joindre métier 
+p17 p41 p95 p116 p151 p158 p165 | échelle séquence ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p41 p95 p116 p151 p158 p244 | échelle séquence ampleur source fossile manuel bilan indice baguette acheter joindre métier 
+p17 p50 p95 p116 p151 p158 p165 | échelle nombreux ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p17 p50 p95 p116 p151 p158 p244 | échelle nombreux ampleur source fossile manuel bilan indice baguette acheter joindre métier 
+p37 p41 p50 p95 p116 p158 p165 | libre séquence nombreux ampleur source fossile manuel indice baguette acheter pluie soleil 
+p37 p41 p50 p95 p116 p158 p244 | libre séquence nombreux ampleur source fossile manuel indice baguette acheter joindre métier 
+p37 p41 p50 p116 p151 p158 p165 | libre séquence nombreux source fossile manuel bilan indice baguette acheter pluie soleil 
+p37 p41 p50 p116 p151 p158 p244 | libre séquence nombreux source fossile manuel bilan indice baguette acheter joindre métier 
+p37 p41 p95 p116 p151 p158 p165 | libre séquence ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p37 p41 p95 p116 p151 p158 p244 | libre séquence ampleur source fossile manuel bilan indice baguette acheter joindre métier 
+p37 p50 p95 p116 p151 p158 p165 | libre nombreux ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p37 p50 p95 p116 p151 p158 p244 | libre nombreux ampleur source fossile manuel bilan indice baguette acheter joindre métier 
+p41 p50 p95 p116 p151 p158 p165 | séquence nombreux ampleur source fossile manuel bilan indice baguette acheter pluie soleil 
+p41 p50 p95 p116 p151 p158 p244 | séquence nombreux ampleur source fossile manuel bilan indice baguette acheter joindre métier 

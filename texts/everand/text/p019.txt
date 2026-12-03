@@ -1,0 +1,70 @@
+# Everand page 19 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+2. Deuxième principe
+« Sans échange d'énergie avec l'extérieur, l'énergie d'un système à tendance à
+se disperser le plus possible. »
+La première formulation rigoureuse du deuxième principe est générale-
+ment attribuée au physicien allemand Rudolf Clausius (1822-1888), in-
+spiré par les travaux de Nicolas Léonard Sadi Carnot. Ce physicien
+français, fondateur de la thermodynamique, démontra dès 1824 qu'il est
+impossible de produire de la puissance motrice à moins de disposer à la
+fois d'un corps froid et d'un corps chaud.
+La simplicité de l'énoncé de Clausius en 1850 n'enlève rien à sa pro-
+fondeur : « La chaleur se transmet toujours d'un corps plus chaud à un
+corps plus froid. » Clausius a introduit le concept d'entropie en 1865
+pour caractériser le désordre microscopique d'un système, son degré de
+désorganisation.
+L'entropie rend compte du degré de dispersion de l'énergie (thermique,
+chimique, etc.) au sein même du système. Autrement dit, le deuxième
+principe de la thermodynamique énonce que l'entropie d'un système
+isolé, n'échangeant ni travail ni chaleur avec l'extérieur, a tendance à
+augmenter pour atteindre une valeur maximale où le système reste en
+équilibre.
+Le concept d'entropie est encore plus abstrait que celui d'énergie. Il
+apparaît dans des domaines connexes de la physique (thermody-
+namique) et des mathématiques (théorie de l'information, théorie des
+probabilités).
+En thermodynamique, l'entropie mesure le niveau de désordre d'un sys-
+tème pour un observateur donné. Un système à faible entropie est or-
+donné, tandis qu'un système à forte entropie est désorganisé et chao-
+
+----- RIGHT COLUMN -----
+tique. Puisqu'elle dépend de l'observateur, l'entropie est une notion rela-
+
+tive. Un autre exemple de grandeur physique relative est la vitesse, qui
+dépend du référentiel de l'observateur.
+
+En mathématiques, l'entropie est utilisée pour quantifier l'incertitude
+dans les systèmes dynamiques, tels que les séquences de nombres ou
+les processus aléatoires. En théorie de l'information, l'entropie fait
+référence à la quantité d'informations contenue dans une source de
+données. Une entropie élevée signifie que la source de données peut
+
+prendre de nombreux états différents et génère des informations diffi-
+ciles à prédire. Une entropie faible signifie, en revanche, que les mes-
+sages présentent peu d'états possibles.
+
+L'entropie est également utilisée en théorie des probabilités pour
+
+mesurer l'hétérogénéité d'une distribution de probabilité. Une entropie
+
+élevée signifie que les probabilités des différents événements sont
+proches et n’indiquent pas de tendance claire. Une entropie faible, en
+revanche, signifie que certains événements ont une probabilité beau-
+coup plus élevée que d'autres.
+
+Le premier et le deuxième principes permettent de distinguer l'énergie
+
+de l'entropie car l'entropie ne se conserve pas. En effet, une information
+permet de réduire l'entropie de celui qui la reçoit. Or, une information se
+
+réplique et peut se propager vers de multiples observateurs. Comme
+elle réduit l'entropie de tous ces observateurs, l'information se comporte
+comme une quantité d'entropie négative, ce qui est incompatible avec
+une conservation de l'entropie.
+
+Selon le deuxième principe, un système fermé, qui ne reçoit ni infor-
+mation ni énergie, voit son entropie augmenter. Le premier principe
+stipule que l'énergie se conserve en quantité mais le deuxième nous in-
+dique qu'elle se dégrade en qualité.

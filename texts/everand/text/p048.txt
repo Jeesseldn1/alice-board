@@ -1,0 +1,67 @@
+# Everand page 48 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Pour reprendre notre exemple plus concret du récipient où les
+molécules de gaz sont chaudes d'un côté de la cloison et froides de
+l'autre, l'observateur possède davantage d'informations sur le comporte-
+ment probable de ces molécules au début de l'expérience. Il peut
+prédire que les molécules de gaz vont se déplacer à travers le trou de la
+cloison, du chaud vers le froid.
+
+À mesure que le mélange s'opère, cette prédiction devient de moins en
+moins probable jusqu'au point où les mouvements des molécules devi-
+ennent imprévisibles. On atteint alors une entropie maximale, soit une
+perte d'information totale sur les mouvements de ces molécules.
+L'entropie caractérise le désordre microscopique d'un système, son
+degré de désorganisation. Elle rend compte du degré de dispersion de
+l'énergie (thermique, chimique, etc.) au sein même du système. Selon le
+deuxième principe de la thermodynamique, l'énergie d'un système isolé
+a tendance à se disperser le plus possible sans échange d'énergie avec
+l'extérieur.
+
+La chaleur représente une manifestation dégradée de l'énergie, car sa
+dissipation entraîne une perte d'énergie libre. L'entropie constitue une
+mesure de cette dégradation ou dissipation de l'énergie. Lorsque l'en-
+tropie augmente, cela correspond à une réduction de l'énergie libre.
+L'entropie est un néologisme introduit en 1865 par le physicien Rudolf
+Clausius afin de formuler de manière concise le deuxième principe de la
+thermodynamique, à savoir que l'entropie d'un système isolé (qui ne
+reçoit pas d'énergie) ne peut qu'augmenter. Il faut fournir de l'énergie à
+un système pour réduire son entropie. Dans le système international,
+elle se mesure en joules par kelvin (J/K).
+
+Entropie
+
+----- RIGHT COLUMN -----
+L'entropie est nulle quand la température est au zéro absolu : tout est en
+ordre et plus rien ne bouge, dans une forme de mort thermodynamique.
+Par exemple, un réfrigérateur utilise une partie de l'énergie électrique
+qu'il reçoit pour réduire son entropie interne (le refroidissement corre-
+spond à une réduction de la vitesse des molécules d'air dans le réfrigéra-
+teur) et transforme le reste en chaleur qu'il transfère à l'air ambiant.
+
+Un autre exemple illustrant ce concept serait le suivant : lorsque je
+reçois un nouveau meuble en kit, l'entropie associée à ce meuble peut
+être réduite en lisant la notice de montage. En revanche, si la notice est
+manquante, l'entropie du meuble en kit augmente : je ne sais plus éval-
+uer aussi facilement l'effort requis pour le montage.
+
+L'entropie est une grandeur relative à l'observateur. En fonction de mon
+expérience, le montage du meuble va me prendre plus ou moins de
+temps. En général, la transmission d’une information, qui revient à une
+réduction d'entropie, n'est ni parfaite ni instantanée d'un observateur à
+l'autre.
+
+Cette définition exacte a le mérite d'inscrire la notion d'entropie dans le
+temps et dans l'espace et de souligner sa relativité.
+
+L'entropie est un concept encore plus abstrait que l'énergie : elle mesure
+l'incertitude d'un observateur quant à l'évolution du système qu'il ob-
+serve. Pour le commun des mortels, il s'agit de l'incertitude sur l'évo-
+lution de son environnement. Suivant son degré d'aversion à l'incer-
+titude, un individu va ressentir un stress entropique qui s'apparente à
+l'inquiétude. Un être à tendance yin, désireux de se fondre dans son env-
+ironnement, la ressentira plus fortement qu'un être à tendance yang,
+davantage tourné vers la conquête de son environnement. Je me sou-
+viens d'une réflexion de mon fils à 9 ans : « Quand Maman fait sa valise,
+elle la remplit à 60% de on-ne-sait-jamais. » Une remarque perspicace

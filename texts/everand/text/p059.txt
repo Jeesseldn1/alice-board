@@ -1,0 +1,73 @@
+# Everand page 59 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+6. Information
+L'information est une donnée qui permet de libérer ou d'économiser
+
+une quantité d'énergie. L'entropie du système observé mesure le
+manque d'information sur ce système.
+
+Avant d'illustrer cette définition par des exemples, il convient de rap-
+peler brièvement quelques notions théoriques.
+
+Tout d'abord, équivalence ne veut pas dire égalité. Dans la célèbre équa-
+tion E = mC, il y a un facteur de proportionnalité, à savoir la vitesse de la
+lumière au carré.
+
+On peut donc dire qu'une masse équivaut à une énergie mais une masse
+ne sera jamais égale à une énergie. De même, l'équation de Boltzmann S
+= k log W, relie l'entropie S à l'énergie W exprimée en J/K, soit la quantité
+d'énergie nécessaire pour faire varier la température d'un système d'un
+degré. Le facteur est ici k, la constante de Boltzmann.
+
+Le deuxième principe suggère aussi l'équivalence entre énergie et en-
+tropie, indiquant qu'il est nécessaire de fournir de l'énergie pour faire
+varier l'entropie d'un système isolé. Or, l'entropie est équivalente à l'in-
+formation, puisqu'une information se définit précisément comme une
+donnée qui permet de faire varier l'entropie d'un système.
+
+Une information est donc équivalente à une quantité d'énergie, au
+même titre qu'un objet doté d'une masse.
+
+Prenons par exemple Bob, un touriste se promenant à Paris et désirant
+se rendre au Louvre à pied, depuis son hôtel situé au nord de la ville.
+Sans recevoir d'information électronique, il tâtonne, se perd, demande
+son chemin et parvient au Louvre au bout d'une heure et demie de
+marche. Son frère jumeau Charles, parti au même moment et utilisant un
+GPS, parvient à destination en une heure. On peut en conclure que les
+données reçues par Charles constituent une information équivalente à
+
+----- RIGHT COLUMN -----
+l'énergie d’une demi-heure de marche, soit l'énergie que Charles a
+économisée grâce à l'information fournie par le GPS.
+
+Une information fausse correspond à une énergie négative car elle
+débouche sur un gaspillage d'énergie au lieu d’une économie d'énergie.
+L'information se collecte par l'attention, qui est la mise en œuvre de la
+puissance du cerveau. Or, une puissance est un flux d'énergie qui s'ex-
+prime en joules par seconde. L'attention multipliée par une durée corre-
+spond donc à une énergie.
+
+Nous utilisons cette énergie pour réduire notre entropie, c'est-à-dire
+notre incertitude sur l'évolution de notre environnement. En d'autres
+termes, capturer notre attention revient à capturer une partie de notre
+énergie. Capturer nos informations, comme peuvent le faire Facebook
+ou d'autres réseaux sociaux, correspond aussi à la capture d'une partie
+de notre énergie, celle que nous avons consacrée à collecter ces don-
+nées pour réduire notre entropie. Ces réseaux deviennent les fabricants
+et les éditeurs de nos identités numériques.
+
+Les réseaux sociaux capturent essentiellement nos données comporte-
+mentales et d'intention, mais il existe un autre type d'information partic-
+ulièrement précieux : la monnaie sous forme numérique, créée, con-
+servée et gérée par les banques. La monnaie numérique est une infor-
+mation qui représente notre travail. Avec la monnaie-crédit, les banques
+monétisent une énergie future, celle que nous devons fournir pour rem-
+bourser.
+
+Comme une quantité de monnaie représente une quantité d'énergie,
+nous pouvons dire que la capture de données se traduit par une capture
+quasi-monétaire. Ceci explique l'enrichissement phénoménal des GAFAM
+qui ne se compare justement qu'à celui des banques.
+
+Tout comme l'énergie, l'information peut se présenter sous forme de

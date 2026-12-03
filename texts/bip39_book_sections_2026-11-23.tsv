@@ -1,0 +1,616 @@
+section	word_fr	rank	word_en	page_or_note
+1	achat	29	adjust	body p95
+1	acheter	30	admit	inside p158×2; caption p158; body p95; body p151; body p158
+1	acquérir	34	aerobic	body p95; body p154
+1	actif	37	afraid	body p151; body p165
+1	adulte	51	alien	body p67
+1	affecter	56	alone	body p50
+1	ajuster	73	animal	body p116×2
+1	amateur	89	arch	body p165
+1	ampleur	100	arrest	inside p95
+1	analyse	102	arrow	body p291
+1	angle	108	aspect	body p244
+1	animal	111	assist	body p244
+1	appuyer	129	avoid	body p244
+1	argent	136	axis	body p116
+1	article	148	bar	body p37
+1	aspect	149	barely	body p291
+1	assurer	156	beach	body p154; body p116×2
+1	atelier	160	become	body p50×2
+1	atome	161	beef	body p291; body p74
+1	automne	174	between	inside p291
+1	avenir	179	bind	body p50
+1	baguette	194	blouse	inside p158×3; caption p158; body p158
+1	bénéfice	221	breeze	body p151×2
+1	bilan	234	brush	inside p151×2; body p154; body p165×6
+1	bonheur	261	calm	body p67
+1	bourse	272	capable	body p95
+1	boutique	274	captain	body p50×4
+1	caisson	313	check	body p22×3; body p24
+1	capable	329	cinnamon	body p154
+1	capter	333	civil	body p41
+1	carbone	336	clarify	body p165×2
+1	central	358	coach	body p116
+1	chaleur	367	column	body p291; body p37
+1	chapitre	370	comfort	body p17
+1	chose	389	correct	body p158×3; body p74
+1	classe	408	cream	body p154
+1	cycle	494	diet	body p41×2
+1	décider	510	distance	body p165
+1	décrire	513	divorce	body p74
+1	désert	544	dumb	body p154
+1	désigner	545	dune	body p151×2
+1	dicter	560	echo	body p165
+1	diminuer	567	egg	body p67
+1	domaine	581	embrace	body p74
+1	donner	586	empty	inside p291
+1	durable	606	entry	body p25
+1	échelle	612	erase	inside p17
+1	école	617	escape	body p37
+1	économie	618	essay	body p17; sommaire heading on p2 (next to the cover, not inside it); back-cover blurb (print only; running text)
+1	éléphant	642	expand	body p50
+1	élève	643	expect	inside p291
+1	émission	653	face	body p95
+1	énergie	670	father	inside p17; inside p2; inside p37×6; inside p116×5; body p154; body p165×10; body p67; body p50×4; body p116×9; body p244; body p37×20; body p74×4; body p41×6; body p17×7; sommaire heading on p2×3 (next to the cover, not inside it); copyright-page title on p5 (front-matter title, recorded in TSV notes); back-cover blurb×6 (print only; running text)
+1	enfance	671	fatigue	body p67×2
+1	enseigne	685	few	body p244
+1	équipe	713	flip	body p50×2
+1	espèce	720	fly	body p41×2
+1	esprit	723	fog	body p154; body p37
+1	essence	726	follow	body p37
+1	étanche	734	forum	body p22×2
+1	évidence	754	funny	body p50
+1	exact	758	gadget	body p154
+1	exemple	766	garden	body p151; body p154; body p165; body p50; body p116; body p74
+1	explorer	775	general	body p41
+1	flèche	840	happy	body p67
+1	fossile	856	helmet	inside p116; body p165
+1	froid	877	horn	body p25
+1	futur	888	humble	body p151; body p116; body p244
+1	géant	899	icon	body p74
+1	général	903	ignore	body p95; body p37
+1	grand	937	insect	body p37; body p25×2
+1	groupe	948	island	body p244
+1	hasard	969	jungle	body p154
+1	hélium	970	junior	body p37
+1	hiver	982	kingdom	inside p291
+1	horizon	990	knife	body p151
+1	humain	998	lake	body p244×2
+1	image	1012	lazy	body p244
+1	indice	1030	level	inside p158; caption p158; body p158
+1	joindre	1083	mansion	inside p244
+1	laisser	1110	melt	body p22
+1	langage	1116	merge	body p151; body p291; body p37
+1	libre	1135	miss	inside p37; body p37×3
+1	limite	1144	moment	body p95; body p37
+1	logique	1157	mountain	body p165
+1	lointain	1158	mouse	body p151; body p67
+1	lumière	1173	myth	body p74
+1	magasin	1180	nature	body p50
+1	magique	1182	neck	body p74
+1	maintien	1185	neglect	body p154
+1	manuel	1199	noise	inside p116
+1	matière	1211	nuclear	body p37×3
+1	médecin	1220	observe	body p37
+1	meilleur	1223	occur	body p95
+1	mémoire	1227	off	body p154; body p67; body p244
+1	mesure	1237	once	inside p95; inside p24; caption p25; body p67; body p50×2; body p116; body p17×3
+1	métier	1241	only	inside p244
+1	milieu	1248	orbit	body p41
+1	miracle	1256	ostrich	body p116×2
+1	monnaie	1265	own	inside p2; body p95×4; body p151; body p154×2; body p116×7; body p17×2; sommaire heading on p2×3 (next to the cover, not inside it); copyright-page title on p5 (front-matter title, recorded in TSV notes); back-cover blurb (print only; running text)
+1	montagne	1268	oyster	body p154; body p67
+1	motif	1275	palm	body p244
+1	mutuel	1292	pause	body p291
+1	mystère	1295	peace	body p37
+1	nature	1303	people	body p95; body p116; body p244; body p37; body p24
+1	niveau	1322	pioneer	body p67×2; body p50; body p37
+1	nombreux	1329	plastic	inside p50; body p151
+1	nouveau	1336	plunge	body p67
+1	observer	1352	pottery	body p244; body p74; body p25
+1	océan	1358	predict	body p244
+1	opérer	1381	prosper	body p165
+1	optique	1386	pudding	body p17
+1	outil	1404	quarter	inside p50; body p50
+1	ouvrage	1406	quick	body p95; body p37
+1	parler	1431	ready	body p154
+1	parole	1432	real	inside p291
+1	passion	1438	recipe	back-cover blurb (print only; running text)
+1	payer	1445	region	body p95; body p154
+1	petit	1470	response	body p95×2
+1	physique	1478	reward	inside p116; body p67; body p291×2; body p37; body p74×2
+1	pierre	1482	rice	inside p2; back-cover blurb (print only; running text)
+1	pluie	1506	rotate	inside p165
+1	posséder	1526	salt	body p95
+1	pratique	1538	scan	body p74
+1	prédire	1540	scatter	body p244; body p22
+1	prénom	1543	school	body p244
+1	primitif	1547	scout	body p74
+1	progrès	1555	seat	body p154; sommaire heading on p2 (next to the cover, not inside it)
+1	propre	1560	seed	body p244
+1	public	1568	sentence	body p151; back-cover blurb×2 (print only; running text)
+1	puiser	1570	service	body p50
+1	réaliser	1602	sight	body p151
+1	recevoir	1604	silent	inside p291; body p50
+1	rentrer	1638	smile	body p50
+1	réserve	1645	snow	body p116
+1	rester	1649	sock	body p244
+1	richesse	1662	soul	body p17×2
+1	risque	1670	spawn	body p154; body p116×2
+1	rivière	1673	speed	body p244
+1	science	1728	subject	body p244; back-cover blurb (print only; running text)
+1	semaine	1743	supply	body p67; body p244
+1	séquence	1751	suspect	inside p41
+1	service	1757	swear	body p151; body p116
+1	siècle	1763	sword	body p154; body p37
+1	silence	1768	table	inside p291
+1	simple	1770	tag	body p50
+1	situer	1776	target	body p165
+1	soleil	1783	tell	inside p165; body p291
+1	source	1802	thrive	inside p158; inside p95; inside p17; inside p116; body p244
+1	stable	1810	timber	body p154; body p50; body p25×2
+1	succès	1823	toilet	body p154
+1	symbole	1839	total	body p291
+1	système	1843	town	body p165; body p67×5; body p50×4; body p116×3; body p244×3; body p22×3; body p25×2
+1	tangible	1853	travel	body p37
+1	temporel	1866	truck	body p151
+1	théorie	1878	turkey	body p291×2; body p24; back-cover blurb (print only; running text)
+1	travail	1914	upset	inside p158×2; inside p116; caption p158; body p158; body p165; body p50; body p37
+1	trésor	1917	usage	body p151
+1	unique	1949	vicious	body p95
+1	univers	1951	video	body p74×5
+1	usage	1955	violin	body p95; body p291; body p74
+1	utile	1959	visit	body p151; body p154×2; body p165×4; body p37
+1	vertu	1995	welcome	body p67
+1	vision	2018	wire	body p116
+1	vitesse	2022	witness	body p67; body p74
+1	voyage	2040	year	body p50
+2	torche	1896	undo	NOT_IN_BOOK; year 1896 = Athens (summer); Rank is an Olympic year; word not printed in the captured book.
+2	torrent	1900	uniform	NOT_IN_BOOK; year 1900 = Paris (summer); Rank is an Olympic year; word not printed in the captured book.
+2	toucher	1904	unknown	NOT_IN_BOOK; year 1904 = St. Louis (summer); Rank is an Olympic year; word not printed in the captured book.
+2	traction	1908	unveil	IN_BOOK; year 1908 = London (summer); Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p179; total 1
+2	train	1912	upon	IN_BOOK; year 1912 = Stockholm (summer); Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p189, p233, p236; total 3
+2	tribunal	1920	useful	NOT_IN_BOOK; year 1920 = Antwerp (summer); Rank is an Olympic year; word not printed in the captured book.
+2	tripler	1924	vacant	NOT_IN_BOOK; year 1924 = Paris summer / Chamonix winter; Rank is an Olympic year; word not printed in the captured book.
+2	tronc	1928	valley	NOT_IN_BOOK; year 1928 = Amsterdam summer / St. Moritz winter; Rank is an Olympic year; word not printed in the captured book.
+2	tulipe	1932	vapor	NOT_IN_BOOK; year 1932 = Los Angeles summer / Lake Placid winter; Rank is an Olympic year; word not printed in the captured book.
+2	tuteur	1936	vehicle	NOT_IN_BOOK; year 1936 = Berlin summer / Garmisch winter; Rank is an Olympic year; word not printed in the captured book.
+2	union	1948	vibrant	IN_BOOK; year 1948 = London summer / St. Moritz winter; Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p86, p102, p185, p229, p231; total 5
+2	uranium	1952	view	IN_BOOK; year 1952 = Helsinki summer / Oslo winter; Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p86; total 1
+2	usine	1956	virtual	NOT_IN_BOOK; year 1956 = Melbourne summer / Cortina winter; Rank is an Olympic year; word not printed in the captured book.
+2	utopie	1960	visual	NOT_IN_BOOK; year 1960 = Rome summer / Squaw Valley winter; Hail Mary. Registry birth year (societe.com / pappers, May 1960). Not on the author's own sites. Word utopie is NOT in the book (only « dystopie » on p229).
+2	vague	1964	voice	NOT_IN_BOOK; year 1964 = Tokyo summer / Innsbruck winter; No bio tie found. vague is NOT in the 558; it appears only as a plural in the captured text.
+2	valable	1968	vote	NOT_IN_BOOK; year 1968 = Mexico City summer / Grenoble winter; Rank is an Olympic year; word not printed in the captured book.
+2	vampire	1972	wait	NOT_IN_BOOK; year 1972 = Munich summer / Sapporo winter; Rank is an Olympic year; word not printed in the captured book.
+2	vaseux	1976	want	NOT_IN_BOOK; year 1976 = Montreal summer / Innsbruck winter; Rank is an Olympic year; word not printed in the captured book.
+2	vedette	1980	wash	NOT_IN_BOOK; year 1980 = Moscow summer / Lake Placid winter; WEAK. Enters Polytechnique, promo X80. High as a bio fact; word vedette is NOT in the book. Mapping is 1980, not 1984.
+2	véloce	1984	wave	NOT_IN_BOOK; year 1984 = Los Angeles summer / Sarajevo winter; WEAK / unverified Télécom years. Word véloce is not in the book. Do not confuse with vedette (1980).
+2	venimeux	1988	wear	NOT_IN_BOOK; year 1988 = Seoul summer / Calgary winter; Rank is an Olympic year; word not printed in the captured book.
+2	vernir	1992	wedding	NOT_IN_BOOK; year 1992 = Barcelona summer / Albertville winter; Unverified (possible MBA end; Albertville has no sourced personal link). vernir not in the book.
+2	verser	1994	weird	NOT_IN_BOOK; year 1994 = Lillehammer (winter; first staggered winter Games); Author-side: return to France, joins RTL; DirecTV launch. Used in earlier year sweeps. verser is not in the book.
+2	veston	1996	west	NOT_IN_BOOK; year 1996 = Atlanta (summer); Author-side: TPS launch and Canal+ move. veston is not in the book.
+2	vétuste	1998	whale	IN_BOOK; year 1998 = Nagano (winter); Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p88; total 1
+2	vexer	2000	wheat	NOT_IN_BOOK; year 2000 = Sydney (summer); Rank is an Olympic year; word not printed in the captured book.
+2	viande	2002	when	NOT_IN_BOOK; year 2002 = Salt Lake City (winter); Rank is an Olympic year; word not printed in the captured book.
+2	vidange	2004	whip	NOT_IN_BOOK; year 2004 = Athens (summer); Rank is an Olympic year; word not printed in the captured book.
+2	vignette	2006	wide	NOT_IN_BOOK; year 2006 = Turin (winter); Rank is an Olympic year; word not printed in the captured book.
+2	vilain	2008	wife	NOT_IN_BOOK; year 2008 = Beijing (summer); Rank is an Olympic year; word not printed in the captured book.
+2	vinaigre	2010	will	NOT_IN_BOOK; year 2010 = Vancouver (winter); Rank is an Olympic year; word not printed in the captured book.
+2	vipère	2012	window	NOT_IN_BOOK; year 2012 = London (summer); WEAK. First Bitcoin books and talks; leaves Ex Machina. High as a bio fact; word vipère is NOT in the book.
+2	virtuose	2014	wing	NOT_IN_BOOK; year 2014 = Sochi (winter); Medium: Bitcoin-Central renamed Paymium. virtuose not in the book.
+2	visage	2016	winner	NOT_IN_BOOK; year 2016 = Rio (summer); Rank is an Olympic year; word not printed in the captured book.
+2	vision	2018	wire	IN_BOOK; year 2018 = Pyeongchang (winter); SOLID preferred 15-16. SOLID / preferred. Blockchain.io founding and ICO. Word vision is in the book (8 exact prints). Pages: p99, p116, p167, p207, p221, p246, p249, p272; total 8
+2	visuel	2020	wise	NOT_IN_BOOK; year 2020 = Tokyo (summer; held in 2021); Official Tokyo year; Games held in 2021. visuel not in the book.
+2	vital	2021	wish	NOT_IN_BOOK; year 2021 = Tokyo 2020 actually held; optional only; not in the official 50-year Olympic list used in G25.
+2	vitesse	2022	witness	IN_BOOK; year 2022 = Beijing (winter); SOLID preferred 15-16. SOLID / preferred. Paymium 10-year relaunch; Blockchain.io merged into Paymium. Word vitesse is in the book (18 exact prints). Year digits also appear in the book. Pages: p19, p48, p59, p67, p69×3, p72×3, p74, p160×3, p162, p176, p251, p259; total 18
+2	vitrine	2024	woman	NOT_IN_BOOK; year 2024 = Paris (summer); Book publication and Paris Games. High as a life event but a little circular. Word vitrine is not in the book. Dropped from the primary pair. Year digits appear in the book (p97, p264, p296, p298).
+2	vivipare	2026	wood	NOT_IN_BOOK; year 2026 = Milano-Cortina (winter; scheduled); Rank is an Olympic year; word not printed in the captured book.
+2	voguer	2028	word	NOT_IN_BOOK; year 2028 = Los Angeles (summer; scheduled); Rank is an Olympic year; word not printed in the captured book.
+2	voisin	2030	world	IN_BOOK; year 2030 = French Alps (winter; scheduled); Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p118, p133, p259; total 3
+2	volaille	2032	worth	NOT_IN_BOOK; year 2032 = Brisbane (summer; scheduled); Rank is an Olympic year; word not printed in the captured book.
+2	voltiger	2034	wreck	NOT_IN_BOOK; year 2034 = Utah (winter; scheduled); Rank is an Olympic year; word not printed in the captured book.
+2	vorace	2036	wrist	NOT_IN_BOOK; year 2036 = summer, host not used in our packs; Rank is an Olympic year; word not printed in the captured book.
+2	voter	2038	wrong	IN_BOOK; year 2038 = winter, host not used in our packs; Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p128; total 1
+2	voyage	2040	year	IN_BOOK; year 2040 = summer, host not used in our packs; Rank is an Olympic year; no sourced author-bio tie used in our packs. Pages: p50, p69, p72; total 3
+2	wagon	2042	you	NOT_IN_BOOK; year 2042 = winter, host not used in our packs; Rank is an Olympic year; word not printed in the captured book.
+2	yacht	2044	youth	NOT_IN_BOOK; year 2044 = summer, host not used in our packs; Rank is an Olympic year; word not printed in the captured book.
+2	zénith	2046	zero	NOT_IN_BOOK; year 2046 = winter, host not used in our packs; Rank is an Olympic year; word not printed in the captured book.
+2	zoologie	2048	zoo	NOT_IN_BOOK; year 2048 = summer, host not used in our packs; Rank is an Olympic year; word not printed in the captured book.
+3	abdiquer	3	able	open, weak. Allier = 03, third INSEE cradle, spillover from northeast Creuse (Boussac / Gouzon), not an independent cradle. Printed once (p267, chapter 30). No public hunter post leads with this. In book, total 1; body p267; pic none.
+3	abolir	5	above	Wider catalogue only (rank = département 05 Hautes-Alpes); no special name tie. In book, total 2; p215, p226.
+3	aboutir	7	absorb	Wider catalogue only (rank = département 07 Ardèche); no special name tie. In book, total 3; p30, p276, p293.
+3	absence	14	accuse	Wider catalogue only (rank = département 14 Calvados); no special name tie. In book, total 19; p78×2, p99, p125, p182, p186×4, p191×2, p209, p212×2, p218, p221×2, p224, p231.
+3	absolu	15	achieve	Wider catalogue only (rank = département 15 Cantal); no special name tie. In book, total 6; p48, p81, p133, p198×2, p264.
+3	absurde	16	acid	Wider catalogue only (rank = département 16 Charente); no special name tie. In book, total 6; p69, p186, p215×2, p224, p279.
+3	académie	19	across	open, weak. Corrèze = 19, a département that borders Creuse. Printed once, end matter only (p283, bibliography). Geographic neighbour, not a surname cradle. In book, total 1; body p283; pic none. Notes: exact form found only in end matter (p281+)
+3	accabler	22	actor	tested ±1, not in book. Rank 22, one below accepter. Not a département number that is tied to the name (Côtes-d'Armor is 22). Packed in recon30 as typo / 2015-style hand-error insurance. Not in the book. 0 hits. Not in the captured 558.
+3	accepter	23	actress	LOCK / preferred. Creuse = 23, top INSEE cradle of the surname Noizat (1891–2000). Combines clue 3 (département) with clue 11 (name). Printed 5× in the book, including once at the opening of chapter 4 (p34). In book, total 5; body p34, p102, p186, p193, p229; pic none.
+3	acclamer	24	actual	tested ±1, not in book. Rank 24, one above accepter. Dordogne is département 24, which is not a Noizat cradle. Same recon30 insurance. Not in the book. 0 hits. Not in the captured 558.
+3	accuser	27	addict	Wider catalogue only (rank = département 27 Eure); no special name tie. In book, total 1; p78.
+3	achat	29	adjust	Wider catalogue only (rank = département 29 Finistère); no special name tie. In book, total 7; p88×2, p95, p104, p118, p264, p283.
+3	acheter	30	admit	Wider catalogue only (rank = département 30 Gard); no special name tie. In book, total 12; p72, p95, p107, p113, p130, p133×2, p151, p158.
+3	acier	32	advance	Wider catalogue only (rank = département 32 Gers); no special name tie. In book, total 1; p43.
+3	acquérir	34	aerobic	Wider catalogue only (rank = département 34 Hérault); no special name tie. In book, total 4; p95, p118, p154, p264.
+3	acteur	36	afford	open, not in book. Indre = 36, second INSEE cradle of the surname. The word is not in the captured book. Not in the captured 558.
+3	actif	37	afraid	Wider catalogue only (rank = département 37 Indre-et-Loire); no special name tie. In book, total 2; p151, p165.
+3	adepte	39	age	Wider catalogue only (rank = département 39 Jura); no special name tie. In book, total 1; p289.
+3	admettre	44	air	Wider catalogue only (rank = département 44 Loire-Atlantique); no special name tie. In book, total 2; p201, p293.
+3	adopter	46	aisle	Wider catalogue only (rank = département 46 Lot); no special name tie. In book, total 3; p262, p272, p289.
+3	adresse	49	alcohol	Wider catalogue only (rank = département 49 Maine-et-Loire); no special name tie. In book, total 1; p281.
+3	adulte	51	alien	Wider catalogue only (rank = département 51 Marne); no special name tie. In book, total 3; p15×2, p67.
+3	affaire	55	almost	Wider catalogue only (rank = département 55 Meuse); no special name tie. In book, total 1; p279.
+3	affecter	56	alone	Wider catalogue only (rank = département 56 Morbihan); no special name tie. In book, total 1; p50.
+3	affiche	57	alpha	Wider catalogue only (rank = département 57 Moselle); no special name tie. In book, total 1; p108.
+3	agacer	60	alter	open, not in book. Oise = 60. A phonetic hunter stretch on the name, already logged as weak. Word not in the book. Not in the captured 558.
+3	agréable	65	amount	Wider catalogue only (rank = département 65 Hautes-Pyrénées); no special name tie. In book, total 1; p267.
+3	aider	67	analyst	Wider catalogue only (rank = département 67 Bas-Rhin); no special name tie. In book, total 1; p233.
+3	aimable	70	anger	Wider catalogue only (rank = département 70 Haute-Saône); no special name tie. In book, total 1; p174.
+3	aisance	71	angle	Wider catalogue only (rank = département 71 Saône-et-Loire); no special name tie. In book, total 2; p72, p209.
+3	ajouter	72	angry	Wider catalogue only (rank = département 72 Sarthe); no special name tie. In book, total 1; p27.
+3	ajuster	73	animal	Wider catalogue only (rank = département 73 Savoie); no special name tie. In book, total 4; p86, p104, p116×2.
+3	alchimie	75	announce	open, not in book. Paris = 75, only if département d'origine were a Paris birthplace. dallax implies Paris schooling (lycée Condorcet), not birth. coinaute's « Né à Paris en 1974 » is a false bio. Word not in the book. Not in the captured 558.
+3	alerte	76	annual	Wider catalogue only (rank = département 76 Seine-Maritime); no special name tie. In book, total 1; p212.
+3	amateur	89	arch	Wider catalogue only (rank = département 89 Yonne); no special name tie. In book, total 1; p165.
+3	amiral	95	armed	open, not in book. Val-d'Oise = 95. Same weak phonetic stretch. Word not in the book. Not in the captured 558.
+3	creuser	470	deny	open, not in book. The verb of Creuse. Hunters noted that « creuse » is printed (p220, « creuse l'écart ») but that token is the verb form creuse, not the list word creuser. creuser itself is not in the 558. Not in the captured 558.
+3	noisette	1327	place	open, not in book. Wordplay on Noizat ≈ noisette. Floated by hunters. In the French list (rank 1327) but not in the captured book. Not in the captured 558.
+3	pierre	1482	rice	open, name-only. The author's first name (clue 11 only; ignores clue 3). On the front cover and in the bio, always the given name, not the common noun « stone ». Hunters' common pick; prior D templates had 0 hits. In book, total 4; body p220, p251, p281; pic p2. Notes: front-cover image word; every captured print is the given name Pierre (cover and p281: Pierre Noizat; p220: 'un titre de Pierre …'; p251: tokenised from 'Pierre-Marie Lledo'), not the common noun; end matter (p281–p298): p281:1
+3	querelle	1580	shell	open, not in book. Wordplay on Noizat → « noise » / querelle. In the French list (rank 1580) but not in the captured book. Not in the captured 558.
+4	amour	97	army	PREFERRED 18-19 pool. sommaire p3; also body p171×6, p174×3, p233×5, p272
+4	bonheur	261	calm	PREFERRED 18-19 pool. sommaire p3; also body p67, p171×4, p176×14, p179×4, p279
+4	économie	618	essay	PREFERRED 18-19 pool. sommaire p2; also body p7, p10×2, p17, p59, p62×3, p77, p78×3, p83, p88, p97, p99, p104, p107, p128, p130, p143×2, p156×2, p193, p196, p204, p2
+4	énergie	670	father	In the sommaire but usually reserved (énergie also 20; monnaie also 13–14). sommaire p2×3; also body p7×11, p10×8, p12×31, p15×6, p16, p17×7, p18×5, p19×7, p27×5, p30×26, p32×9, p34×8, p37×20, p39×28, p41×6, p43×8, p45×7,
+4	monnaie	1265	own	In the sommaire but usually reserved (énergie also 20; monnaie also 13–14). sommaire p2×3; also body p7, p17×2, p30, p59×4, p77, p78×2, p81×3, p83×4, p86×6, p88×5, p92×10, p95×4, p97×5, p99×10, p102, p104×4, p107, p108×16
+4	progrès	1555	seat	PREFERRED 18-19 pool. sommaire p2; also body p7, p15, p81, p102, p104×2, p133, p136×7, p141×4, p154, p167×2, p193, p198, p259×2, p276×3
+4	science	1728	subject	PREFERRED 18-19 pool. sommaire p3; also body p10×3, p57, p111×2, p133, p160, p174, p176, p186, p204×7, p207×4, p209×2, p212×5, p244, p279×2, p281×3, p283
+5	aboutir	7	absorb	Partie I (ch1–8) p17–p77: p30
+5	absence	14	accuse	in chapter 11. ch11 Monnaie p108–p135: p125 | Partie II (ch9–16) p78–p170: p78, p99, p125
+5	absolu	15	achieve	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie I (ch1–8) p17–p77: p48 | Partie II (ch9–16) p78–p170: p81, p133
+5	absurde	16	acid	Partie I (ch1–8) p17–p77: p69
+5	accepter	23	actress	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34 | Partie II (ch9–16) p78–p170: p102
+5	accuser	27	addict	Partie II (ch9–16) p78–p170: p78
+5	achat	29	adjust	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie II (ch9–16) p78–p170: p88, p95, p104, p118
+5	acheter	30	admit	in chapter 11. ch11 Monnaie p108–p135: p113, p130, p133 | Partie I (ch1–8) p17–p77: p72 | Partie II (ch9–16) p78–p170: p95, p107, p113, p130, p133, p151, p158
+5	acier	32	advance	in chapter 4. ch4 Énergie p34–p44: p43 | Partie I (ch1–8) p17–p77: p43
+5	acquérir	34	aerobic	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie II (ch9–16) p78–p170: p95, p118, p154
+5	actif	37	afraid	Partie II (ch9–16) p78–p170: p151, p165
+5	adulte	51	alien	Partie I (ch1–8) p17–p77: p67
+5	affecter	56	alone	Partie I (ch1–8) p17–p77: p50
+5	affiche	57	alpha	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	aisance	71	angle	Partie I (ch1–8) p17–p77: p72
+5	ajouter	72	angry	Partie I (ch1–8) p17–p77: p27
+5	ajuster	73	animal	in chapter 11. ch11 Monnaie p108–p135: p116 | Partie II (ch9–16) p78–p170: p86, p104, p116
+5	amateur	89	arch	Partie II (ch9–16) p78–p170: p165
+5	ampleur	100	arrest	Partie II (ch9–16) p78–p170: p95
+5	anarchie	104	artefact	Partie II (ch9–16) p78–p170: p78
+5	angle	108	aspect	in chapter 11. ch11 Monnaie p108–p135: p130 | Partie II (ch9–16) p78–p170: p130
+5	appareil	126	autumn	Partie I (ch1–8) p17–p77: p30
+5	appuyer	129	avoid	in chapter 11. ch11 Monnaie p108–p135: p125 | Partie II (ch9–16) p78–p170: p125
+5	argent	136	axis	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p116, p130 | Partie II (ch9–16) p78–p170: p104, p107, p108, p116, p130
+5	armement	139	bacon	Partie II (ch9–16) p78–p170: p92
+5	arriver	144	ball	Partie II (ch9–16) p78–p170: p136
+5	article	148	bar	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p27, p37
+5	aspect	149	barely	Partie II (ch9–16) p78–p170: p99
+5	assurer	156	beach	in chapter 11. ch11 Monnaie p108–p135: p108, p113, p116 | Partie II (ch9–16) p78–p170: p102, p108, p113, p116, p141, p154
+5	atelier	160	become	Partie I (ch1–8) p17–p77: p50
+5	atome	161	beef	Partie I (ch1–8) p17–p77: p30, p74
+5	attaque	164	behave	in chapter 11. ch11 Monnaie p108–p135: p135 | Partie II (ch9–16) p78–p170: p78, p135
+5	avenir	179	bind	Partie I (ch1–8) p17–p77: p50
+5	aveugle	181	bird	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie I (ch1–8) p17–p77: p69 | Partie II (ch9–16) p78–p170: p128
+5	baguette	194	blouse	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie II (ch9–16) p78–p170: p118, p158, p160
+5	bancaire	201	boil	Partie II (ch9–16) p78–p170: p91, p92, p97, p162, p167
+5	banquier	205	book	Partie II (ch9–16) p78–p170: p92, p99
+5	barque	209	borrow	Partie II (ch9–16) p78–p170: p169
+5	barrage	210	boss	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	bateau	214	boy	Partie II (ch9–16) p78–p170: p169
+5	bénéfice	221	breeze	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie II (ch9–16) p78–p170: p128, p151, p167
+5	bilan	234	brush	Partie II (ch9–16) p78–p170: p104, p151, p154, p162, p165
+5	binaire	237	budget	Partie I (ch1–8) p17–p77: p55
+5	bonheur	261	calm	Partie I (ch1–8) p17–p77: p67
+5	bourse	272	capable	Partie II (ch9–16) p78–p170: p95, p156
+5	boutique	274	captain	Partie I (ch1–8) p17–p77: p50
+5	branche	276	carbon	Partie I (ch1–8) p17–p77: p62
+5	cadre	310	chase	in chapter 11. ch11 Monnaie p108–p135: p113, p125, p128 | Partie I (ch1–8) p17–p77: p53 | Partie II (ch9–16) p78–p170: p99, p113, p125, p128
+5	caisson	313	check	Partie I (ch1–8) p17–p77: p22, p24
+5	calculer	314	cheese	Partie II (ch9–16) p78–p170: p146, p160
+5	capable	329	cinnamon	Partie II (ch9–16) p78–p170: p154
+5	capter	333	civil	in chapter 4. ch4 Énergie p34–p44: p41, p43 | Partie I (ch1–8) p17–p77: p30, p41, p43, p53, p55, p64 | Partie II (ch9–16) p78–p170: p167
+5	carbone	336	clarify	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39 | ch11 Monnaie p108–p135: p120 | Partie I (ch1–8) p17–p77: p39 | Partie II (ch9–16) p78–p170: p120, p139, p165
+5	central	358	coach	in chapter 11. ch11 Monnaie p108–p135: p116, p123, p128 | Partie I (ch1–8) p17–p77: p72 | Partie II (ch9–16) p78–p170: p116, p123, p128, p136
+5	cercle	359	coast	in chapter 11. ch11 Monnaie p108–p135: p123 | Partie I (ch1–8) p17–p77: p30 | Partie II (ch9–16) p78–p170: p102, p123, p167
+5	cerveau	363	coil	Partie I (ch1–8) p17–p77: p59, p69, p72
+5	chaleur	367	column	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37, p39 | ch11 Monnaie p108–p135: p133 | Partie I (ch1–8) p17–p77: p18, p19, p30, p37, p39, p48, p55 | Partie II (ch9–16) p78–p170: p133
+5	chapitre	370	comfort	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie I (ch1–8) p17–p77: p17, p27 | Partie II (ch9–16) p78–p170: p88, p111
+5	charbon	371	comic	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	chercher	379	consider	Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p92
+5	chiffre	382	cook	Partie II (ch9–16) p78–p170: p97
+5	choisir	388	corn	in chapter 11. ch11 Monnaie p108–p135: p125, p128 | Partie I (ch1–8) p17–p77: p30 | Partie II (ch9–16) p78–p170: p125, p128
+5	chose	389	correct	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie I (ch1–8) p17–p77: p27, p64, p74 | Partie II (ch9–16) p78–p170: p83, p91, p107, p108, p146, p158, p162
+5	circuler	398	coyote	Partie II (ch9–16) p78–p170: p104
+5	classe	408	cream	Partie II (ch9–16) p78–p170: p154
+5	climat	412	cricket	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34 | Partie II (ch9–16) p78–p170: p81
+5	confier	439	cycle	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	correct	452	debris	Partie II (ch9–16) p78–p170: p102
+5	cristal	474	depth	Partie I (ch1–8) p17–p77: p27
+5	critère	475	deputy	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie I (ch1–8) p17–p77: p62 | Partie II (ch9–16) p78–p170: p78, p118
+5	croire	476	derive	Partie I (ch1–8) p17–p77: p64
+5	crucial	479	design	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie I (ch1–8) p17–p77: p57 | Partie II (ch9–16) p78–p170: p108
+5	cuivre	486	device	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108, p141
+5	cycle	494	diet	in chapter 4. ch4 Énergie p34–p44: p41 | Partie I (ch1–8) p17–p77: p41, p72
+5	danger	499	dinner	Partie I (ch1–8) p17–p77: p53
+5	décembre	508	disorder	Partie II (ch9–16) p78–p170: p102
+5	décider	510	distance	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p78, p107, p133, p143, p165, p167
+5	décrire	513	divorce	Partie I (ch1–8) p17–p77: p74 | Partie II (ch9–16) p78–p170: p139
+5	demander	528	draft	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p99, p133
+5	dépenser	536	drill	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p113 | Partie II (ch9–16) p78–p170: p91, p108, p113
+5	déplacer	538	drip	Partie I (ch1–8) p17–p77: p48 | Partie II (ch9–16) p78–p170: p83
+5	descente	543	duck	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39
+5	désert	544	dumb	Partie I (ch1–8) p17–p77: p45 | Partie II (ch9–16) p78–p170: p83, p154
+5	désigner	545	dune	Partie II (ch9–16) p78–p170: p151
+5	devenir	554	early	Partie I (ch1–8) p17–p77: p55 | Partie II (ch9–16) p78–p170: p81, p88
+5	devoir	556	earth	Partie II (ch9–16) p78–p170: p102
+5	dialogue	558	east	Partie I (ch1–8) p17–p77: p72
+5	dicter	560	echo	Partie II (ch9–16) p78–p170: p165
+5	différer	561	ecology	Partie II (ch9–16) p78–p170: p99
+5	diminuer	567	egg	Partie I (ch1–8) p17–p77: p55, p67 | Partie II (ch9–16) p78–p170: p81, p86, p107
+5	dioxyde	568	eight	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39 | Partie II (ch9–16) p78–p170: p139
+5	disposer	572	electric	Partie I (ch1–8) p17–p77: p19 | Partie II (ch9–16) p78–p170: p91
+5	diviser	576	elevator	Partie II (ch9–16) p78–p170: p88
+5	domaine	581	embrace	Partie I (ch1–8) p17–p77: p74 | Partie II (ch9–16) p78–p170: p81
+5	double	595	engage	Partie II (ch9–16) p78–p170: p162
+5	durable	606	entry	Partie I (ch1–8) p17–p77: p25 | Partie II (ch9–16) p78–p170: p99, p136
+5	échelle	612	erase	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p43 | ch11 Monnaie p108–p135: p118, p130 | Partie I (ch1–8) p17–p77: p17, p43, p64 | Partie II (ch9–16) p78–p170: p78, p97, p118, p130, p139
+5	école	617	escape	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37 | Partie II (ch9–16) p78–p170: p102
+5	économie	618	essay	in chapter 11. ch11 Monnaie p108–p135: p128, p130 | Partie I (ch1–8) p17–p77: p17, p59, p62, p77 | Partie II (ch9–16) p78–p170: p78, p83, p88, p97, p99, p104, p107, p128, p130, p143, p156
+5	effort	632	exclude	Partie I (ch1–8) p17–p77: p48
+5	élargir	639	exist	Partie II (ch9–16) p78–p170: p141
+5	éléphant	642	expand	Partie I (ch1–8) p17–p77: p50
+5	élève	643	expect	Partie II (ch9–16) p78–p170: p139, p143
+5	émission	653	face	in chapter 11. ch11 Monnaie p108–p135: p125 | Partie II (ch9–16) p78–p170: p83, p92, p95, p125
+5	émotion	655	fade	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	emprise	660	fame	Partie II (ch9–16) p78–p170: p97, p141
+5	énergie	670	father	LOCK / preferred 20-21 (first two BIP39 of the ch4 opening, p34); in chapter 4; in chapter 11. ch4 Énergie p34–p44: p34, p37, p39, p41, p43 | ch11 Monnaie p108–p135: p108, p111, p113, p116, p118, p123, p125, p130, p133, p135 | Partie I (ch1–8) p17–p77: p17, p18, p19, p27, p30, p32, p34, p37, p39, p41, p43, p45, p48, p50, p53, p55, p57, p59, p62, p64, p67, p72, p74 | Partie II (ch9–16) p78–p170: p78, p81, p83, p86, p92, p97, p99, p102, p104, p108, p111, p113, p116, p118, p123, p125, p130, p133, p135, p136, p139, p141, p143, p146, p149, p154, p156, p160, p162, p165, p167, p169
+5	enfance	671	fatigue	Partie I (ch1–8) p17–p77: p67 | Partie II (ch9–16) p78–p170: p136
+5	enjeu	679	feel	in chapter 11. ch11 Monnaie p108–p135: p118, p133, p135 | Partie II (ch9–16) p78–p170: p86, p118, p133, p135, p139, p146, p149, p160
+5	enrichir	683	fetch	Partie II (ch9–16) p78–p170: p104
+5	envoyer	694	find	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie II (ch9–16) p78–p170: p118, p167
+5	épargne	698	fire	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p118 | Partie II (ch9–16) p78–p170: p108, p118
+5	équipe	713	flip	Partie I (ch1–8) p17–p77: p50, p62
+5	érosion	715	flock	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie II (ch9–16) p78–p170: p118
+5	erreur	716	floor	Partie II (ch9–16) p78–p170: p136
+5	espèce	720	fly	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p41, p43 | ch11 Monnaie p108–p135: p120 | Partie I (ch1–8) p17–p77: p41, p43, p64, p72 | Partie II (ch9–16) p78–p170: p102, p120, p136
+5	espoir	722	focus	Partie II (ch9–16) p78–p170: p102
+5	esprit	723	fog	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p133 | Partie I (ch1–8) p17–p77: p37, p57 | Partie II (ch9–16) p78–p170: p133, p154
+5	essence	726	follow	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37, p55
+5	estime	729	force	Partie I (ch1–8) p17–p77: p57 | Partie II (ch9–16) p78–p170: p149
+5	étanche	734	forum	Partie I (ch1–8) p17–p77: p22
+5	étatique	735	forward	Partie II (ch9–16) p78–p170: p81
+5	éthique	740	fragile	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	étoile	744	friend	Partie II (ch9–16) p78–p170: p83
+5	étude	749	frown	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p34 | ch11 Monnaie p108–p135: p125 | Partie I (ch1–8) p17–p77: p34 | Partie II (ch9–16) p78–p170: p125
+5	évaluer	751	fruit	Partie I (ch1–8) p17–p77: p48
+5	évidence	754	funny	Partie I (ch1–8) p17–p77: p50
+5	éviter	755	furnace	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34 | Partie II (ch9–16) p78–p170: p86, p97, p169
+5	exact	758	gadget	Partie II (ch9–16) p78–p170: p154
+5	exécuter	765	garbage	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	exemple	766	garden	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39, p43 | ch11 Monnaie p108–p135: p116 | Partie I (ch1–8) p17–p77: p19, p27, p30, p32, p39, p43, p45, p48, p50, p53, p57, p59, p62, p64, p69, p74 | Partie II (ch9–16) p78–p170: p78, p83, p99, p104, p116, p141, p143, p146, p151, p154, p162, p165, p169
+5	exercer	767	garlic	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	exister	772	gather	Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p92, p162
+5	explorer	775	general	in chapter 4. ch4 Énergie p34–p44: p41 | Partie I (ch1–8) p17–p77: p41, p45
+5	exprimer	777	genre	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39 | Partie II (ch9–16) p78–p170: p167
+5	extraire	780	gesture	Partie II (ch9–16) p78–p170: p92, p141
+5	facile	785	ginger	Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p81, p92
+5	fameux	789	glad	Partie II (ch9–16) p78–p170: p83
+5	femme	806	gorilla	Partie II (ch9–16) p78–p170: p99, p102, p139
+5	filière	824	group	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	financer	829	guide	in chapter 11. ch11 Monnaie p108–p135: p108, p128, p130 | Partie II (ch9–16) p78–p170: p81, p107, p108, p128, p130
+5	finir	830	guilt	Partie II (ch9–16) p78–p170: p169
+5	fléau	839	hand	Partie II (ch9–16) p78–p170: p136
+5	flèche	840	happy	Partie I (ch1–8) p17–p77: p64, p67, p69
+5	fluctuer	845	hat	Partie II (ch9–16) p78–p170: p162
+5	forcer	852	heavy	in chapter 11. ch11 Monnaie p108–p135: p135 | Partie II (ch9–16) p78–p170: p135
+5	formuler	854	height	Partie I (ch1–8) p17–p77: p27, p48
+5	fossile	856	helmet	in chapter 11. ch11 Monnaie p108–p135: p116 | Partie II (ch9–16) p78–p170: p81, p83, p99, p116, p165
+5	fourmi	861	high	Partie II (ch9–16) p78–p170: p146
+5	frère	872	hollow	Partie I (ch1–8) p17–p77: p59
+5	froid	877	horn	Partie I (ch1–8) p17–p77: p19, p25, p26, p48
+5	fusion	887	human	Partie II (ch9–16) p78–p170: p81, p83
+5	futur	888	humble	in chapter 11. ch11 Monnaie p108–p135: p113, p116 | Partie I (ch1–8) p17–p77: p64, p72 | Partie II (ch9–16) p78–p170: p81, p99, p113, p116, p151
+5	gagner	889	humor	Partie II (ch9–16) p78–p170: p86, p141
+5	garantir	893	hurdle	Partie II (ch9–16) p78–p170: p102
+5	géant	899	icon	Partie I (ch1–8) p17–p77: p74
+5	général	903	ignore	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p123 | Partie I (ch1–8) p17–p77: p27, p37, p48 | Partie II (ch9–16) p78–p170: p95, p123, p160
+5	goutte	933	innocent	Partie II (ch9–16) p78–p170: p139
+5	grand	937	insect	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p118 | Partie I (ch1–8) p17–p77: p25, p27, p37, p64 | Partie II (ch9–16) p78–p170: p107, p118, p162
+5	groupe	948	island	in chapter 11. ch11 Monnaie p108–p135: p118, p135 | Partie I (ch1–8) p17–p77: p53, p55, p57 | Partie II (ch9–16) p78–p170: p118, p135
+5	guide	954	jaguar	Partie II (ch9–16) p78–p170: p136
+5	harmonie	967	juice	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie II (ch9–16) p78–p170: p111
+5	hasard	969	jungle	Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p154
+5	hélium	970	junior	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37
+5	histoire	981	kind	in chapter 11. ch11 Monnaie p108–p135: p108, p120, p123, p128 | Partie II (ch9–16) p78–p170: p86, p88, p108, p120, p123, p128
+5	homogène	985	kitchen	Partie II (ch9–16) p78–p170: p146
+5	horizon	990	knife	Partie II (ch9–16) p78–p170: p151
+5	horloge	991	knock	Partie I (ch1–8) p17–p77: p72
+5	humain	998	lake	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p43 | ch11 Monnaie p108–p135: p133 | Partie I (ch1–8) p17–p77: p43, p55, p72 | Partie II (ch9–16) p78–p170: p83, p133, p146
+5	humble	999	lamp	Partie II (ch9–16) p78–p170: p141
+5	ignorer	1008	law	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34, p55
+5	immobile	1016	leave	Partie I (ch1–8) p17–p77: p30
+5	immuable	1017	lecture	Partie I (ch1–8) p17–p77: p53
+5	impact	1018	left	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34 | Partie II (ch9–16) p78–p170: p139, p146
+5	imposer	1021	legend	in chapter 11. ch11 Monnaie p108–p135: p125 | Partie II (ch9–16) p78–p170: p86, p97, p125
+5	indice	1030	level	Partie II (ch9–16) p78–p170: p158, p160
+5	infini	1035	life	Partie I (ch1–8) p17–p77: p30, p64, p72 | Partie II (ch9–16) p78–p170: p149
+5	inscrire	1047	lizard	Partie I (ch1–8) p17–p77: p48
+5	intuitif	1058	loud	Partie II (ch9–16) p78–p170: p160
+5	inutile	1059	lounge	Partie II (ch9–16) p78–p170: p99, p167
+5	isoler	1068	lyrics	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39
+5	janvier	1074	mail	open: appears in the ch9 Bitcoin opening (p78); used in G26-a first-2 sweeps. Partie II (ch9–16) p78–p170: p78
+5	jaune	1077	make	in chapter 11. ch11 Monnaie p108–p135: p120 | Partie II (ch9–16) p78–p170: p120
+5	jeton	1080	manage	in chapter 11. ch11 Monnaie p108–p135: p125 | Partie II (ch9–16) p78–p170: p125
+5	jeunesse	1082	mango	Partie I (ch1–8) p17–p77: p69
+5	jugement	1093	mass	Partie II (ch9–16) p78–p170: p156
+5	labourer	1105	meat	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p133, p162
+5	laisser	1110	melt	Partie I (ch1–8) p17–p77: p22
+5	langage	1116	merge	in chapter 4. ch4 Énergie p34–p44: p37, p39 | Partie I (ch1–8) p17–p77: p37, p39, p45, p72 | Partie II (ch9–16) p78–p170: p151
+5	légal	1125	milk	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p120 | Partie II (ch9–16) p78–p170: p108, p120
+5	libérer	1134	misery	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39 | ch11 Monnaie p108–p135: p113 | Partie I (ch1–8) p17–p77: p39, p45, p59, p62 | Partie II (ch9–16) p78–p170: p113, p167
+5	libre	1135	miss	in chapter 4. ch4 Énergie p34–p44: p37, p39 | Partie I (ch1–8) p17–p77: p18, p30, p37, p39, p48, p55 | Partie II (ch9–16) p78–p170: p78, p167
+5	limite	1144	moment	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p118, p123, p130 | Partie I (ch1–8) p17–p77: p37, p53 | Partie II (ch9–16) p78–p170: p78, p95, p118, p123, p130
+5	liquide	1150	moral	in chapter 11. ch11 Monnaie p108–p135: p118, p120 | Partie II (ch9–16) p78–p170: p118, p120
+5	logique	1157	mountain	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie I (ch1–8) p17–p77: p53 | Partie II (ch9–16) p78–p170: p99, p128, p165
+5	lointain	1158	mouse	Partie I (ch1–8) p17–p77: p64, p67, p69 | Partie II (ch9–16) p78–p170: p151
+5	lumière	1173	myth	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39, p59, p69, p72, p74 | Partie II (ch9–16) p78–p170: p160
+5	machine	1179	nation	in chapter 4. ch4 Énergie p34–p44: p43 | Partie I (ch1–8) p17–p77: p30, p43, p55 | Partie II (ch9–16) p78–p170: p143
+5	magasin	1180	nature	Partie I (ch1–8) p17–p77: p50
+5	magique	1182	neck	in chapter 11. ch11 Monnaie p108–p135: p123, p130 | Partie I (ch1–8) p17–p77: p62, p74 | Partie II (ch9–16) p78–p170: p104, p123, p130
+5	maintien	1185	neglect	Partie II (ch9–16) p78–p170: p154
+5	maison	1187	nephew	Partie II (ch9–16) p78–p170: p88
+5	manuel	1199	noise	in chapter 11. ch11 Monnaie p108–p135: p116 | Partie II (ch9–16) p78–p170: p116
+5	matériel	1210	now	in chapter 11. ch11 Monnaie p108–p135: p133, p135 | Partie II (ch9–16) p78–p170: p133, p135
+5	matière	1211	nuclear	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p123 | Partie I (ch1–8) p17–p77: p37, p69 | Partie II (ch9–16) p78–p170: p83, p123, p146, p162
+5	médecin	1220	observe	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37
+5	meilleur	1223	occur	Partie II (ch9–16) p78–p170: p95, p139
+5	mélange	1224	ocean	Partie I (ch1–8) p17–p77: p48, p64
+5	mémoire	1227	off	Partie I (ch1–8) p17–p77: p57, p67 | Partie II (ch9–16) p78–p170: p154
+5	mensonge	1231	oil	Partie I (ch1–8) p17–p77: p57
+5	mérite	1234	olive	Partie I (ch1–8) p17–p77: p48
+5	mesure	1237	once	open: appears in the ch11 opening sentence (p108); in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39 | ch11 Monnaie p108–p135: p108, p116, p133 | Partie I (ch1–8) p17–p77: p17, p19, p24, p25, p30, p39, p45, p48, p50, p53, p59, p62, p67, p69 | Partie II (ch9–16) p78–p170: p95, p102, p108, p116, p133, p139, p146, p149, p160, p162
+5	métal	1238	one	open: appears in the ch11 opening sentence (p108); in chapter 4; in chapter 11. ch4 Énergie p34–p44: p43 | ch11 Monnaie p108–p135: p108, p120 | Partie I (ch1–8) p17–p77: p43 | Partie II (ch9–16) p78–p170: p108, p120, p141
+5	méthode	1240	online	Partie I (ch1–8) p17–p77: p53
+5	meuble	1242	open	Partie I (ch1–8) p17–p77: p48 | Partie II (ch9–16) p78–p170: p162
+5	milieu	1248	orbit	in chapter 4. ch4 Énergie p34–p44: p41 | Partie I (ch1–8) p17–p77: p41, p45
+5	million	1249	orchard	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39 | Partie II (ch9–16) p78–p170: p167
+5	miracle	1256	ostrich	in chapter 11. ch11 Monnaie p108–p135: p116 | Partie II (ch9–16) p78–p170: p116
+5	moderne	1261	outside	Partie II (ch9–16) p78–p170: p167
+5	mondial	1263	oven	in chapter 11. ch11 Monnaie p108–p135: p123, p133 | Partie II (ch9–16) p78–p170: p88, p123, p133
+5	monnaie	1265	own	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p111, p113, p116, p118, p120, p123, p125, p128, p130, p133 | Partie I (ch1–8) p17–p77: p17, p30, p59, p77 | Partie II (ch9–16) p78–p170: p78, p81, p83, p86, p88, p92, p95, p97, p99, p102, p104, p107, p108, p111, p113, p116, p118, p120, p123, p125, p128, p130, p133, p139, p143, p146, p149, p151, p154, p156, p160, p162, p167
+5	montagne	1268	oyster	in chapter 11. ch11 Monnaie p108–p135: p123 | Partie I (ch1–8) p17–p77: p67 | Partie II (ch9–16) p78–p170: p107, p123, p154
+5	moteur	1274	palace	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p30, p32, p39 | Partie II (ch9–16) p78–p170: p143
+5	motif	1275	palm	in chapter 11. ch11 Monnaie p108–p135: p118, p133 | Partie II (ch9–16) p78–p170: p88, p118, p133, p160
+5	mystère	1295	peace	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37
+5	nature	1303	people	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p116, p118 | Partie I (ch1–8) p17–p77: p24, p32, p37, p64, p72 | Partie II (ch9–16) p78–p170: p95, p116, p118, p160
+5	néfaste	1309	phone	Partie II (ch9–16) p78–p170: p99
+5	négocier	1312	physical	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p133
+5	niveau	1322	pioneer	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37, p39 | ch11 Monnaie p108–p135: p125, p130 | Partie I (ch1–8) p17–p77: p19, p30, p32, p37, p39, p50, p53, p55, p67, p72 | Partie II (ch9–16) p78–p170: p86, p92, p102, p125, p130, p139, p146
+5	nocif	1324	pistol	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p133
+5	nombreux	1329	plastic	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p19, p34, p50 | Partie II (ch9–16) p78–p170: p136, p146, p151
+5	nouveau	1336	plunge	in chapter 11. ch11 Monnaie p108–p135: p118 | Partie I (ch1–8) p17–p77: p48, p64, p67, p69 | Partie II (ch9–16) p78–p170: p107, p118
+5	objectif	1349	possible	in chapter 11. ch11 Monnaie p108–p135: p120 | Partie I (ch1–8) p17–p77: p53, p62 | Partie II (ch9–16) p78–p170: p91, p102, p120, p136
+5	observer	1352	pottery	Partie I (ch1–8) p17–p77: p25, p55, p74 | Partie II (ch9–16) p78–p170: p107
+5	obtenir	1354	powder	in chapter 11. ch11 Monnaie p108–p135: p113, p118 | Partie I (ch1–8) p17–p77: p55 | Partie II (ch9–16) p78–p170: p83, p86, p113, p118, p141, p169
+5	octobre	1359	prefer	open: appears in the ch9 Bitcoin opening (p78); used in G26-a first-2 sweeps. Partie II (ch9–16) p78–p170: p78
+5	opérer	1381	prosper	Partie I (ch1–8) p17–p77: p62 | Partie II (ch9–16) p78–p170: p165
+5	opinion	1382	protect	Partie I (ch1–8) p17–p77: p62 | Partie II (ch9–16) p78–p170: p102
+5	optique	1386	pudding	Partie I (ch1–8) p17–p77: p17
+5	outil	1404	quarter	Partie I (ch1–8) p17–p77: p50
+5	ouvrage	1406	quick	in chapter 4. ch4 Énergie p34–p44: p37 | Partie I (ch1–8) p17–p77: p37, p55, p57 | Partie II (ch9–16) p78–p170: p95
+5	oxygène	1409	quote	in chapter 4. ch4 Énergie p34–p44: p39 | Partie I (ch1–8) p17–p77: p39
+5	papier	1424	rapid	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	paradoxe	1427	rather	Partie I (ch1–8) p17–p77: p72
+5	parler	1431	ready	in chapter 11. ch11 Monnaie p108–p135: p108, p113, p130 | Partie I (ch1–8) p17–p77: p69 | Partie II (ch9–16) p78–p170: p102, p108, p113, p130, p141, p154
+5	parole	1432	real	Partie II (ch9–16) p78–p170: p88
+5	partager	1435	rebuild	Partie I (ch1–8) p17–p77: p45
+5	parvenir	1437	receive	in chapter 11. ch11 Monnaie p108–p135: p113 | Partie I (ch1–8) p17–p77: p45 | Partie II (ch9–16) p78–p170: p113
+5	payer	1445	region	in chapter 11. ch11 Monnaie p108–p135: p113 | Partie II (ch9–16) p78–p170: p95, p99, p113, p154
+5	paysage	1446	regret	Partie I (ch1–8) p17–p77: p53
+5	pénurie	1458	renew	Partie II (ch9–16) p78–p170: p139, p146
+5	période	1463	replace	in chapter 11. ch11 Monnaie p108–p135: p113, p120 | Partie I (ch1–8) p17–p77: p69 | Partie II (ch9–16) p78–p170: p92, p97, p113, p120
+5	perte	1467	resemble	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34, p48, p55 | Partie II (ch9–16) p78–p170: p86, p104, p107
+5	petit	1470	response	Partie I (ch1–8) p17–p77: p69 | Partie II (ch9–16) p78–p170: p95
+5	peuple	1472	retire	in chapter 11. ch11 Monnaie p108–p135: p123 | Partie II (ch9–16) p78–p170: p88, p92, p123, p143
+5	phrase	1477	review	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie II (ch9–16) p78–p170: p111
+5	physique	1478	reward	LOCK / preferred 20-21 (first two BIP39 of the ch4 opening, p34); in chapter 4; in chapter 11. ch4 Énergie p34–p44: p34, p37, p39 | ch11 Monnaie p108–p135: p113, p116, p125 | Partie I (ch1–8) p17–p77: p19, p34, p37, p39, p55, p67, p74 | Partie II (ch9–16) p78–p170: p78, p92, p113, p116, p125, p136, p141, p146, p149, p160
+5	pièce	1481	ribbon	open: appears in the ch11 opening sentence (p108); in chapter 11. ch11 Monnaie p108–p135: p108, p113, p123 | Partie II (ch9–16) p78–p170: p92, p108, p113, p123, p146
+5	plafond	1495	river	Partie II (ch9–16) p78–p170: p162
+5	pluie	1506	rotate	Partie I (ch1–8) p17–p77: p45 | Partie II (ch9–16) p78–p170: p165
+5	poésie	1509	route	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie II (ch9–16) p78–p170: p111
+5	position	1525	salon	Partie II (ch9–16) p78–p170: p81, p86
+5	posséder	1526	salt	Partie II (ch9–16) p78–p170: p95
+5	pouvoir	1536	say	in chapter 11. ch11 Monnaie p108–p135: p108, p111, p118, p128 | Partie I (ch1–8) p17–p77: p55, p72 | Partie II (ch9–16) p78–p170: p78, p81, p83, p88, p91, p97, p104, p108, p111, p118, p128, p139, p160, p167
+5	pratique	1538	scan	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39 | ch11 Monnaie p108–p135: p125 | Partie I (ch1–8) p17–p77: p39, p53, p55, p64, p72, p74 | Partie II (ch9–16) p78–p170: p92, p97, p104, p125, p141, p169
+5	précieux	1539	scare	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie I (ch1–8) p17–p77: p30, p59 | Partie II (ch9–16) p78–p170: p108
+5	prédire	1540	scatter	Partie I (ch1–8) p17–p77: p19, p22, p26, p48 | Partie II (ch9–16) p78–p170: p99
+5	présence	1544	science	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie I (ch1–8) p17–p77: p53 | Partie II (ch9–16) p78–p170: p128, p146
+5	primitif	1547	scout	Partie I (ch1–8) p17–p77: p74
+5	problème	1551	scrub	in chapter 11. ch11 Monnaie p108–p135: p118, p123 | Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p78, p86, p104, p107, p118, p123, p141, p143, p156
+5	progrès	1555	seat	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p81, p102, p104, p133, p136, p141, p154, p167
+5	proie	1556	second	Partie I (ch1–8) p17–p77: p53
+5	propre	1560	seed	in chapter 11. ch11 Monnaie p108–p135: p113, p125 | Partie I (ch1–8) p17–p77: p32, p45, p72 | Partie II (ch9–16) p78–p170: p113, p125
+5	protéger	1562	segment	Partie II (ch9–16) p78–p170: p102, p160, p167
+5	public	1568	sentence	in chapter 11. ch11 Monnaie p108–p135: p118, p123 | Partie I (ch1–8) p17–p77: p62, p69 | Partie II (ch9–16) p78–p170: p81, p88, p99, p118, p123, p151
+5	puiser	1570	service	Partie I (ch1–8) p17–p77: p50 | Partie II (ch9–16) p78–p170: p102
+5	question	1581	sheriff	in chapter 11. ch11 Monnaie p108–p135: p108, p111, p113, p120, p123, p128, p133 | Partie I (ch1–8) p17–p77: p53 | Partie II (ch9–16) p78–p170: p88, p108, p111, p113, p120, p123, p128, p133, p141, p146, p149, p162
+5	racine	1585	ship	Partie I (ch1–8) p17–p77: p69 | Partie II (ch9–16) p78–p170: p78, p143
+5	rapide	1594	shrimp	Partie I (ch1–8) p17–p77: p53, p72 | Partie II (ch9–16) p78–p170: p104
+5	réaliser	1602	sight	Partie I (ch1–8) p17–p77: p72 | Partie II (ch9–16) p78–p170: p86, p151
+5	recevoir	1604	silent	Partie I (ch1–8) p17–p77: p32, p50, p59
+5	recruter	1608	similar	Partie II (ch9–16) p78–p170: p167
+5	reculer	1609	simple	Partie I (ch1–8) p17–p77: p72
+5	refaire	1613	sister	Partie I (ch1–8) p17–p77: p55
+5	réflexe	1614	situate	in chapter 11. ch11 Monnaie p108–p135: p123 | Partie II (ch9–16) p78–p170: p123
+5	régalien	1618	sketch	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie II (ch9–16) p78–p170: p108
+5	régulier	1621	skin	Partie I (ch1–8) p17–p77: p72
+5	rejeter	1623	skull	Partie I (ch1–8) p17–p77: p57
+5	relatif	1625	slam	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34
+5	remarque	1628	slice	Partie I (ch1–8) p17–p77: p30, p48, p55, p57 | Partie II (ch9–16) p78–p170: p86, p139, p141
+5	remise	1630	slight	Partie I (ch1–8) p17–p77: p53
+5	remonter	1631	slim	Partie I (ch1–8) p17–p77: p72
+5	remplir	1632	slogan	in chapter 11. ch11 Monnaie p108–p135: p120, p128 | Partie II (ch9–16) p78–p170: p120, p128
+5	rentrer	1638	smile	Partie I (ch1–8) p17–p77: p50
+5	réserve	1645	snow	in chapter 11. ch11 Monnaie p108–p135: p113, p116, p120, p125, p128 | Partie II (ch9–16) p78–p170: p86, p88, p99, p113, p116, p120, p125, p128
+5	résoudre	1647	soccer	Partie II (ch9–16) p78–p170: p102
+5	rester	1649	sock	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p30, p34
+5	revanche	1658	song	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie I (ch1–8) p17–p77: p19, p48 | Partie II (ch9–16) p78–p170: p91, p111, p143
+5	richesse	1662	soul	in chapter 11. ch11 Monnaie p108–p135: p108 | Partie I (ch1–8) p17–p77: p17, p57 | Partie II (ch9–16) p78–p170: p86, p97, p108, p143, p167
+5	risque	1670	spawn	in chapter 11. ch11 Monnaie p108–p135: p116, p128 | Partie II (ch9–16) p78–p170: p92, p107, p116, p128, p154, p156
+5	rivière	1673	speed	Partie II (ch9–16) p78–p170: p83
+5	rythme	1698	stage	Partie I (ch1–8) p17–p77: p72
+5	sanction	1711	still	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie II (ch9–16) p78–p170: p128
+5	science	1728	subject	in chapter 11. ch11 Monnaie p108–p135: p111, p133 | Partie I (ch1–8) p17–p77: p57 | Partie II (ch9–16) p78–p170: p111, p133, p160
+5	semaine	1743	supply	Partie I (ch1–8) p17–p77: p67, p69
+5	séparer	1750	survey	Partie I (ch1–8) p17–p77: p64
+5	séquence	1751	suspect	in chapter 4. ch4 Énergie p34–p44: p41 | Partie I (ch1–8) p17–p77: p41
+5	service	1757	swear	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p43 | ch11 Monnaie p108–p135: p113, p116, p118, p130, p133 | Partie I (ch1–8) p17–p77: p43 | Partie II (ch9–16) p78–p170: p78, p81, p88, p92, p97, p104, p113, p116, p118, p130, p133, p151, p160, p162, p167
+5	siècle	1763	sword	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37, p43 | ch11 Monnaie p108–p135: p108 | Partie I (ch1–8) p17–p77: p37, p43 | Partie II (ch9–16) p78–p170: p99, p108, p143, p154
+5	signal	1767	system	Partie I (ch1–8) p17–p77: p72 | Partie II (ch9–16) p78–p170: p83
+5	simple	1770	tag	Partie I (ch1–8) p17–p77: p50, p53, p69
+5	situer	1776	target	Partie II (ch9–16) p78–p170: p78, p162, p165
+5	social	1778	taste	in chapter 11. ch11 Monnaie p108–p135: p108, p128 | Partie II (ch9–16) p78–p170: p78, p108, p128, p149
+5	soldat	1782	team	Partie II (ch9–16) p78–p170: p146
+5	soleil	1783	tell	Partie II (ch9–16) p78–p170: p136, p165
+5	sommeil	1787	tent	Partie I (ch1–8) p17–p77: p57, p69
+5	sortir	1794	then	in chapter 4. ch4 Énergie p34–p44: p34 | Partie I (ch1–8) p17–p77: p34, p64 | Partie II (ch9–16) p78–p170: p99, p102
+5	source	1802	thrive	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p34 | ch11 Monnaie p108–p135: p116 | Partie I (ch1–8) p17–p77: p17, p19, p34, p45 | Partie II (ch9–16) p78–p170: p81, p83, p95, p116, p158, p160
+5	stable	1810	timber	in chapter 11. ch11 Monnaie p108–p135: p120 | Partie I (ch1–8) p17–p77: p25, p50 | Partie II (ch9–16) p78–p170: p120, p154
+5	succès	1823	toilet	Partie I (ch1–8) p17–p77: p57, p62 | Partie II (ch9–16) p78–p170: p78, p154
+5	surface	1831	tooth	Partie II (ch9–16) p78–p170: p139
+5	suspect	1837	tortoise	Partie II (ch9–16) p78–p170: p156
+5	système	1843	town	open: appears in the ch9 Bitcoin opening (p78); used in G26-a first-2 sweeps; in chapter 4; in chapter 11. ch4 Énergie p34–p44: p39 | ch11 Monnaie p108–p135: p108, p113, p116, p120, p128, p130 | Partie I (ch1–8) p17–p77: p18, p19, p22, p25, p27, p30, p39, p45, p48, p50, p55, p59, p67 | Partie II (ch9–16) p78–p170: p78, p81, p83, p88, p97, p108, p113, p116, p120, p128, p130, p136, p141, p143, p146, p160, p165, p167
+5	tangible	1853	travel	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p113 | Partie I (ch1–8) p17–p77: p37 | Partie II (ch9–16) p78–p170: p113
+5	temporel	1866	truck	Partie I (ch1–8) p17–p77: p64 | Partie II (ch9–16) p78–p170: p151
+5	théorie	1878	turkey	in chapter 11. ch11 Monnaie p108–p135: p113, p123 | Partie I (ch1–8) p17–p77: p19, p24, p27, p45, p62, p69 | Partie II (ch9–16) p78–p170: p78, p113, p123, p149
+5	tissu	1886	two	in chapter 4. ch4 Énergie p34–p44: p43 | Partie I (ch1–8) p17–p77: p43
+5	titre	1888	typical	in chapter 11. ch11 Monnaie p108–p135: p120, p125, p128 | Partie I (ch1–8) p17–p77: p57, p59 | Partie II (ch9–16) p78–p170: p120, p125, p128, p156
+5	travail	1914	upset	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37 | ch11 Monnaie p108–p135: p111, p113, p116, p125, p130, p133 | Partie I (ch1–8) p17–p77: p19, p37, p50, p53, p55, p59 | Partie II (ch9–16) p78–p170: p78, p81, p83, p92, p102, p104, p111, p113, p116, p125, p130, p133, p136, p143, p146, p149, p158, p160, p162, p165
+5	trésor	1917	usage	in chapter 11. ch11 Monnaie p108–p135: p130 | Partie II (ch9–16) p78–p170: p107, p130, p151
+5	ubuesque	1943	version	Partie II (ch9–16) p78–p170: p99
+5	union	1948	vibrant	Partie II (ch9–16) p78–p170: p86, p102
+5	unique	1949	vicious	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p34 | ch11 Monnaie p108–p135: p108, p120, p123 | Partie I (ch1–8) p17–p77: p34, p64 | Partie II (ch9–16) p78–p170: p95, p97, p108, p120, p123
+5	univers	1951	video	in chapter 11. ch11 Monnaie p108–p135: p111 | Partie I (ch1–8) p17–p77: p32, p64, p74 | Partie II (ch9–16) p78–p170: p111
+5	uranium	1952	view	Partie II (ch9–16) p78–p170: p86
+5	usage	1955	violin	in chapter 11. ch11 Monnaie p108–p135: p108, p118, p120, p123 | Partie I (ch1–8) p17–p77: p74 | Partie II (ch9–16) p78–p170: p88, p95, p99, p108, p118, p120, p123
+5	usure	1958	visa	in chapter 11. ch11 Monnaie p108–p135: p120 | Partie II (ch9–16) p78–p170: p120
+5	utile	1959	visit	in chapter 4; in chapter 11. ch4 Énergie p34–p44: p37, p39 | ch11 Monnaie p108–p135: p133 | Partie I (ch1–8) p17–p77: p37, p39, p62 | Partie II (ch9–16) p78–p170: p83, p133, p151, p154, p156, p162, p165, p167
+5	valise	1969	voyage	Partie I (ch1–8) p17–p77: p48
+5	vapeur	1974	wall	Partie II (ch9–16) p78–p170: p143
+5	varier	1975	walnut	Partie I (ch1–8) p17–p77: p59
+5	vertu	1995	welcome	Partie I (ch1–8) p17–p77: p67 | Partie II (ch9–16) p78–p170: p146
+5	vétuste	1998	whale	Partie II (ch9–16) p78–p170: p88
+5	vidéo	2005	whisper	in chapter 11. ch11 Monnaie p108–p135: p133 | Partie II (ch9–16) p78–p170: p133
+5	vision	2018	wire	in chapter 11. ch11 Monnaie p108–p135: p116 | Partie II (ch9–16) p78–p170: p99, p116, p167
+5	vitesse	2022	witness	Partie I (ch1–8) p17–p77: p19, p48, p59, p67, p69, p72, p74 | Partie II (ch9–16) p78–p170: p160, p162
+5	voisin	2030	world	in chapter 11. ch11 Monnaie p108–p135: p118, p133 | Partie II (ch9–16) p78–p170: p118, p133
+5	voiture	2031	worry	Partie I (ch1–8) p17–p77: p30
+5	voter	2038	wrong	in chapter 11. ch11 Monnaie p108–p135: p128 | Partie II (ch9–16) p78–p170: p128
+5	vouloir	2039	yard	in chapter 11. ch11 Monnaie p108–p135: p120 | Partie II (ch9–16) p78–p170: p120
+5	voyage	2040	year	Partie I (ch1–8) p17–p77: p50, p69, p72

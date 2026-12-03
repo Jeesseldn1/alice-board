@@ -1,0 +1,77 @@
+# Everand page 162 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Les monnaies fiat sont des formes corrompues de la monnaie car la
+banque privilégie les emprunteurs déjà solvables. Plus grand est le patri-
+moine de l'emprunteur mesuré en euros, plus grande est la création
+monétaire dont il va bénéficier par le crédit bancaire. De plus, le crédit
+bancaire est aussi distribué de manière discrétionnaire par les banques
+qui forment donc ainsi un réseau d'influence.
+
+Si une représentation de l'énergie est une forme d'information, qu'est-ce
+qui différencie une information d'une quantité d'énergie ? L'information
+se distingue de l'énergie simplement par le fait qu'elle est réplicable. Si je
+partage une information, j'en dispose encore après l'avoir partagée,
+alors que l'énergie ne l'est pas. Un bitcoin, protégé par la barrière
+énergétique du réseau contre la double-dépense, se rapproche au plus
+près d'une forme d'énergie non-réplicable, mais reste une information.
+Comme on retrouve le catalyseur à la fin d'une réaction chimique cataly-
+tique, on retrouve l'information à la fin d'une transformation énergé-
+tique impliquant une réduction d'entropie. En chimie, un catalyseur est
+une substance qui augmente la vitesse d'une réaction chimique ; il par-
+ticipe à la réaction mais il ne fait partie ni des produits, ni des réactifs et
+n'apparaît donc pas dans l'équation-bilan de cette réaction.
+
+L'information est l'équivalent thermodynamique d'un catalyseur chim-
+ique. Elle facilite (accélère) le travail (flux d'énergie) et permet d'é-
+conomiser de l'énergie sans entrer dans le bilan énergétique. L'infor-
+mation se retrouve intacte à la fin de la transformation énergétique. Par
+exemple, les instructions de montage d'un meuble en kit permettent
+d'accélérer le travail de montage, c'est-à-dire le flux d'énergie, mais
+restent disponibles pour monter un autre exemplaire du meuble en
+question.
+
+Une monnaie numérique n'est donc pas une matière première car une
+
+----- RIGHT COLUMN -----
+matière première est un stock d'énergie comprenant, notamment, l'én-
+
+ergie nucléaire des atomes, l'énergie de liaison des molécules, l'énergie
+potentielle de gravitation et, plus généralement, toute énergie supplé-
+mentaire résultant d’une force d'interaction. Le troc est un échange de
+
+stocks d'énergie tandis qu'un échange monétaire met en jeu une infor-
+
+mation qui représente de l'énergie. Cette information est utile car celui
+qui s'en sert bénéficie d'un transfert d'énergie dans l'espace et/ou dans
+
+le temps. Après la transaction monétaire, l'information représentant l'én-
+ergie existe toujours et requiert donc un mécanisme de prévention de la
+
+double dépense, soit le livre de compte centralisé avec les banques, soit
+le réseau décentralisé avec Bitcoin.
+
+l'utilité d'un bien ou d'un service se mesure à la quantité d'énergie qui
+
+peut être épargnée ou libérée par ce bien ou ce service.
+
+Par exemple, l'utilité d'une charrue est la différence entre l'énergie util-
+
+isée par le paysan pour labourer son champ avec la charrue et l'énergie
+qu'il aurait dû déployer pour faire la même chose sans la charrue. Il s'agit
+donc d'une énergie épargnée. L'utilité est le déterminant principal du
+
+prix de la charrue car elle fixe un plafond en cas de rareté de celle-ci. S'il
+y a pléthore de charrues, son prix peut se situer en dessous de ce pla-
+fond. Le coût de fabrication représente les stocks et les flux d'énergie
+
+utilisés dans le processus de fabrication, et fixe un plancher pour le prix
+qui va donc fluctuer entre coût (plancher) et utilité (plafond). Ces fluctu-
+ations sont dictées par la loi de l'offre et de la demande, elle-même
+soumise aux rapports de force qui peuvent exister entre acheteurs et
+
+vendeurs.
+
+l'utilité est toujours relative. Comme l'utilité du parapluie, elle peut pren-
+
+dre des valeurs négatives en fonction du contexte.

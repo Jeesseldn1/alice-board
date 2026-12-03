@@ -1,0 +1,79 @@
+# Everand page 196 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+des biens échangés (on s'affranchit de la coïncidence des besoins en un
+même lieu). L'énergie libérée correspond aux biens et services échangés
+
+à des moments différents (on s'affranchit aussi de la coïncidence des be-
+soins dans le temps). Il s'agit de l'énergie (économisée ou libérée) asso-
+ciée aux biens et services qui n'auraient pas pu être échangés dans une
+économie de troc.
+
+S est une fonction de la taille du réseau d'acceptation. Elle satisfait princi-
+palement les croyants, et peut se définir comme une valeur d'usage ou
+un crédit social.
+
+E : valeur énergétique, contrepartie à l'émission de la monnaie en ques-
+tion. Elle conditionne la rareté de la monnaie et rassure les sceptiques en
+permettant de limiter la création monétaire.
+
+Plus précisément, la contrepartie énergétique complète la valeur
+d'usage social. La valeur sociale exprime l'énergie yin de la monnaie et la
+valeur énergétique est son versant yang.
+
+Cette dualité doit être reconnue comme un bénéfice et non une con-
+
+trainte car les deux axes de valeur, l'un dirigé vers les croyants, l'autre
+vers les sceptiques, renforcent le système monétaire.
+
+Pour la monnaie fiat, la contrepartie énergétique est apportée par les
+emprunteurs qui promettent de consacrer une certaine partie de leur
+
+travail aux remboursements. Malheureusement, les sceptiques ne peu-
+vent vérifier en temps réel que l'augmentation de la masse monétaire
+correspond à des promesses solvables. La centralisation qui favorise
+l'opacité ainsi que la multitude des projets et des personnes financés
+rend toute vérification illusoire, voire impossible.
+
+La valeur d'usage de la monnaie fiat est donc consolidée par un mono-
+pole, sans quoi la croyance dans sa valeur serait rapidement érodée. Sa
+valeur d'usage est gonflée par l'usage forcé tandis que la valeur
+
+----- RIGHT COLUMN -----
+énergétique est manipulée dans un mécanisme de création monétaire
+opaque et discrétionnaire aux mains d'une oligarchie.
+
+À l'inverse, la contrepartie énergétique de Bitcoin est facilement véri-
+fiable par la difficulté du minage même si la quantité précise d'énergie
+monétisée par les mineurs ne peut qu'être estimée, du fait des
+équipements et des localisations hétérogènes. Sa valeur d'usage sociale
+est plus élusive du fait de son caractère purement optionnel et sa mise
+en concurrence avec toutes les autres monnaies.
+
+Une fois posée cette définition d'une forme de laïcité monétaire comme
+
+la séparation de la monnaie et de l'État, la laïcité religieuse est fondée sur
+la séparation de l'Église et de l'État. Elle exclut les Églises de l'exercice de
+tout pouvoir politique ou administratif, en particulier de l'organisation
+de l'enseignement.
+
+Le mot Église désigne dans cette définition les institutions gravitant au-
+tour d’une religion, essentiellement le clergé régulier et séculier ou les
+
+associations, une religion étant un ensemble de croyances délimitant un
+champ « sacré » d’un domaine dit « profane ». Le sacré représente une
+vérité figée, imperméable à toute critique, à l'opposé de la vérité scien-
+tifique.
+
+La définition de la laïcité par les islamistes et leurs collaborateurs
+s'éloigne légèrement du dictionnaire et pourrait s'énoncer comme suit :
+
+« Démarche islamophobe visant, sous couvert d'idéaux républicains, à dis-
+criminer les musulmans en les empêchant de vivre leur foi librement ». Nous
+tenons donc un bel exemple d'anti-concept. La religion enseigne de faire
+
+le bien mais la laïcité questionne une définition religieuse du bien en
+préconisant plutôt de résister au mal.
+
+Philippe Silberzahn résume ainsi cette dialectique qui traverse la pensée
+philosophique sur plusieurs siècles, de Machiavel à Hannah Arendt en

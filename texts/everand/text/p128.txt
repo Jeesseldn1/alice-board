@@ -1,0 +1,69 @@
+# Everand page 128 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+détenteurs d'actifs financiers plutôt qu'aux acteurs économiques non fi-
+nanciers, un monopole de la monnaie-promesse introduit une distorsion
+dans la formation des prix et dans l'accès aux opportunités
+économiques. Il alimente ainsi des filières qui seraient objectivement
+jugées insoutenables ou nocives du point de vue social, environ-
+nemental ou économique. Les acteurs économiques doivent pouvoir
+choisir librement la monnaie qu'ils utilisent au même titre qu'ils doivent
+pouvoir voter librement.
+
+Les monnaies sont les bulletins de vote du véritable premier tour des
+élections, celui de la sélection des candidats. Pour s'en convaincre, il suf-
+fit de voir comment les partis s'endettent pour financer leurs campagnes
+électorales.
+
+Les monnaies traditionnelles sont définies géographiquement et poli-
+tiquement dans un cadre historique en décalage croissant avec la
+topologie des réseaux où circulent aujourd'hui les valeurs économiques.
+En un mot, elles sont frappées d'obsolescence technologique alors que
+les exigences de performance attendues d'un système monétaire, quel
+qu'il soit, augmentent dans toutes leurs dimensions sociales et
+économiques. Cette obsolescence est aggravée par l'architecture du
+réseau que constitue une monnaie traditionnelle, avec un point central
+maître statufié dans son rôle - la banque centrale - et des points de
+présence esclaves - les banques commerciales - peu agiles car engoncés
+dans de multiples contraintes réglementaires.
+
+Les trois fonctions énoncées par Aristote ne se retrouvent pas unique-
+ment dans une monnaie monopolistique. L'utilisation d'une monnaie
+peut correspondre à l’optimal d'une des trois fonctions. Ainsi, un « sta-
+blecoin » est optimal en tant qu'unité de compte car il est conçu spéci-
+fiquement pour remplir cette fonction. Bitcoin est optimal comme étalon
+
+----- RIGHT COLUMN -----
+monétaire et réserve de valeur. La fonction de moyen d'échange peut
+être remplie indifféremment par un « stablecoin » ou par Bitcoin dès lors
+que l’un et l'autre sont suffisamment liquides et qu'ils peuvent être
+échangés l'un contre l'autre dans l'instant de raison d'une transaction.
+
+En réalité, dans un contexte numérique intermédié par des machines et
+du code, la fonction de moyen d'échange dépend moins de la politique
+monétaire que de la liquidité de la monnaie en question sur un réseau
+d'acceptation.
+
+Les deux catégories de monnaie, monnaie-preuve et monnaie-
+promesse, que nous avons définies doivent pouvoir coexister afin de
+créer une concurrence entre les monnaies au bénéfice des utilisateurs
+au lieu d'une concurrence entre individus pour la monnaie. Nous pour-
+rions ainsi entrevoir non pas une économie mais des économies entre-
+croisées pour davantage de résilience et de prospérité.
+
+L'Europe pourrait rendre l'euro plus attractif que le dollar américain du
+point de vue du risque de sanction et de confiscation, favorisant l'émer-
+gence de l'euro comme devise de réserve. Bitcoin pousse cette logique
+jusqu'au bout en proposant une devise apolitique. L'euro manque cette
+opportunité parce que les institutions européennes sont politiquement
+impuissantes devant la vassalisation technologique exercée par les Etats-
+Unis.
+
+Dans sa nouvelle de 1936 La collection invisible, Stefan Zweig raconte l'his-
+toire d'un collectionneur devenu aveugle dont l'entourage a vendu la
+collection d'estampes, remplacées par des feuilles blanches. Pour les
+banques centrales, nous sommes devenus des collectionneurs aveugles,
+incapables de voir que leur monnaie n'a plus de contrepartie énergé-
+tique.
+
+Dans une interview accordée à CBS en mai 2020 au début de la crise

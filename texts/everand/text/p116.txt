@@ -1,0 +1,78 @@
+# Everand page 116 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Mathématique
+Physique
+
+Juridique
+
+Energie passée
+Energie passée
+Entreprise Energie future
+
+Bitcoin Surplus de production
+
+or Fossile + travail manuel
+
+Actions
+
+Euro Emprunteur Energie future Juridique
+
+Les maîtres du temps
+Dès lors qu'une énergie future est monétisée, la spéculation joue un rôle
+central.
+La spéculation est par nature la manifestation d'une vision du futur.
+Nous spéculons tous, constamment, mais sur des objets de spéculation
+différents, avec des horizons de temps différents.
+Lorsqu'un épargnant, que nous supposerons suffisamment informé,
+préfère placer son argent sur un livret A plutôt que sur Bitcoin, il spécule
+sur une baisse du bitcoin qui serait plus probable, selon lui, qu'une
+hausse (vous m'accorderez que le rendement du livret A est considéré
+comme négligeable dans ce raisonnement). Deux déterminants prin-
+cipaux motivent sa décision, à savoir la perception du risque et la
+préférence temporelle.
+Que se passe-t-il lorsqu'une énergie future est monétisée ? Un nouvel
+objet de spéculation a été créé : cette énergie future sera-t-elle effec-
+tivement délivrée par le promettant (emprunteur d'une dette nouvelle
+ou société émettrice de nouvelles actions) ?
+Pour paraphraser une citation fameuse d'Einstein, il y a deux façons de
+voir le monde qui influencent notre perception du risque : considérer
+que rien n'arrive par miracle, ou bien considérer que tout arrive par mir-
+acle.
+
+----- RIGHT COLUMN -----
+Décentralisation et stabilité des prix
+Contrairement aux systèmes monétaires centralisés, Bitcoin est un sys-
+tème autonome qui n’intègre pas de mécanisme pour ajuster sa quantité
+de monnaie en circulation, mais lui fixe un maximum définitif de 21 mil-
+lions d'unités. C'est pourquoi, à mesure que la quantité d'énergie
+échangée entre les utilisateurs augmente, la valeur représentée par un
+bitcoin augmente selon la loi de l'offre et de la demande, dans les
+mêmes proportions.
+À l'inverse, les banques centrales ont pour mandat d'assurer une stabilité
+des prix exprimés en monnaie fiat et doivent donc ajuster continûment
+la quantité de monnaie en circulation. La monnaie fiat est un exemple de
+« stablecoin », c'est-à-dire un système monétaire conçu pour assurer la
+stabilité des prix moyens d’un certain panier de consommation.
+Si ce panier contenait de l'énergie tel que le prix de x joules d'électricité,
+il existerait une sorte de cours officiel pour l'énergie qui pourrait di-
+verger du véritable prix de marché pour l'énergie. C'est pourquoi l'én-
+ergie est absente du panier de consommation défini par l'INSEE qui, au
+service du gouvernement, minimise les chiffres de l'inflation qui servent
+de base aux négociations salariales avec les fonctionnaires.
+Le prix moyen de l'énergie payé par les mineurs de Bitcoin se rapproche
+d'un prix plancher planétaire car ils sont collectivement incités à con-
+sommer l'électricité la moins chère, dans un processus d'arbitrage géo-
+graphique et réglementaire.
+
+Aristote au secours des banquiers centraux
+La célèbre définition de la monnaie, attribuée à Aristote, confère au mot
+monnaie son statut d'anti-concept : une monnaie est un système rem-
+plissant trois fonctions, moyen d'échange, réserve de valeur et unité de
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: table (4 money types)
+Text inside: Source d'énergie | Temporalité | Preuve || Bitcoin | Surplus de production | Energie passée | Mathématique || Or | Fossile + travail manuel | Energie passée | Physique || Actions | Entreprise | Energie future | Juridique || Euro | Emprunteur | Energie future | Juridique
+Caption: (none)
+Sentence before: (table is at the very top of p116: the sentence before is on missing p115)
+Sentence after: Les maîtres du temps (heading) / Dès lors qu'une énergie future est monétisée, la spéculation joue un rôle central.

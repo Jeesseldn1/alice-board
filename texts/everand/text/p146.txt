@@ -1,0 +1,70 @@
+# Everand page 146 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+14. Rareté
+Rareté : « Caractère de ce qui est rare, peu répandu, peu nombreux : rareté
+d'une denrée. » Synonymes : insuffisance, manque, pénurie. Caractère de
+ce qui arrive, se produit peu souvent. Qualité de ce qui est peu ordinaire,
+peu commun.
+Cette définition du Larousse est tautologique. Il est également possible
+de définir la rareté comme une propriété thermodynamique : la rareté
+d'une chose traduit la quantité d'énergie qu'il faut mobiliser pour la trou-
+ver.
+Une pièce d'or est rare car la prospection, l'extraction du minerai et la
+fabrication de la pièce demandent beaucoup d'énergie. Beaucoup par
+rapport à quoi ? Rare par rapport à quoi ? La rareté, comme l'utilité et
+comme l'entropie, est une notion relative qui dépend de l'observation et
+de son contexte.
+Ce qui est rare porte une preuve d'énergie. L'énergie potentielle de la
+matière ne suffit pas à caractériser la rareté. C'est parce que la matière
+en question est difficile à trouver (preuve d'énergie d'exploration) ou à
+récupérer (preuve d'énergie physique d'extraction) qu'elle est rare.
+Dans l'équation suivante : R = UE + vS
+R est la rareté, E l'énergie d'extraction de la matière observée, u et v des
+variables (dépendantes de la matière et de son état macroscopique) et S
+le manque d'information sur la présence de la matière (entropie) qui
+détermine l'énergie d'exploration.
+Comme toute information, la rareté contient donc une dose de preuve
+(d'énergie) et une dose de promesse (liée à l'entropie).
+De la complexité naît l'unicité: une société humaine n'est pas une four-
+milière. Dans la fourmilière, la fourmi appartient à une catégorie ho-
+mogène (ouvrière, soldat, etc.) qui a un comportement relativement
+
+----- RIGHT COLUMN -----
+prévisible, ce qui n'est pas le cas des humains. Dans la multitude, chaque
+être humain peut prétendre à une forme de rareté.
+
+Ce lien entre complexité et rareté se retrouve au niveau élémentaire. Les
+
+atomes simples comme l'hydrogène sont très abondants comparés aux
+atomes complexes comme les terres rares (lanthane, yttrium, scandium).
+La variable u caractérise l'état macroscopique du système observé et,
+dans le cas des humains, leur unicité individuelle.
+
+Dans le cas de l'or, celui qui est obtenu par orpaillage dans les rivières
+d'Amazonie n'a pas exactement la même rareté que celui qui se trouve
+sous forme de minerai dans une mine d'Afrique du Sud. Pour calculer la
+rareté de l'or, il faudrait donc faire une moyenne pondérée par les quan-
+
+tités extraites avec ces deux méthodes. En conséquence, l'impact de l'or-
+
+paillage sur la rareté est sans doute négligeable.
+
+Le concept de rareté, comme toute abstraction, peut servir la manipu-
+lation à des fins commerciales. Certains parlent de rareté pour les mon-
+naies numériques à preuve d'enjeu, en suggérant une similitude qui
+n'existe pas avec la preuve de travail. La preuve de travail représente une
+énergie d'exploration et d'extraction, qui, comme nous venons de le voir,
+
+caractérise la rareté. Or la preuve d'enjeu ne représente pas d'énergie,
+
+ce que ses promoteurs soulignent d'ailleurs comme une vertu
+écologique. Il n’y a pas de rareté pour les monnaies à preuve d'enjeu car,
+même si la quantité de monnaie peut être limitée sur une blockchain, la
+quantité de blockchain à preuve d'enjeu est illimitée.
+
+En effet, une blockchain à preuve d'enjeu est une infrastructure sans
+coûts d'investissement ou de maintenance associés. On peut d'ailleurs
+vérifier qu'elles se multiplient, chacune prétendant à des avantages
+spécifiques sur les autres. Par exemple, les plus récentes, dont l'adoption
+est encore faible, avancent qu'elles sont en mesure de traiter davantage

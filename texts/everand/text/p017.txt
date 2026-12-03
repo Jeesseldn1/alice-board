@@ -1,0 +1,58 @@
+# Everand page 17 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+1. Principe de conservation
+
+« Rien ne se perd, rien ne se crée, tout se transforme. »
+
+Cet énoncé inspiré de Lavoisier reste le plus clair et le plus précis : le
+rien, ici, est aussi le tout, c'est-à-dire l'énergie, invisible mais om-
+niprésente.
+
+En réalité, Lavoisier exprimait dès 1789 la conservation de la masse qui
+serait reliée à l'énergie deux siècles plus tard, avec la formulation de la
+relativité restreinte. La conservation de la masse se révèlerait donc être
+
+----- RIGHT COLUMN -----
+un cas particulier de la conservation de l'énergie.
+
+Nous pouvons vérifier ce principe dans l'économie. Au chapitre Monnaie,
+nous verrons que par définition de la monnaie, le produit intérieur brut
+(PIB) d’un pays est une mesure de la quantité d'énergie utilisée par les
+résidents de ce pays.
+
+Pour rappel, le PIB est la valeur de la production nationale diminuée de
+la consommation intermédiaire. Il se mesure selon l'optique des dépens-
+es, en faisant la somme de toutes les dépenses pour la consommation
+ou la création de richesse en y ajoutant les exportations, et en y retran-
+chant les importations de biens et services.
+
+La création de richesse correspond à une énergie économisée ou à une
+énergie supplémentaire libérée. Le graphique suivant illustre cette
+équivalence entre PIB réel (mesuré à prix constants) et quantité d'én-
+ergie dissipée, par une relation de proportionnalité quasi parfaite.
+
+À roono Echelle mondiale
+
+S oo
+
+ë Pod
+
+É 80000 —
+
+ë soc ! R°* 098985
+
+pos ve”
+
+ES 2248
+
+à 0 2000 4000 6000 sn is 12000 14000 16 000
+
+Source : The Shift Project
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: scatter chart, PIB vs energy consumption
+Text inside: Echelle mondiale | PIB constant par habitant, en milliards de dollars | Consommation d'énergie | y = 7,0901x - 16049 | R² = 0,98985 | axis 0..100 000 and 0..16 000
+Caption: Source : The Shift Project
+Sentence before: Le graphique suivant illustre cette équivalence entre PIB réel (mesuré à prix constants) et quantité d'énergie dissipée, par une relation de proportionnalité quasi parfaite.
+Sentence after: (end of page; p18 continues)

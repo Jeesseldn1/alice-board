@@ -1,0 +1,71 @@
+# Everand page 133 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+monnaie-preuve dont la contrepartie énergétique a été ramenée à zéro,
+à savoir la monnaie à preuve d'enjeu ou « proof of stake » (PoS) en
+anglais.
+
+La monnaie à preuve d'enjeu a ceci en commun avec la monnaie fiat
+qu'elles sont émises sans coûts directs pour l'émetteur. II n’y a pas besoin
+d'investir dans du matériel ni de négocier des tarifs d'électricité. Comme
+la monnaie fiat, la monnaie PoS peut être créée en quantité illimitée,
+avec toutes les conséquences négatives pour l'environnement liées à la
+course au progrès.
+
+Les cryptomonnaies à preuve d'enjeu sont présentées comme « vertes »
+parce qu'elles ne monétisent pas d'énergie, contrairement à Bitcoin, qui
+est souvent présenté comme nocif pour l'environnement simplement au
+motif qu’il monétise de l'énergie. Voici pourquoi ces représentations
+sont des contre-vérités.
+
+L'énergie ne peut être créée ou détruite, elle peut seulement être trans-
+formée en une autre forme d'énergie. C'est le premier principe de la
+thermodynamique, la science de l'énergie. Le principe de conservation
+exprimé par Lavoisier avec sa citation fameuse « Rien ne se perd, rien ne se
+crée, tout se transforme. » Par conséquent, l'énergie ne se consomme pas,
+elle s'utilise.
+
+Le mot consommation appliqué à l'énergie est trompeur, il vaut mieux
+privilégier le terme utilisation de l'énergie. Certains voudraient décider
+pour les autres ce qui est une utilisation légitime selon eux et ce qui
+serait du gaspillage. Je n'ai pas d'autre mot pour qualifier cet état d'esprit
+que totalitaire.
+
+Bitcoin utilise de l'électricité qui est convertie en preuve de travail et dis-
+sipée sous forme de chaleur. Youtube utilise plus d'énergie que Bitcoin.
+Est-ce que l'un est plus utile que l'autre ? Nul ne peut le dire. Un réseau
+
+----- RIGHT COLUMN -----
+de paiement ouvert, mondial, résistant à la censure et disponible 24
+heures sur 24 et 7 jours sur 7 est utile tout comme un réseau mondial de
+streaming vidéo est utile.
+
+Décider pour soi ce qui est utile et ce qui ne l'est pas est une liberté
+fondamentale. Utilité et valeur sont des concepts relatifs à l'observateur
+et ne relève pas d'un absolu universel qui serait défini par une élite.
+L'utilité d'un bien ou d'un service peut se mesurer à la quantité d'énergie
+qui est économisée ou libérée par ce bien ou ce service. L'utilité de la
+charrue se mesure à l'énergie supplémentaire que le paysan devrait dé-
+ployer pour labourer son champ sans la charrue.
+
+La rareté des bitcoins s'appuie sur l'énergie qui a été requise pour les
+créer. À l'inverse, les monnaies qui ne monétisent pas d'énergie existent
+en quantité potentiellement illimitée puisque leur coût de production
+est voisin de zéro. Une quantité de monnaie illimitée conduit au finance-
+ment de toujours plus de projets, avec des retours décroissants, jusqu'à
+épuisement des ressources naturelles.
+
+Le minage de Bitcoin créé un prix plancher pour l'énergie électrique car
+les mineurs doivent trouver l'électricité la moins chère pour être
+rentable. Ni le travail humain, ni l'électricité ne sont transportables et
+stockables facilement.
+
+Dans un réseau à preuve d'enjeu, pour détenir la majorité des valida-
+teurs, il est nécessaire d'acheter des jetons de la cryptomonnaie en
+question. Or la majorité des validateurs n'est jamais obligée de vendre
+ses jetons. À l'inverse, dans un réseau à preuve de travail, il est toujours
+possible d'acheter du matériel et de négocier des contrats d'électricité
+pour participer au minage. On peut donc toujours tenter de contester la
+majorité des mineurs sans demander l'accord de qui que ce soit.
+
+En d'autres termes, dans un réseau à preuve d'enjeu, il est possible

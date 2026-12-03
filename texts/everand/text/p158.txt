@@ -1,0 +1,47 @@
+# Everand page 158 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+16. Utilité
+Utilité : 1) Fait de servir à quelque chose. 2) Caractère, qualité de quelque
+chose ou de quelqu'un qui sert à quelque chose : Le téléphone est d'une
+grande utilité. 3) Aptitude d'un bien à satisfaire un besoin ou à créer les
+conditions favorables à cette satisfaction.
+
+----- RIGHT COLUMN -----
+L'« indice baguette » au fil des années
+Évolution du prix d'une baguette de 250 grammes
+en France et temps de travail nécessaire
+
+pour en acheter une
+
+1€
+
+10
+
+MP <CTEED
+0,8€ \AXANNA NA
+
+12
+
+0,6€
+0,44€
+Temps de travail
+pour acheter
+022: —— —— Unebaguette, —
+en minutes”
+0€
+
+Fan an in Ti nn Ronan AA
+1990 1980 41990 2000 2010 2021
+
+*Basé sur le smic horaire brut au premier
+semestre des années indiquées. Source: Statista.
+
+L'indice baguette représente le temps de travail nécessaire pour acheter
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: line chart 1970-2021 (baguette index), with baguette drawing
+Text inside: L'« indice baguette » au fil des années | Évolution du prix d'une baguette de 250 grammes en France et temps de travail nécessaire pour en acheter une | 1€ 0,8€ 0,6€ 0,4€ 0,2€ 0€ | Prix en euros | Temps de travail pour acheter une baguette, en minutes* | 10 7,2 6 6 5,7 5,2 | 1970 1980 1990 2000 2010 2021 | *Basé sur le smic horaire brut au premier semestre des années indiquées. | Source: Statista.
+Caption: L'indice baguette représente le temps de travail nécessaire pour acheter (sentence continues on missing p159)
+Sentence before: Utilité : 1) Fait de servir à quelque chose. 2) [...] 3) Aptitude d'un bien à satisfaire un besoin ou à créer les conditions favorables à cette satisfaction.
+Sentence after: (continues on missing p159)

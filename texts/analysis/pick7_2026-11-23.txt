@@ -1,0 +1,41 @@
+33
+p17 p24 p37 p41 p50 p95 p291 | raw 15 | later: p24,p41,p50,p95,p291 | échelle libre séquence nombreux ampleur automne hiver élève silence parole recevoir donner
+p17 p24 p37 p41 p95 p158 p291 | raw 17 | later: p24,p41,p95,p291 | échelle libre séquence ampleur indice automne hiver élève silence parole recevoir donner
+p17 p24 p37 p41 p151 p158 p291 | raw 17 | later: p24,p41,p291 | échelle mesure libre séquence indice automne hiver élève silence parole recevoir donner
+p17 p24 p37 p50 p95 p158 p291 | raw 18 | later: p24,p50,p95,p291 | échelle libre nombreux ampleur indice automne hiver élève silence parole recevoir donner
+p17 p24 p37 p50 p151 p158 p291 | raw 18 | later: p24,p50,p291 | échelle mesure libre nombreux indice automne hiver élève silence parole recevoir donner
+p17 p24 p37 p95 p151 p165 p291 | raw 15 | later: p24,p95,p291 | échelle libre ampleur pluie soleil automne hiver élève silence parole recevoir donner
+p17 p24 p37 p95 p151 p244 p291 | raw 15 | later: p24,p95,p291 | échelle libre ampleur joindre métier automne hiver élève silence parole recevoir donner
+p17 p24 p41 p50 p95 p158 p291 | raw 18 | later: p24,p41,p50,p95,p291 | échelle séquence nombreux ampleur indice automne hiver élève silence parole recevoir donner
+p17 p24 p41 p50 p151 p158 p291 | raw 18 | later: p24,p41,p50,p291 | échelle mesure séquence nombreux indice automne hiver élève silence parole recevoir donner
+p17 p24 p41 p95 p151 p165 p291 | raw 15 | later: p24,p41,p95,p291 | échelle séquence ampleur pluie soleil automne hiver élève silence parole recevoir donner
+p17 p24 p41 p95 p151 p244 p291 | raw 15 | later: p24,p41,p95,p291 | échelle séquence ampleur joindre métier automne hiver élève silence parole recevoir donner
+p17 p24 p50 p95 p151 p165 p291 | raw 16 | later: p24,p50,p95,p291 | échelle nombreux ampleur pluie soleil automne hiver élève silence parole recevoir donner
+p17 p24 p50 p95 p151 p244 p291 | raw 16 | later: p24,p50,p95,p291 | échelle nombreux ampleur joindre métier automne hiver élève silence parole recevoir donner
+p17 p24 p95 p116 p151 p158 p291 | raw 18 | later: p24,p95,p291 | échelle ampleur fossile manuel indice automne hiver élève silence parole recevoir donner
+p17 p24 p95 p151 p158 p165 p291 | raw 18 | later: p24,p95,p291 | échelle ampleur indice pluie soleil automne hiver élève silence parole recevoir donner
+p17 p24 p95 p151 p158 p244 p291 | raw 18 | later: p24,p95,p291 | échelle ampleur indice joindre métier automne hiver élève silence parole recevoir donner
+p17 p37 p41 p50 p151 p158 p291 | raw 18 | later: p41,p50,p291 | échelle libre séquence nombreux indice automne hiver élève silence parole recevoir donner
+p17 p37 p41 p95 p116 p165 p244 | raw 13 | later: p41,p95 | échelle libre séquence ampleur mesure fossile travail manuel pluie soleil joindre métier
+p17 p37 p50 p95 p116 p165 p244 | raw 14 | later: p50,p95 | échelle libre nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+p17 p41 p50 p95 p116 p165 p244 | raw 14 | later: p41,p50,p95 | échelle séquence nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+p24 p37 p41 p50 p95 p151 p291 | raw 15 | later: p24,p41,p50,p95,p291 | libre séquence nombreux ampleur source automne hiver élève silence parole recevoir donner
+p24 p37 p41 p50 p95 p158 p291 | raw 18 | later: p24,p41,p50,p95,p291 | libre séquence nombreux ampleur indice automne hiver élève silence parole recevoir donner
+p24 p37 p41 p50 p116 p165 p244 | raw 13 | later: p24,p41,p50 | mesure libre séquence nombreux source fossile travail manuel pluie soleil joindre métier
+p24 p37 p95 p116 p151 p158 p291 | raw 18 | later: p24,p95,p291 | libre ampleur fossile manuel indice automne hiver élève silence parole recevoir donner
+p24 p37 p95 p151 p158 p165 p291 | raw 18 | later: p24,p95,p291 | libre ampleur indice pluie soleil automne hiver élève silence parole recevoir donner
+p24 p37 p95 p151 p158 p244 p291 | raw 18 | later: p24,p95,p291 | libre ampleur indice joindre métier automne hiver élève silence parole recevoir donner
+p24 p41 p95 p116 p151 p158 p291 | raw 18 | later: p24,p41,p95,p291 | séquence ampleur fossile manuel indice automne hiver élève silence parole recevoir donner
+p24 p41 p95 p151 p158 p165 p291 | raw 18 | later: p24,p41,p95,p291 | séquence ampleur indice pluie soleil automne hiver élève silence parole recevoir donner
+p24 p41 p95 p151 p158 p244 p291 | raw 18 | later: p24,p41,p95,p291 | séquence ampleur indice joindre métier automne hiver élève silence parole recevoir donner
+p24 p50 p95 p116 p151 p158 p291 | raw 19 | later: p24,p50,p95,p291 | nombreux ampleur fossile manuel indice automne hiver élève silence parole recevoir donner
+p24 p50 p95 p151 p158 p165 p291 | raw 19 | later: p24,p50,p95,p291 | nombreux ampleur indice pluie soleil automne hiver élève silence parole recevoir donner
+p24 p50 p95 p151 p158 p244 p291 | raw 19 | later: p24,p50,p95,p291 | nombreux ampleur indice joindre métier automne hiver élève silence parole recevoir donner
+p37 p41 p50 p95 p116 p165 p244 | raw 14 | later: p41,p50,p95 | libre séquence nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+--- every picture gives >=1 word ---
+p17 p37 p41 p95 p116 p165 p244 | raw 13 | échelle libre séquence ampleur mesure fossile travail manuel pluie soleil joindre métier
+p17 p37 p50 p95 p116 p165 p244 | raw 14 | échelle libre nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+p17 p41 p50 p95 p116 p165 p244 | raw 14 | échelle séquence nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+p24 p37 p41 p50 p116 p165 p244 | raw 13 | mesure libre séquence nombreux source fossile travail manuel pluie soleil joindre métier
+p37 p41 p50 p95 p116 p165 p244 | raw 14 | libre séquence nombreux ampleur mesure fossile travail manuel pluie soleil joindre métier
+5

@@ -1,0 +1,6243 @@
+[
+ {
+  "tag": "PRIMARY keep fem, no reserve",
+  "drop_fem": false,
+  "reserved": [],
+  "credits_in": true,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 3,
+      "5": 8
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 4,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel physique futur bilan million pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre bilan million indice baguette travail acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 4,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 2,
+      "4": 5,
+      "5": 7,
+      "6": 3,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 6,
+      "5": 7,
+      "6": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 5,
+      "4": 8,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 7,
+      "4": 5,
+      "5": 7,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 6,
+      "4": 6,
+      "5": 5,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial source libre bilan indice baguette travail acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial source libre bilan indice baguette travail acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre libre bilan indice baguette travail acheter source pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 6,
+      "5": 10,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial énergie source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 6,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel physique futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel physique futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel physique futur indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel physique futur indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel physique futur pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 3,
+      "5": 2,
+      "6": 9,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 4,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 6
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 5,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 1,
+      "5": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   }
+  }
+ },
+ {
+  "tag": "FEM dropped",
+  "drop_fem": true,
+  "reserved": [],
+  "credits_in": true,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source libre fossile travail manuel physique bilan million pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 7,
+      "5": 4,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 2,
+      "4": 9,
+      "5": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle fossile manuel physique bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre bilan million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 6,
+      "5": 3,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 10,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile travail manuel physique million achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile manuel physique indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 8,
+      "6": 5,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 2,
+      "3": 1,
+      "4": 4,
+      "5": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle source libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 6,
+      "4": 4,
+      "5": 8,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle libre fossile travail manuel physique million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle libre fossile manuel physique indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 4,
+      "4": 9,
+      "5": 3,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source fossile travail manuel physique bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source libre fossile travail manuel physique bilan indice baguette acheter",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle source libre indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre libre source fossile travail manuel physique bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre libre bilan indice baguette travail acheter source pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 3,
+      "5": 9,
+      "6": 7
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle énergie source libre fossile travail manuel physique bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle énergie source libre fossile travail manuel physique bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 7,
+      "4": 1,
+      "5": 6,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel physique indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre libre fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel physique indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre libre fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle libre fossile manuel physique indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre libre fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 3,
+      "5": 5,
+      "7": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 1,
+      "4": 6,
+      "5": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 7,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 5,
+      "4": 7,
+      "5": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 4,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244",
+        "p291"
+       ],
+       "n": 6,
+       "words": "échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "core_sizes": {
+      "3": 2,
+      "4": 3,
+      "5": 7,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   }
+  }
+ },
+ {
+  "tag": "RESERVE energie/physique, keep fem",
+  "drop_fem": false,
+  "reserved": [
+   "energie",
+   "physique"
+  ],
+  "credits_in": true,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel futur bilan million pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 6,
+      "5": 5,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 8,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan million indice baguette acheter minute",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre bilan million indice baguette travail acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel futur bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 7,
+      "5": 2,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 8,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel million achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 6,
+      "5": 4,
+      "6": 9
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel futur bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 10,
+      "5": 2,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre source fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 4,
+      "4": 9,
+      "5": 3,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile travail manuel million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 3,
+      "4": 10,
+      "5": 2,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source fossile travail manuel futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel futur bilan indice baguette acheter",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel futur pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 2,
+      "4": 2,
+      "5": 6,
+      "6": 7
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre fossile travail manuel futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre fossile travail manuel futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre source fossile travail manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 2,
+      "4": 2,
+      "5": 3,
+      "6": 1,
+      "7": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 3,
+      "5": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 4,
+      "5": 8
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 4,
+      "4": 9,
+      "5": 2,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 4,
+      "5": 6
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 5,
+      "5": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   }
+  }
+ },
+ {
+  "tag": "FEM drop + RESERVE",
+  "drop_fem": true,
+  "reserved": [
+   "energie",
+   "physique"
+  ],
+  "credits_in": true,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan million indice baguette acheter minute",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre fossile travail manuel indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre bilan million indice baguette travail acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre bilan million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 5,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle source libre fossile travail manuel bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 8,
+      "5": 2,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle libre fossile manuel bilan million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile travail manuel bilan million achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile travail manuel pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre bilan million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 5,
+      "6": 3,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre fossile travail manuel million achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre fossile manuel indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 6,
+      "6": 7
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle libre fossile manuel million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle fossile travail manuel million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle fossile manuel indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile travail manuel pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 6,
+      "6": 6,
+      "7": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle libre fossile travail manuel bilan million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 5,
+      "4": 5,
+      "5": 7,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle source fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle source libre fossile travail manuel million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle source libre fossile manuel indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre source fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 3,
+      "4": 9,
+      "5": 2,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle libre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle libre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "échelle libre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 3,
+      "4": 5,
+      "5": 7,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre source fossile travail manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle source fossile travail manuel indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 3,
+      "5": 6,
+      "6": 3,
+      "7": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 3,
+      "4": 9,
+      "5": 3,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 8,
+       "words": "monnaie pierre échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 8,
+      "8": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 8
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 2,
+      "5": 9
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle libre fossile manuel indice automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p291"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre fossile manuel indice automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "core_sizes": {
+      "4": 1,
+      "5": 8,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 9,
+      "5": 10
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "4": 4,
+      "5": 7
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "échelle libre fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "échelle libre fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "n": 7,
+       "pages": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244",
+        "p291"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p291"
+       ],
+       "n": 6,
+       "words": "échelle libre fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244",
+        "p291"
+       ],
+       "n": 6,
+       "words": "échelle libre fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244",
+        "p291"
+       ],
+       "n": 6,
+       "words": "échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner",
+       "has_p291": true
+      }
+     ],
+     "core_sizes": {
+      "4": 2,
+      "5": 5,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   }
+  }
+ },
+ {
+  "tag": "WRAP cover=front+back blurb, keep fem no reserve",
+  "drop_fem": false,
+  "reserved": [],
+  "credits_in": true,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 2,
+      "3": 2,
+      "4": 2
+     },
+     "p291_in_any_exact14_core": false,
+     "max_core": 4
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 4,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 4,
+      "4": 2
+     },
+     "p291_in_any_exact14_core": false,
+     "max_core": 4
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial source libre fossile manuel physique million indice minute",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 9,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie échelle mondial million indice minute pluie soleil achat opinion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial libre fossile travail manuel physique million pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial libre fossile manuel physique indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie échelle mondial source libre million pluie soleil achat opinion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie échelle mondial libre indice minute pluie soleil achat opinion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie libre fossile manuel physique million indice minute achat opinion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie libre million indice minute source pluie soleil achat opinion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 2,
+      "5": 5,
+      "6": 8
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 5,
+      "4": 8,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 7,
+      "4": 5,
+      "5": 7,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 6,
+      "4": 6,
+      "5": 5,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 2,
+      "4": 4,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": false,
+     "max_core": 5
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial énergie source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 6,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 7,
+      "4": 5,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": false,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "économie passion science théorie échelle mondial source libre fossile manuel physique indice pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "économie passion science théorie échelle mondial source libre fossile manuel physique indice joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "économie passion science théorie libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial source libre fossile manuel physique indice pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie échelle mondial source libre fossile manuel physique indice joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie passion science théorie libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 3,
+      "5": 3,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "économie science théorie échelle mondial libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "économie science théorie échelle mondial libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 5,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 1,
+      "5": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   }
+  }
+ },
+ {
+  "tag": "PRIMARY credits OUT",
+  "drop_fem": false,
+  "reserved": [],
+  "credits_in": false,
+  "p154": false,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 10,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre bilan million indice baguette travail acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre bilan million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 4,
+      "5": 4,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 5,
+      "5": 7,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 6,
+      "5": 6,
+      "6": 2,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 8,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 5,
+      "4": 3,
+      "5": 9
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 5,
+      "4": 3,
+      "5": 9
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial libre indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 6,
+      "5": 10,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 1,
+      "4": 7,
+      "5": 8
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique futur bilan indice baguette acheter",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique futur bilan pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique futur bilan joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile manuel physique futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile manuel physique futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 2,
+      "5": 9,
+      "6": 6,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 4,
+      "5": 3,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 2,
+      "5": 5,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre source fossile manuel physique futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre source fossile manuel physique futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre source fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre source fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 2,
+      "4": 5,
+      "5": 4,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 4,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 4,
+      "5": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   }
+  }
+ },
+ {
+  "tag": "PRIMARY p154 caption millions in",
+  "drop_fem": false,
+  "reserved": [],
+  "credits_in": true,
+  "p154": true,
+  "V": {
+   "1": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 5,
+      "5": 11
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "2": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "2": 1,
+      "3": 7,
+      "4": 10,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "3": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel physique futur bilan million pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p154",
+        "p158"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel physique futur million indice baguette acheter minute",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre bilan million indice baguette travail acheter minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p154",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique futur million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 8,
+      "5": 5,
+      "6": 5
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p165"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p154",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p154",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p154",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 2,
+      "4": 6,
+      "5": 13,
+      "6": 6,
+      "7": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p154",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p154",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre million pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p154",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre million indice minute source pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 8,
+      "5": 11,
+      "6": 9
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "4": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique futur million indice baguette acheter minute pluie soleil",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 11,
+      "5": 3,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p154",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial source libre million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 9,
+      "4": 6,
+      "5": 12,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique million indice minute achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p37",
+        "p116",
+        "p154",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "libre fossile manuel physique million indice minute pluie soleil achat opinion passion joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 8,
+      "4": 9,
+      "5": 8,
+      "6": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "5": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial source libre bilan indice baguette travail acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre échelle mondial source libre bilan indice baguette travail acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "énergie monnaie pierre libre bilan indice baguette travail acheter source pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 6,
+      "5": 10,
+      "6": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "6": {
+    "allow": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial énergie source libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 3,
+      "4": 7,
+      "5": 6,
+      "6": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    }
+   },
+   "7": {
+    "cross": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel physique futur bilan indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile manuel physique futur bilan indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel physique futur indice baguette acheter pluie soleil",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile manuel physique futur indice baguette acheter joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial libre fossile travail manuel physique futur pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre source fossile travail manuel physique futur bilan pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre libre fossile manuel physique futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "4": 3,
+      "5": 2,
+      "6": 9,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "within": {
+     "all_contrib": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "wb_only": [
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 7,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "n": 8,
+       "pages": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "empty": [
+        "p151"
+       ],
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "cores_ge6": [
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 7,
+       "words": "monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "cover",
+        "p17",
+        "p37",
+        "p116",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 4,
+      "6": 1,
+      "7": 1
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 7
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 1,
+      "4": 5,
+      "5": 6
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   },
+   "8": {
+    "cross": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [
+      {
+       "core": [
+        "p17",
+        "p116",
+        "p151",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial fossile manuel physique futur bilan indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      },
+      {
+       "core": [
+        "p17",
+        "p37",
+        "p116",
+        "p158",
+        "p165",
+        "p244"
+       ],
+       "n": 6,
+       "words": "échelle mondial libre fossile manuel physique futur indice baguette acheter pluie soleil joindre métier",
+       "has_p291": false
+      }
+     ],
+     "core_sizes": {
+      "2": 1,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "6": 2
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 6
+    },
+    "within": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 3,
+      "4": 5,
+      "5": 3
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    },
+    "any": {
+     "all_contrib": [],
+     "wb_only": [],
+     "cores_ge6": [],
+     "core_sizes": {
+      "3": 2,
+      "4": 1,
+      "5": 4
+     },
+     "p291_in_any_exact14_core": true,
+     "max_core": 5
+    }
+   }
+  }
+ }
+]

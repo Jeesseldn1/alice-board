@@ -1,0 +1,63 @@
+# Everand page 289 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+répartition actuelle des fonds dans ce canal (commitment transaction),
+mais sans la publier. Ainsi, ils pourront la remplacer par une nouvelle ver-
+sion à chaque fois qu'ils décideront de s'échanger des bitcoins, sans avoir
+besoin de publier quoi que ce soit sur la blockchain. Ces échanges de bit-
+coins sont donc purement pair à pair et ne sont connus que d'Alice et
+Bob, ce qui garantit leur confidentialité. »
+
+Les réseaux Lightning et Bitcoin sont complémentaires, car Lightning
+peut théoriquement traiter des millions de transactions par secondes via
+ses canaux de paiement, tout en s'appuyant sur le réseau Bitcoin pour
+effectuer les transactions d'ouverture et de fermeture des canaux de
+paiement.
+
+Minage coopératif (pool mining)
+
+Si un validateur du réseau Bitcoin contrôle x % de la puissance de calcul
+du réseau, il a une probabilité de x % de valider le prochain bloc.
+
+Par exemple, un mineur qui contrôle 0,01 % de la puissance du réseau va
+attendre en moyenne 5000 blocs, soit 35 jours, avant d'en valider un.
+Comme c'est une moyenne, en pratique, il peut se passer plusieurs mois
+avant qu'il reçoive une récompense de bloc liée à sa validation. Pour liss-
+er leur revenu dans le temps, les mineurs ont donc tendance à opérer en
+mode coopératif, c'est-à-dire au sein d'un pool de minage qui regroupe
+la puissance de calcul des membres et récompense chacun d'eux au pro-
+rata de sa contribution à la puissance de calcul du pool.
+
+Photon
+Corpuscule, quantum d'énergie dont le flux constitue le rayonnement
+électromagnétique.
+
+----- RIGHT COLUMN -----
+Structure dissipative
+Un système ouvert, qui reçoit un flux d'énergie et la transforme, pour
+partie en énergie libre et pour le reste en chaleur.
+
+Notes sur le taoïsme
+Le taoïsme est une philosophie orientale inspirée principalement par le
+Tao Te Ching (on trouve aussi le titre Daodejing ou Tao-tô-king, en chi-
+nois jé(223, en français, Livre de la Voie et de la Vertu), une transcription
+de la pensée de Lao Tseu autour de 500 ans avant notre ère.
+J'utilise la symbolique du yin et du yang, propre au taoisme, pour
+représenter la dimension polaire de l'énergie. Par exemple, le spin d'une
+particule élémentaire traduit cette polarité au niveau quantique. tandis
+que la différenciation sexuelle des êtres vivants en est une manifestation
+macroscopique.
+L'utilisation de cette symbolique ne signifie pas pour moi un dévoiement
+de la philosophie taoïste vers le mysticisme d'une religion taoiïste.
+Comme Bouddha, Lao Tseu est pour moi un philosophe (ou le
+pseudonyme d'un groupe de philosophes car son historicité fait débat),
+mais en aucun cas un dieu.
+Selon Marcel Granet, « pour accroître ou seulement conserver sa vitalité,
+l'adepte du taoïsme doit adopter un régime conforme au rythme de la vie
+universelle. Toutes ces techniques procèdent, en effet, d’une systématisation
+des règles saisonnières de la vie rustique dont la grande loi était de faire al-
+terner les débauches d'activité joyeuse et les temps de famine, de restriction,
+de contrainte. »
+Le yin, représenté en noir, évoque entre autres, le principe féminin, la
+lune, l'obscurité, la terre, la fraîcheur, l'automne, l'humidité, la récep-
+tivité, l'ubac, etc. Le yang quant à lui (laissant apparaître le fond blanc),

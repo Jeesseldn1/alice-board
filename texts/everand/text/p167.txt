@@ -1,0 +1,71 @@
+# Everand page 167 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+parle-t-on jamais ? C'est bien qu'une oligarchie a progressivement
+émergé avec l'apparition et le développement des banques centrales et
+du système bancaire moderne, en éliminant la concurrence des mon-
+naies qui a existé pendant des millénaires.
+
+À défaut de pouvoir m'exprimer par un vote, si le monopole monétaire
+n'est pas compatible avec ma vision du monde, Bitcoin m'est utile pour
+marquer mon désaccord. Il m'est utile aussi pour envoyer un paiement à
+l'étranger, à moindre frais et plus rapidement qu'avec les moyens de
+paiement bancaire. Il m'est utile encore, dans certains pays, si je veux me
+protéger de la confiscation arbitraire ou de l'inflation galopante.
+
+Enfin et surtout, Bitcoin serait inutile si l'euro était une monnaie parfaite
+dont la perfection serait indépassable. Sinon, Bitcoin est utile car il est
+différent et propose un système alternatif et ouvert. Autrement dit,
+comme l'euro est imparfait, Bitcoin ne peut être qu'imparfaitement in-
+utile voire parfaitement utile.
+
+Quelles sont donc les imperfections de l'euro ?
+
+1. Les coûts directs et les coûts d'opportunité de son organisation in-
+efficiente (« /abor intensive »). L'euro mobilise en France plus de 300
+000 emplois à temps plein, mieux rémunérés que dans les autres
+secteurs, alors même que des métiers productifs peinent à re-
+cruter faute de salaires attractifs. Les profits démesurés prélevés
+par le secteur bancaire sur les secteurs non financiers, plus de 100
+milliards d'euros par an rien qu'en France”“, sont davantage la
+rente d'un monopole que le reflet d'un équilibre coût/bénéfice.
+
+2. L'inéquité de sa distribution primaire par le crédit que la redistri-
+bution par l'impôt ne saurait compenser (courbe de Laffer). La
+banque prête davantage et en priorité aux grandes entreprises et
+
+----- RIGHT COLUMN -----
+aux riches particuliers, ce qui favorise l'accumulation de richesse par
+ceux qui disposent déjà d'un patrimoine significatif.
+
+3. L'arbitraire de sa distribution primaire par le crédit qui crée une
+oligarchie bénéficiant de l'effet Cantillon. Les banquiers peuvent
+décider quelle entreprise ou quel parti politique sera financé au
+détriment de tel autre. Ils créent ainsi autour d'eux un écosystème
+d'obligés qui bénéficient in fine d'une capture réglementaire.
+
+4. La fragilité inhérente à la centralisation (« single point of failure »)
+résultant du monopole monétaire.
+
+5. L'incitation à la surenchère et à la surconsommation, inhérente à la
+monnaie-promesse créée en quantité potentiellement illimitée.
+
+Ce dernier point devrait être compensé par les effets des progrès tech-
+nologiques même s'ils sont préemptés par la création monétaire. Mais la
+puissance publique est dopée par une création monétaire exponentielle
+pour faire face aux crises du système. Cette création monétaire en re-
+tour, suscite elle-même des crises dans un cercle vicieux dont la porte de
+sortie naturelle est la fin du monopole monétaire.
+
+Le progrès technologique peut se définir comme un accroissement de
+nos capacités à capter de l'énergie libre. Dans le cas de Bitcoin, l'énergie
+qu'il utilise est clairement inférieure à l'énergie qu'il permettrait de libér-
+er. En 2020, 2,2 millions d'emplois” dans l'UE étaient consacrés au fonc-
+tionnement du système bancaire traditionnel.
+
+Autant d'emplois qui pourraient être déployés, au moins en partie, sur
+des activités essentielles comme l'éducation, qui comptabilisait 1,45 mil-
+lion d'enseignants dans l'enseignement supérieur en 2021 dans l'UE”, ou
+la santé (14 millions d'emplois).
+
+La valeur d'un bien ou d'un service combine deux composantes : sa

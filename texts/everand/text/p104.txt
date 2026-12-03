@@ -1,0 +1,71 @@
+# Everand page 104 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Inflation et dette
+
+« Bitcoin n'est pas un moyen de s'enrichir rapidement, c'est un moyen
+de ne pas s'appauvrir lentement. » Jameson Lopp, 2019.
+
+La création monétaire illimitée est rendue possible par le mécanisme du
+crédit. Concrètement, voici comment cela fonctionne. D'une part, la
+banque écrit que Bob lui doit 10 000 euros, il s'agit du contrat de prêt.
+D'autre part et dans le même temps, elle écrit qu'elle lui doit 10 000
+euros, en augmentant d'autant le solde du compte de Bob. En effet, le
+solde du compte de Bob c'est précisément ce que la banque lui doit. La
+banque doit 10 000 euros de plus à Bob et Bob doit maintenant 10 000
+euros à la banque.
+
+Et voilà, c'est magique : les 10 000 euros supplémentaires prêtés à Bob
+peuvent maintenant circuler dans l'économie. La banque n’a pas trans-
+féré une somme qu'elle détenait auparavant, elle a simplement créé 10
+000 euros avec pour seule contrepartie la promesse de remboursement
+de Bob.
+
+Lorsque Bob effectue un remboursement, par exemple en payant une
+mensualité de 1 000 euros, on constate alors une destruction monétaire.
+Les 1 000 euros sont déduits de son compte donc la dette de la banque
+vis-à-vis de Bob diminue de 1 000 euros. Simultanément, après le
+paiement de la mensualité, la dette de Bob diminue aussi de 1 000 euros.
+En pratique, il y a toujours davantage de nouveaux crédits qui sont émis
+que d'anciennes dettes qui sont remboursées. La création monétaire par
+le crédit excède largement la destruction monétaire par les rembourse-
+ments.
+
+Cette magie de la création monétaire par le crédit se traduit donc par
+une augmentation rapide de la masse monétaire au sens large (M2, dans
+
+----- RIGHT COLUMN -----
+le jargon des économistes, est constituée des pièces, des billets, et des
+fonds sur les comptes à la banque centrale). C'est le problème de l'argent
+magique, créé par la seule volonté des banques, communément appelée
+monnaie « fiat » (« ainsi soit-il » en latin).
+
+Comme la quantité de monnaie fiat augmente plus rapidement que la
+quantité de biens et de services qui s'échangent, les prix de ces derniers
+doivent constamment s'ajuster et donc augmenter, à valeur énergétique
+constante. Les salaires, en amont de la consommation dans la chronolo-
+gie des échanges, n'augmentent pas aussi vite. De plus, le biais d'an-
+crage, phénomène psychologique connu, empêche les entreprises de
+
+synchroniser l'augmentation de leurs coûts avec l'augmentation de leurs
+prix. Ce décalage induit une perte de pouvoir d'achat pour les salariés.
+
+Le progrès technologique, caractérisé par les gains de productivité, doit
+donc compenser cette dilution de la valeur : la course au progrès sans fin
+est consubstantielle à la monnaie fiat.
+
+Une banque centrale n'a pas réellement de passif et ne doit rien à per-
+sonne. La taille de son bilan représente simplement la quantité d'énergie
+qu'elle a monétisée auprès des emprunteurs. Dans un contexte de
+monopole de la création monétaire, les emprunteurs se composent de
+l'ensemble des parties prenantes d'une zone monétaire (celle définie par
+le monopole) : les entités publiques, les entreprises privées et les partic-
+uliers. Chaque emprunteur s'est engagé à fournir à la banque une partie
+de son travail, c'est-à-dire son énergie, correspondant à ses rembourse-
+ments pendant la durée du prêt.
+
+Lorsque l'État s'endette, c'est le travail de l'ensemble des contribuables
+qui est engagé pour la rembourser. En effet, le service de la dette
+publique, dette qui croît dangereusement quand le coût de production
+
+de la monnaie est négligeable pour son émetteur, repose sur l'impôt et

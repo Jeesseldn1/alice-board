@@ -1,0 +1,56 @@
+# Everand page 25 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Comme le montre l'illustration, notre système à 4 molécules a un seul
+état possible si elles sont toutes dans le même compartiment, mais 4
+états possibles si l'une d'elles passe dans l'autre compartiment. Si 2
+molécules s'échappent de l'autre côté de la grille, nous avons main-
+tenant 6 configurations possibles.
+
+En d'autres termes, si les mouvements des molécules sont aléatoires et
+équiprobables, nous avons 6 fois plus de chances de trouver 2 molécules
+de chaque côté de la grille que de les trouver toutes d'un seul côté. Les
+molécules évoluent donc naturellement vers un état d'entropie maxi-
+male. Les probabilités sont encore plus nettes si le nombre de molécules
+est plus grand. Avec un grand nombre de molécules, la probabilité
+qu'elles se rassemblent toutes d'un seul côté devient minuscule.
+
+La courbe ci-dessous montre la probabilité de trouver x molécules du
+côté gauche avec un total de 1000 molécules. Il y à clairement un max-
+imum autour de 500, lorsque les molécules sont également réparties des
+deux côtés de la grille. A cause du mouvement brownien (mouvements
+aléatoires et équiprobables) des molécules, il peut y avoir une baisse
+occasionnelle et locale de l'entropie, mais elle ne peut pas durer statis-
+tiquement parlant.
+
+----- RIGHT COLUMN -----
+Probabilité
+
+Nombre de particules
+200 400 600 800
+
+Probabilité de voir des particules X dans l'une des moitiés. 500 particules sont de loin les plus probables
+et les écarts deviennent de plus en plus improbables au fur et à mesure qu'ils sont plus importants
+Parce que nous sommes des structures dissipatives complexes com-
+posées de milliards d'atomes, il sera pratiquement impossible d'observer
+une baisse durable de notre entropie ou une entropie indéfiniment sta-
+ble. Nous sommes composés de 10 000 milliards de cellules. Nous ne
+pouvons pas inverser le cours du temps ni défaire le processus du vieil-
+lissement, c'est-à-dire l'augmentation progressive de l'entropie des par-
+ticules qui forment notre corps.
+A l'autre extrémité du spectre de la complexité, une molécule d'eau,
+combinaison très stable de trois atomes, est pratiquement éternelle
+comparée à nous. Les premières molécules d'eau remontent aux in-
+stants d'après le Big Bang, il y a 14 milliards d'années. Le temps n'existe
+pas vraiment pour une molécule d’eau.
+Prenons comme système observé, un récipient isotherme avec deux
+compartiments. L'un contenant du gaz chaud et l'autre du gaz froid, la
+cloison entre les deux compartiments étant percée.
+Le deuxième principe nous dit que les molécules de gaz ont une plus
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: red bell curve (probability)
+Text inside: Probabilité | 200 400 600 800 1000 | Nombre de particules
+Caption: Probabilité de voir des particules X dans l'une des moitiés. 500 particules sont de loin les plus probables et les écarts deviennent de plus en plus improbables au fur et à mesure qu'ils sont plus importants.
+Sentence before: La courbe ci-dessous montre la probabilité de trouver x molécules du côté gauche avec un total de 1000 molécules. [...] mais elle ne peut pas durer statistiquement parlant.
+Sentence after: Parce que nous sommes des structures dissipatives complexes composées de milliards d'atomes, il sera pratiquement impossible d'observer une baisse durable de notre entropie ...

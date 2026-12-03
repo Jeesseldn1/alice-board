@@ -1,0 +1,41 @@
+# Everand page 91 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+celle-ci équivaut à une variation d'entropie ; or l'entropie dépend du con-
+texte et de l'observateur.
+
+Quiconque utilise l'argument de valeur intrinsèque ignore donc le deux-
+ième principe de la thermodynamique et la notion d'entropie. Générale-
+ment, ceux qui évoquent la valeur intrinsèque le font souvent dans l'ob-
+jectif de démontrer que telle ou telle chose ne vaut rien, parce qu'ils n'en
+voient pas l'utilité. Leur démonstration doit donc être appréciée à sa
+juste valeur.
+
+Bitcoin tire sa valeur de ses propriétés inhérentes, comme la divisibilité,
+la transférabilité, la vérifiabilité et la rareté. Comme toute valeur, elle n'a
+rien d’intrinsèque car elle n'existe que pour ceux qui apprécient et val-
+orisent ces propriétés.
+
+Acquisition et confirmation d'une transaction
+La rapidité d’une transaction est également un concept généralement
+incompris, à l'instar de la valeur intrinsèque.
+Le temps de traitement d'une transaction monétaire est défini par la
+durée qui s'écoule entre l'initiation d'un paiement et le moment où la
+somme reçue peut être dépensée. Dans le cas d'un paiement électron-
+ique, que ce soit par le réseau Bitcoin ou par un réseau bancaire, l'acqui-
+sition par le réseau est quasi instantanée. En revanche, pour un
+paiement par carte bancaire, il peut s'écouler plusieurs jours voire
+plusieurs mois avant que le commerçant soit sûr de pouvoir disposer des
+fonds.
+Pour un paiement via Bitcoin, le commerçant peut dépenser la somme
+reçue au bout de dix minutes en moyenne, dès que la transaction est in-
+scrite dans la blockchain.
+En résumé, l'acquisition d'une transaction électronique par un réseau se
+
+----- RIGHT COLUMN -----
+fait en quelques secondes, mais le temps de traitement de la transaction
+dépend du réseau, de dix minutes pour Bitcoin à plusieurs heures pour
+un réseau bancaire. La notion de rapidité ne s'applique donc qu'au
+temps de traitement de la transaction et non à son temps d'acquisition
+qui est toujours quasi instantané dans le cas d'une transaction électron-
+ique.

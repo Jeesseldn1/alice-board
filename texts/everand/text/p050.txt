@@ -1,0 +1,79 @@
+# Everand page 50 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+que j'ai pu vérifier avec toutes les femmes avec lesquelles j'ai voyagé.
+Pour beaucoup, incertitude rime avec inquiétude.
+
+Un niveau d'entropie faible est souvent associé à un état de sérénité et à
+une confiance envers l'avenir. Par conséquent, la réduction de l'entropie
+
+est directement liée au bien-être. L'anxiété découle généralement d'une
+
+difficulté à assimiler les informations nécessaires pour réduire cette en-
+tropie. Une personne anxieuse ressent souvent une incapacité à max-
+imiser le flux d'énergie qu'elle est censée transformer.
+
+Par exemple, un manager narcissique qui projette son caractère im-
+prévisible sur l'environnement de travail de son équipe ne fait qu'aug-
+menter leur entropie, c'est-à-dire leur malaise. Les membres de cette
+équipe vont souhaiter partir pour réduire leur entropie et rejoindre un
+
+autre responsable qui leur donnera une direction avec des règles claires.
+
+Les psychopathes, dictateurs et pervers narcissiques, en élargissant le
+champ de l'arbitraire, augmentent l'entropie dans notre système, ce qui
+équivaut à puiser notre énergie. La difficulté de dire le bien et le mal
+trouve aussi son explication avec la notion d'entropie. Comme elle, la
+perception du mal dépend de l'observateur. Faire le bien ou le mal, c'est
+affecter l'entropie de l'observateur.
+
+Une entropie faible témoigne d'un environnement stable ou dont l'évo-
+
+lution est prévisible. L'entropie maximale correspond à une distribution
+
+uniforme où tous les états futurs possibles ont la même probabilité.
+
+Si l'atelier d'un artisan comporte n outils et si chaque outil a deux états
+possibles (rangé ou posé sur l'établi), l'atelier peut prendre 2" états
+possibles.
+
+----- RIGHT COLUMN -----
+2 outis - 4 états possibles
+
+Le té croissante Kortre d'États < 245 « 32
+
+(Trop rontoreux pour être écuries ©)
+
+Chacue oil peut ère soir
+Sacché où sort de l'état
+
+À partir de ce simple constat, on voit poindre une première évidence :
+plus un système est complexe, c'est-à-dire plus il y a d'états futurs possi-
+bles avec une probabilité non négligeable, plus la probabilité d'un état
+particulier est faible. L'évolution d'un système complexe est donc large-
+ment imprévisible.
+
+Le gérant (l'observateur) d'une boutique de porcelaine (le système ob-
+servé) mesure une entropie relativement faible s'il est sûr de recevoir
+des clients calmes et polis. Un vigile à l'entrée du magasin peut réduire
+encore son entropie.
+
+Si un éléphant agité veut rentrer dans la boutique, l'entropie augmente
+à mesure que ce dernier se rapproche de la boutique. La diminution de
+l'entropie du gérant se traduit physiquement par une augmentation du
+flux dans sa boutique.
+
+La correspondance entre maximisation du flux d'énergie et minimisation
+de l'entropie se révèle aussi dans l'évolution darwinienne avec la parti-
+tion entre carnivores (yang) et herbivores (yin) chez les mammifères.
+
+Les carnivores capturent un flux d'énergie bien supérieur dans leur ali-
+mentation et réduisent leur entropie par l'évolution de leur morphologie
+qui les pousse vers le haut de la chaîne alimentaire. Les herbivores
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: diagram: tools / states ('2 outils' -> '5 outils')
+Text inside: 2 outils = 4 états possibles | Marteau | Scie | États : | Tous deux stockés | Marteau sorti, scie rangée | Marteau rangé, scie sortie | Les deux sortent | Complexité croissante | 5 outils = 32 états possibles | M S D P W | Nombre d'États = 2^5 = 32 | (Trop nombreux pour être énumérés !) | Chaque outil peut être soit : | Stocké ou sorti de l'établi
+Caption: (none)
+Sentence before: Si l'atelier d'un artisan comporte n outils et si chaque outil a deux états possibles (rangé ou posé sur l'établi), l'atelier peut prendre 2^n états possibles.
+Sentence after: À partir de ce simple constat, on voit poindre une première évidence : plus un système est complexe, c'est-à-dire plus il y a d'états futurs possibles avec une probabilité non négligeable, plus la probabilité d'un état particulier est faible.

@@ -1,0 +1,27 @@
+# Everand page 135 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+d'accumuler des jetons en secret puis prendre le contrôle de manière
+
+définitive du réseau puisque personne ne peut forcer les validateurs ma-
+joritaires à vendre.
+
+Cette attaque qui peut compromettre définitivement la décentralisation
+
+d'un réseau PoS n'est pas possible sur un réseau PoW. Si un mineur ou
+un groupe de mineurs devient majoritaire grâce à sa puissance de calcul,
+il est toujours possible de la dépasser en réunissant suffisamment de
+matériel et d'électricité.
+
+Le contrôle de la gouvernance d'un réseau PoS ne demande pas forcé-
+
+ment la majorité absolue en raison de l'abstention. Beaucoup de déten-
+teurs de jetons à preuve d'enjeu peuvent ne pas participer au staking ou
+
+s'abstenir aux votes des décisions. Enfin, les protocoles PowW peuvent
+améliorer la rentabilité des investissements dans la transformation d'én-
+ergies renouvelables en monétisant les surplus inhérents aux flux d'én-
+ergie.
+
+----- RIGHT COLUMN -----
+

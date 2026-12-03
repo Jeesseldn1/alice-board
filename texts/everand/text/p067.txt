@@ -1,0 +1,66 @@
+# Everand page 67 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Sur un intervalle de temps très court (inférieur au milliardième de sec-
+ondes), dans certaines expériences de physique quantique sur des pho-
+tons, il est impossible de déterminer quel événement se passe avant
+l'autre. Il semblerait que la notion de temps disparaisse, très brièvement,
+pour les photons observés.
+
+Il existe au moins deux autres distorsions du temps, la perception du
+temps en fonction de l'âge et l'écoulement du temps en fonction de la
+vitesse.
+
+En vertu de la loi des rendements décroissants, la diminution d'entropie
+relative diminue avec l'âge, ce qui explique l'impression que le temps s'é-
+coule plus vite à l'âge adulte que lorsque nous étions enfant. En effet,
+dans l'enfance, tout est nouveau et donc presque toutes les données
+que nous recevons constituent de l'information, soit des données qui
+contribuent à réduire notre incertitude sur notre environnement. Ce
+
+bonheur ressenti dans l'enfance ne peut que diminuer avec l'âge.
+
+Ceci explique aussi pourquoi nous avons l'impression que le temps s'é-
+coule différemment lorsque nous sommes placés dans un nouvel env-
+ironnement (en vacances sous les tropiques ou à la montagne) où nous
+devons importer de l'information pour réduire notre entropie : nous
+nous sentons alors dynamisés car notre capacité à traiter le flux d’én-
+ergie qui nous traverse augmente brusquement. Au retour, nous avons
+l'impression que la semaine de vacances a duré deux ou trois fois plus
+longtemps que la réalité simplement parce que beaucoup d'informations
+nouvelles ont été reçues et sont en cours de rangement dans notre mé-
+moire. Ces informations amènent ainsi le sentiment de bien-être qui
+accompagne toute réduction d'entropie et que recherche le vacancier
+
+partant dans un pays lointain.
+
+D'après le deuxième principe, l'entropie d’un système fermé augmente
+
+----- RIGHT COLUMN -----
+au fil du temps. Plus précisément, un système isolé hors équilibre évolue
+spontanément vers une entropie maximale.
+
+Face à un système fermé, l'observateur peut donc constater le passage
+du temps à travers l'augmentation continue et spontanée de l'entropie.
+Le passage du temps et sa mesure constituent une information qui ré-
+duit l'entropie de l'observateur.
+
+La flèche du temps thermodynamique est le sens donné au temps par le
+deuxième principe, qui énonce que le niveau d'entropie d’un système
+fermé doit augmenter jusqu’à atteindre un état d'équilibre où l'entropie
+est maximale.
+
+Il suffit donc de mesurer le niveau d'entropie d'un système fermé à deux
+instants différents pour savoir lequel précède l'autre. Si l'on observe la
+photo de Rudolf Clausius illustrant le deuxième principe, on peut af-
+firmer avec certitude que cette photo est antérieure à sa mort.
+
+L'évolution des structures dissipatives au sens du troisième principe,
+caractérisée par des cycles d’expansion-contraction ou de naissance et
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: photo portrait (Rudolf Clausius)
+Text inside: (no text)
+Caption: (none)
+Sentence before: Si l'on observe la photo de Rudolf Clausius illustrant le deuxième principe, on peut affirmer avec certitude que cette photo est antérieure à sa mort.
+Sentence after: L'évolution des structures dissipatives au sens du troisième principe, caractérisée par des cycles d'expansion-contraction ou de naissance et ...

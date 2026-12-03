@@ -1,0 +1,78 @@
+# Everand page 139 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+réalité les véritables suicidaires ou écocidaires dirait-on aujourd'hui.
+
+En effet, les extrapolations sous-estiment généralement les effets de la
+loi des rendements décroissants qui touchent aussi bien l'agriculture
+que l'extraction des matières premières. L'agriculture intensive et le
+recyclage ne résoudront pas tout si la population continue d'augmenter.
+
+l'équation suivante, attribuée à Yoichi Kaya permet de comprendre
+pourquoi la maîtrise de la population est un enjeu écologique primordial
+
+GES = (GES/E) x (E/PIB) x (PIB/POP) x POP
+
+GES : quantité totale de gaz à effet de serre émise par les activités hu-
+maines
+
+E : quantité totale d'énergie utilisée par les activités humaines
+
+PIB : production totale de biens et services mesurée en monnaie
+
+POP : population mondiale
+
+Le ratio GES/E est très difficile à modifier car on observe que les nou-
+velles sources d'énergie (renouvelables) s'ajoutent aux précédentes (fos-
+
+siles) sans jamais les remplacer. Et tout indique que les énergies fossiles
+seront exploitées jusqu'à la dernière goutte accessible.
+
+E/PIB est quasi invariant car, nous l'avons remarqué précédemment à
+propos du principe de conservation, le PIB réel et l'énergie utilisée se
+
+trouvent dans une relation de proportionnalité.
+
+Le PIB mesure des activités humaines directement liées à l’utilisation de
+l'énergie dans des machines, et seule une amélioration du rendement de
+
+la transformation d'énergie par les machines pourrait changer le ratio
+E/PIB. Mais il se trouve qu'un meilleur rendement n’incite pas à réduire la
+consommation d'énergie mais plutôt à accélérer la mécanisation pour
+produire toujours davantage.
+
+PIB/POP et POP restent donc les deux seuls facteurs vraiment
+
+----- RIGHT COLUMN -----
+actionnables.
+
+Le ratio PIB/POP, aussi appelé PIB par habitant, peut baisser si le niveau
+de vie est contrôlé à la baisse, ce qui est possible à l'échelle des pays les
+plus riches et les moins peuplés, mais cette baisse sera largement com-
+pensée par une hausse, même légère, dans les pays les plus pauvres qui
+sont aussi les plus densément peuplés.
+
+Il ne reste donc que le facteur POP qui peut avoir un impact réel si un
+contrôle des naissances est mis en place à raison de 2 enfants par
+femme, un seuil qui permettrait de stabiliser la population mondiale.
+Certains minimisent l'impact de la surpopulation sur les émissions de gaz
+à effet de serre et se gardent bien d'en décrire les conséquences pour
+les humains, à savoir une réduction du niveau de vie, que ce soit au
+niveau du logement, de l'alimentation, ou encore des conséquences env-
+ironnementales avec les destructions requises pour exploiter toujours
+plus de surface.
+
+Dans les pays émergents, les famines et les conflits armés sont les alter-
+natives violentes à un contrôle pacifique de la natalité. L'utilisation des
+engrais azotés par l'agriculture doit suivre l'augmentation de la popu-
+lation, or les bactéries du sol les transforment en protoxyde d'azote
+(N20). Le protoxyde d'azote est un gaz à effet de serre (GES) avec un
+pouvoir de réchauffement global (PRG) sur 100 ans 300 fois plus élevé
+qu'une masse équivalente de dioxyde de carbone’°. Sa concentration
+dans l'atmosphère a augmenté de 17 % depuis le début de l'ère indus-
+trielle mais la surpopulation pourrait la faire exploser.
+
+Plus grave encore serait la pénurie des métaux essentiels aux transports
+et à la construction pour faire face à la demande d'une population tou-
+jours plus nombreuse. En effet, le rendement de l'extraction des min-
+erais décroît fortement au fil du temps, et la dépense énergétique pour

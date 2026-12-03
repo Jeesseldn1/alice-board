@@ -1,0 +1,28 @@
+# Everand page 22 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Pour comprendre ce que l'entropie représente, considérons un système
+composé d'un caisson isotherme avec deux compartiments dont le com-
+partiment de gauche contiendra 10 molécules de gaz.
+
+----- RIGHT COLUMN -----
+Les deux compartiments sont séparés par une grille et une cloison
+étanche. Si nous enlevons la cloison étanche, la grille va laisser passer les
+particules qui peuvent ainsi se répandre dans le caisson. Le deuxième
+principe nous dit que les molécules de gaz vont avoir tendance à passer
+la grille de la gauche vers la droite.
+
+Initialement, nous pouvons donc prédire le mouvement des molécules
+de gaz avec une probabilité élevée. Mais, une fois que le gaz s'est ré-
+pandu dans les deux compartiments du caisson, l'incertitude de l'obser-
+vateur a augmenté : les mouvements des molécules d'un compartiment
+à l'autre sont devenus aléatoires et imprévisibles. L'entropie du système,
+définie comme l'incertitude de l'observateur du système, est à son max-
+imum.
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: diagram: box with two compartments, 10 blue dots on the left
+Text inside: (no text)
+Caption: (none)
+Sentence before: Pour comprendre ce que l'entropie représente, considérons un système composé d'un caisson isotherme avec deux compartiments dont le compartiment de gauche contiendra 10 molécules de gaz.
+Sentence after: Les deux compartiments sont séparés par une grille et une cloison étanche.

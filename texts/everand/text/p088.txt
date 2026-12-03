@@ -1,0 +1,72 @@
+# Everand page 88 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+présentation de Bitcoin aux Journées de l'économie (Jéco), où j'ai eu l'op-
+
+portunité d'expliquer l'essentiel en 30 minutes pour permettre au public
+
+de se faire une idée de cette invention.
+
+Cependant, les organisateurs ont jugé indispensable de diviser le temps
+de parole avec un historien de la Réserve fédérale américaine (Fed) !
+Vous avez bien lu : les banques centrales, avec leurs moyens illimités de
+création monétaire, paient des historiens pour écrire l'histoire de la
+monnaie à leur façon et le faire savoir au bon peuple.
+
+Par ailleurs, le théorème de régression de Mises tout comme la défi-
+nition de la monnaie d'Aristote ont été remis en question par l'invention
+de Bitcoin. Nous démasquons la définition d'Aristote au chapitre Monnaie
+comme un argument d'autorité abusé par les banques centrales.
+
+Voici comment Bitcoin démonte le théorème de régression. Mises
+procède à un raisonnement par récurrence décroissante (le terme de
+
+récurrence est plus précis que « régression »).
+
+Il a conjecturé que si un vendeur accepte de l'or comme paiement à un
+
+instant t, c'est parce qu’il a pu constater à l'instant t-7 que d'autres
+vendeurs l'ont accepté comme paiement. De même, ceux qui ont donné
+
+à l'or un pouvoir d'achat à l'instant t-7 l'ont fait parce qu'ils ont constaté
+qu'à l'instant t-2, l'or avait un pouvoir d'achat comparable. En remontant
+ainsi, avec un raisonnement par récurrence décroissante jusqu'à la pre-
+mière utilisation de l'or comme monnaie, il en a déduit que la première
+personne qui l’a accepté comme paiement avait préalablement constaté
+sa valeur pour des usages non monétaires.
+
+Finalement, le théorème de régression affirme que toute monnaie tire sa
+valeur de son utilisation non monétaire. Ainsi, l'or tirerait sa valeur de
+son utilisation dans la production de bijoux au motif que la première
+personne qui l'a accepté en tant que moyen de paiement aurait d'abord
+
+----- RIGHT COLUMN -----
+observé son utilité aux yeux des bijoutiers.
+
+La généralisation faite par cette conjecture (le terme de conjecture de
+Mises serait plus rigoureux que le mot théorème) est douteuse, mais Bit-
+coin offre de multiples usages industriels. Il s'agit en effet d'un réseau
+mondial, disponible 24 heures sur 24 et 7 jours sur 7 pour les paiements,
+la messagerie sécurisée, l'enregistrement de signatures horodatées
+inviolables et la certification de fichiers de données. Ces applications
+sont rendues possibles par le développement de la puissance de calcul
+du réseau Bitcoin, après son lancement en tant que réseau monétaire.
+C'est la sécurité requise par un réseau de paiement et mesurée par la
+puissance de calcul des mineurs qui rend l'horodatage et la certification
+inviolables. Dans le cas de Bitcoin, on peut dire que le système moné-
+taire, et plus précisément la création monétaire, subventionne initiale-
+ment l'usage industriel. Cependant, le réseau pourra à terme s'affranchir
+de cette subvention. Il rejoindra alors d'autres réseaux de pair à pair,
+comme celui du courrier électronique, qui fonctionnent sur la base des
+services rendus, monétisés par les abonnements ou la publicité.
+
+Valeur intrinsèque
+La valeur intrinsèque n'existe pas, malgré une croyance répandue. La
+valeur accordée à un bien ou un service est toujours subjective, en fonc-
+tion des préférences de chaque individu. Pour vous en convaincre,
+songez à une maison devenue impropre au logement par vétusté et qui
+doit être démolie. Elle possède donc une valeur négative correspondant
+au coût de sa démolition. Même le terrain sur lequel elle est bâtie ne
+possède pas de valeur intrinsèque, et s'il est pollué, sa valeur pourrait
+devenir nulle ou négative en intégrant un coût de dépollution. La valeur
+dépend du contexte et de l'observateur : il s'agit d'une information, et

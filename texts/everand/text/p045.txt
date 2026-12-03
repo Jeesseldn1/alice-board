@@ -1,0 +1,68 @@
+# Everand page 45 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+5. Entropie
+L'entropie mesure le degré de dispersion de l'énergie dans l'espace et
+dans le temps.
+Autrement dit, l'entropie mesure le degré d'incertitude d’un observateur
+quant à son environnement.
+Le sentiment de bien-être chez les humains est lié à une réduction d'en-
+tropie. Pour y parvenir, certains apprendront à connaître et tisseront des
+liens avec les autres. Ils pourront aussi explorer, expérimenter, partager
+leur connaissance sur leur environnement. Nous verrons, avec le deux-
+ième principe, que toute réduction d'entropie nécessite un apport d'én-
+ergie.
+Quand l'entropie d'un système augmente, l'observateur perd de l'infor-
+mation sur l'évolution de ce système. Le concept d'entropie fait le lien
+entre les deux autres concepts fondamentaux que sont l'énergie et l'in-
+formation.
+La symbolique bouddhiste des trois joyaux bouddha-dharma-sangha fait
+écho au trio information-entropie-énergie : Bouddha est la source de
+l'information, le dharma représente les principes qui réduisent l'entropie
+et le sangha, l'énergie issue de la communauté des pratiquants.
+
+Entropie et information
+
+Dans la théorie de l'information, dont le mathématicien américain Claude
+Shannon fut un précurseur dans les années 1950, la quantité d'infor-
+mation contenue dans un message dépend de sa probabilité. Un mes-
+sage météo annonçant de la pluie à Londres contient moins d'infor-
+mations qu'une prévision similaire pour le désert du Sahara.
+
+Pour Shannon, l'entropie se définit comme un manque d'information. Ce
+qui laisse apparaître une première propriété fondamentale de
+
+----- RIGHT COLUMN -----
+l'information et de l'entropie : sa valeur dépend de l'observateur, c'est-
+à-dire de celui qui reçoit l'information dans un contexte qui lui est pro-
+pre.
+
+L'entropie d'une source d'information est nulle lorsqu'il n'existe pas d'in-
+certitude, si par exemple la source émet toujours le même message.
+
+Le mathématicien et physicien John von Neumann disait : « Personne ne
+sait vraiment ce qu'est l'entropie. » Essayons néanmoins d'illustrer le con-
+cept. La sensation est une capture d'information par les sens, infor-
+mation fragmentée par la diversité des points d'entrée, à minima par les
+cinq sens. La perception, quant à elle, est une réduction d'entropie par la
+synthèse des informations. Les informations sont triées, ordonnées,
+priorisées, et deviennent ainsi utilisables pour libérer ou économiser une
+quantité d'énergie.
+
+La pensée bouddhiste a relevé depuis longtemps l'importance de cette
+distinction entre sensation et perception. Dans le langage de Bouddha,
+le samadhi est un état intermédiaire de concentration induit par la médi-
+tation qui nous place entre perception et non-perception.
+
+Le processus de réduction d'entropie est alors comme suspendu,
+comme s’il n'avait ni début ni fin, dans une sorte de sublimation du
+troisième principe. En effet, la réduction d'entropie est une source de
+bien-être si elle est continue mais, sans la méditation, l'inquiétude réap-
+paraît dès que le flux entropique cesse.
+
+De même, la voie du milieu enseignée par Bouddha consiste à utiliser
+l'information pour naviguer entre mortification et jouissance, à l'écart de
+ces extrêmes qui sont des impasses car le flux d'énergie maximale passe
+par le milieu.
+
+L'entropie en action

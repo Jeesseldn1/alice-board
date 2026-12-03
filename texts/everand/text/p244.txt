@@ -1,0 +1,71 @@
+# Everand page 244 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+28. Identité
+Identité : « Caractère permanent et fondamental de quelqu'un, d'un groupe,
+qui fait son individualité, sa singularité : Personne qui cherche son identité.
+Identité nationale.Ensemble des données de fait et de droit qui permettent
+d'individualiser quelqu'un (date et lieu de naissance, nom, prénom, filiation,
+etc.). »
+Héraclite pensait qu'il ne pouvait se baigner deux fois dans la même riv-
+ière car celle-ci est changeante. S'il achetait une vache, quelqu'un pour-
+rait lui en contester la propriété au motif que l'animal a changé et n'est
+plus le même que celui qu'il a acheté. Cette impermanence des choses et
+des êtres, au cœur de la philosophie bouddhiste, conduit à définir une
+identité comme la base invariante d'un être changeant.
+Sous un autre angle, la science de l'énergie nous enseigne que plus un
+système ouvert est complexe, plus son comportement est imprévisible.
+La difficulté de prédire le temps qu'il fera dans une semaine reflète la
+complexité du système météorologique composé de l'atmosphère, de
+l'océan, du rayonnement solaire, etc.
+Un être humain est aussi un système complexe donc largement im-
+prévisible. La définition de l'identité résulte d'un processus qui ne peut
+s'appuyer sur une image fixe de la personne.
+
+----- RIGHT COLUMN -----
+Réputation Opinions
+Ce que j'aime
+
+Ce que l'on dit sur moi
+
+Connaissances
+Ce que je sais
+
+Expression
+Ce que je dis
+
+Audience Hobbies
+
+Mes passions
+
+Certificats Coordonnées
+
+Qui peut certifier Comment et où me
+de mon identité joindre
+
+Publications Avatars
+Ce que je partage Mon apparence
+Achats Profession
+
+Ce que j'achète Quel est mon métier
+et où je travaille
+
+Qu'est-ce qui définit notre identité ?
+La connaissance de l'autre nous permet de réduire notre incertitude sur
+son comportement. L'ensemble des données qui contribuent à cette
+connaissance constitue l'identité de l'autre.
+L'identité est, par nature, auto-souveraine. Chaque être humain est la
+source de sa propre identité et devrait rester le centre de son adminis-
+tration.
+Pour John Locke, l'identité se fonde principalement sur la mémoire mais
+la conscience déborde cette conception restrictive.
+La conscience qui définit notre identité, est la capacité de se positionner
+entre le passé et le futur et entre différents déroulements du présent.
+On peut aussi la définir comme la capacité d'observer ses propres
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: mind map: identity web around a person icon
+Text inside: Réputation / Ce que l'on dit sur moi | Expression / Ce que je dis | Audience | Certificats / Qui peut certifier de mon identité | Publications / Ce que je partage | Achats / Ce que j'achète | Opinions / Ce que j'aime | Connaissances / Ce que je sais | Hobbies / Mes passions | Coordonnées / Comment et où me joindre | Avatars / Mon apparence | Profession / Quel est mon métier et où je travaille
+Caption: Qu'est-ce qui définit notre identité ?
+Sentence before: La définition de l'identité résulte d'un processus qui ne peut s'appuyer sur une image fixe de la personne.
+Sentence after: La connaissance de l'autre nous permet de réduire notre incertitude sur son comportement.

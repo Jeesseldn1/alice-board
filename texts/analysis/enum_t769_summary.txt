@@ -1,0 +1,1329 @@
+==== ALL-CONTRIB and WB n=7/8 and CORE>=7, every grid ====
+
+# PRIMARY keep fem, no reserve
+  V3 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil
+  V7 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier
+  V7 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier
+    WB  n=8 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier
+
+# FEM dropped
+  V3 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier
+  V7 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         monnaie pierre échelle libre fossile manuel physique indice baguette acheter pluie soleil joindre métier
+    ALL n=7 ['cover', 'p17', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier
+    ALL n=7 ['cover', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre libre fossile manuel physique bilan indice baguette acheter pluie soleil joindre métier
+  V7 rep=any max_core=6 p291_any_core=True
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p291']
+         monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p151', 'p158', 'p244', 'p291']
+         monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner
+  V8 rep=any max_core=6 p291_any_core=True
+    WB  n=7 empty=['p151'] ['p17', 'p37', 'p151', 'p158', 'p165', 'p244', 'p291']
+         échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+
+# RESERVE energie/physique, keep fem
+  V7 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p244']
+         monnaie pierre échelle mondial libre fossile manuel futur bilan indice baguette acheter joindre métier
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         monnaie pierre échelle mondial libre fossile travail manuel futur bilan pluie soleil joindre métier
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier
+    ALL n=7 ['cover', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier
+  V8 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         échelle mondial libre fossile manuel futur bilan indice baguette acheter pluie soleil joindre métier
+
+# FEM drop + RESERVE
+  V3 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle libre fossile manuel bilan million indice baguette acheter minute pluie soleil
+  V3 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p244']
+         monnaie pierre échelle libre fossile manuel million indice minute achat opinion passion joindre métier
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle libre million indice minute pluie soleil achat opinion passion joindre métier
+  V4 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         échelle libre fossile manuel million indice minute pluie soleil achat opinion passion joindre métier
+  V5 rep=allow max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p244']
+         monnaie pierre échelle source libre fossile travail manuel bilan indice baguette acheter joindre métier
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle source libre bilan indice baguette travail acheter pluie soleil joindre métier
+  V6 rep=allow max_core=7 p291_any_core=True
+    ALL n=7 ['p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         échelle source libre fossile travail manuel bilan indice baguette acheter pluie soleil joindre métier
+  V7 rep=cross max_core=8 p291_any_core=True
+    ALL n=8 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier
+  V7 rep=any max_core=6 p291_any_core=True
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p291']
+         monnaie pierre échelle libre fossile manuel indice automne hiver élève silence parole recevoir donner
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p291']
+         monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p151', 'p158', 'p244', 'p291']
+         monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner
+  V8 rep=any max_core=6 p291_any_core=True
+    WB  n=7 empty=['p151'] ['p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p291']
+         échelle libre fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+    WB  n=7 empty=['p151'] ['p17', 'p37', 'p116', 'p151', 'p158', 'p244', 'p291']
+         échelle libre fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+    WB  n=7 empty=['p151'] ['p17', 'p37', 'p151', 'p158', 'p165', 'p244', 'p291']
+         échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+
+# WRAP cover=front+back blurb, keep fem no reserve
+  V7 rep=within max_core=6 p291_any_core=True
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         économie passion science théorie échelle mondial source libre fossile manuel physique indice pluie soleil
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p244']
+         économie passion science théorie échelle mondial source libre fossile manuel physique indice joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         économie passion science théorie libre source fossile manuel physique indice pluie soleil joindre métier
+  V7 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         économie science théorie échelle mondial libre fossile travail manuel physique pluie soleil joindre métier
+    WB  n=8 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         économie science théorie échelle mondial libre fossile manuel physique indice pluie soleil joindre métier
+
+# PRIMARY credits OUT
+  V3 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil
+  V3 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle mondial libre source fossile manuel physique million indice minute pluie soleil
+  V7 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier
+  V7 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier
+    WB  n=8 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier
+  V7 rep=any max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile travail manuel physique pluie soleil joindre métier
+    WB  n=8 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre source fossile manuel physique indice pluie soleil joindre métier
+
+# PRIMARY p154 caption millions in
+  V3 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165']
+         monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p154', 'p158', 'p165']
+         monnaie pierre échelle mondial source libre fossile manuel physique million indice minute pluie soleil
+  V7 rep=cross max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial libre bilan indice baguette travail acheter pluie soleil joindre métier
+  V7 rep=within max_core=7 p291_any_core=True
+    ALL n=7 ['cover', 'p17', 'p37', 'p116', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier
+    WB  n=7 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile travail manuel physique pluie soleil joindre métier
+    WB  n=8 empty=['p151'] ['cover', 'p17', 'p37', 'p116', 'p151', 'p158', 'p165', 'p244']
+         monnaie pierre échelle mondial source libre fossile manuel physique indice pluie soleil joindre métier
+
+==== max contributing-core size (exact 14); letters = repeat mode a/c/w/n ====
+grid                                       V1a V2a V3c/w/n V4c/w/n V5a V6a V7c/w/n V8c/w/n
+PRIMARY keep fem, no reserve               5  5  6/7/6  5/6/6  6  6  7/7/5  6/5/5
+FEM dropped                                6  5  6/6/7  5/6/6  6  6  7/5/6  5/5/6
+RESERVE energie/physique, keep fem         6  5  6/6/6  6/6/6  6  6  7/5/5  7/5/5
+FEM drop + RESERVE                         6  6  7/6/7  6/6/7  7  7  8/5/6  5/5/6
+WRAP cover=front+back blurb, keep fem no r 4  5  4/6/6  5/6/6  5  6  5/6/7  6/5/5
+PRIMARY credits OUT                        5  5  6/7/7  5/5/5  6  5  7/7/7  6/5/5
+PRIMARY p154 caption millions in           5  5  6/7/6  6/6/6  6  6  7/7/5  6/5/5
+
+== p291 exact-14 cores  PRIMARY
+  V1 rep=allow: 3 cores, max size 4
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        énergie monnaie pierre libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        énergie monnaie pierre libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 4 cores, max size 4
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 1 cores, max size 4
+     sz4 ['cover', 'p17', 'p37', 'p291']
+        monnaie pierre échelle mondial source libre automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 6 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 7 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 6 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 11 cores, max size 4
+     sz4 ['p17', 'p37', 'p158', 'p291']
+        échelle mondial source libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p158', 'p165', 'p291']
+        libre indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p151', 'p158', 'p165', 'p291']
+        million indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 13 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 5 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        énergie monnaie pierre libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p244', 'p291']
+        énergie monnaie pierre libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 9 cores, max size 5
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 5 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial source libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 10 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p158', 'p291']
+        monnaie pierre échelle mondial source libre indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 12 cores, max size 5
+     sz5 ['cover', 'p17', 'p158', 'p165', 'p291']
+        monnaie pierre échelle mondial indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p244', 'p291']
+        monnaie pierre échelle mondial indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p116', 'p158', 'p291']
+        monnaie pierre libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 13 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle mondial source libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p244', 'p291']
+        échelle mondial source libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 7 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle mondial libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p165', 'p291']
+        libre fossile manuel physique indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p244', 'p291']
+        libre fossile manuel physique indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  FEM DROP
+  V1 rep=allow: 3 cores, max size 4
+     sz4 ['cover', 'p17', 'p37', 'p291']
+        énergie monnaie pierre échelle source libre automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        énergie monnaie pierre libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        énergie monnaie pierre libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 5 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle énergie source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle énergie source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 2 cores, max size 4
+     sz4 ['cover', 'p17', 'p151', 'p291']
+        monnaie pierre échelle source bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p17', 'p165', 'p291']
+        monnaie pierre échelle source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 6 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle source libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 8 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle source libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p158', 'p291']
+        monnaie pierre échelle libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p158', 'p291']
+        monnaie pierre échelle million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 5 cores, max size 4
+     sz4 ['p17', 'p37', 'p116', 'p291']
+        échelle libre fossile travail manuel physique automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 12 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle source libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle source libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 15 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle source libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle libre indice minute pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 6 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        énergie monnaie pierre échelle source libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        énergie monnaie pierre libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p244', 'p291']
+        énergie monnaie pierre libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle énergie source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle énergie source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 9 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle source libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle source libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p165', 'p291']
+        monnaie pierre échelle source bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p244', 'p291']
+        monnaie pierre échelle source bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 12 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle source libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle source libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 14 cores, max size 6
+     sz6 ['cover', 'p17', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz6 ['cover', 'p17', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 16 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p151', 'p291']
+        échelle libre fossile travail manuel physique bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle libre bilan indice baguette travail acheter automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle source libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 9 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle source libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle source libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 13 cores, max size 6
+     sz6 ['p17', 'p37', 'p158', 'p165', 'p244', 'p291']
+        échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  RESERVE
+  V1 rep=allow: 2 cores, max size 4
+     sz4 ['cover', 'p17', 'p37', 'p291']
+        monnaie pierre échelle mondial source libre automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p151', 'p165', 'p291']
+        monnaie pierre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 5 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 2 cores, max size 4
+     sz4 ['cover', 'p17', 'p37', 'p291']
+        monnaie pierre échelle mondial source libre automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p151', 'p165', 'p291']
+        monnaie pierre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 6 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 8 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 6 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 13 cores, max size 4
+     sz4 ['p17', 'p37', 'p158', 'p291']
+        échelle mondial source libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p151', 'p158', 'p291']
+        échelle mondial source million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p151', 'p165', 'p291']
+        échelle mondial source million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p116', 'p151', 'p291']
+        libre source fossile travail manuel million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p116', 'p158', 'p291']
+        libre source fossile manuel indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p158', 'p165', 'p291']
+        libre indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p116', 'p151', 'p158', 'p291']
+        source fossile manuel million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p151', 'p158', 'p165', 'p291']
+        million indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 15 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p151', 'p158', 'p291']
+        libre fossile manuel million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 7 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial source libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p151', 'p165', 'p244', 'p291']
+        monnaie pierre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 7 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial source libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p151', 'p165', 'p244', 'p291']
+        monnaie pierre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 8 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p158', 'p291']
+        monnaie pierre échelle mondial source libre indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p116', 'p158', 'p291']
+        monnaie pierre libre source fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 12 cores, max size 5
+     sz5 ['cover', 'p17', 'p116', 'p158', 'p291']
+        monnaie pierre échelle mondial fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p165', 'p291']
+        monnaie pierre échelle mondial indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p244', 'p291']
+        monnaie pierre échelle mondial indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p116', 'p158', 'p165', 'p291']
+        monnaie pierre fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p116', 'p158', 'p244', 'p291']
+        monnaie pierre fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 15 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 10 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle mondial source libre fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle mondial source libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p244', 'p291']
+        échelle mondial source libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p165', 'p291']
+        libre source fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p244', 'p291']
+        libre source fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 10 cores, max size 5
+     sz5 ['p17', 'p116', 'p158', 'p165', 'p291']
+        échelle mondial fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p158', 'p244', 'p291']
+        échelle mondial fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p158', 'p165', 'p244', 'p291']
+        échelle mondial indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p116', 'p158', 'p165', 'p244', 'p291']
+        fossile manuel indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  FEM+RESERVE
+  V1 rep=allow: 4 cores, max size 4
+     sz4 ['cover', 'p17', 'p151', 'p291']
+        monnaie pierre échelle source bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p17', 'p165', 'p291']
+        monnaie pierre échelle source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p151', 'p165', 'p291']
+        monnaie pierre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 6 cores, max size 4
+     sz4 ['p17', 'p37', 'p116', 'p291']
+        échelle source libre fossile travail manuel automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p151', 'p165', 'p291']
+        échelle source bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 5 cores, max size 4
+     sz4 ['cover', 'p17', 'p116', 'p291']
+        monnaie pierre échelle fossile travail manuel automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p17', 'p151', 'p291']
+        monnaie pierre échelle source bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p17', 'p165', 'p291']
+        monnaie pierre échelle source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p151', 'p165', 'p291']
+        monnaie pierre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 7 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle source libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 10 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle source libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p158', 'p291']
+        monnaie pierre échelle libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p158', 'p291']
+        monnaie pierre échelle million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 9 cores, max size 4
+     sz4 ['p17', 'p116', 'p151', 'p291']
+        échelle fossile travail manuel bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p116', 'p165', 'p291']
+        échelle fossile travail manuel pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p151', 'p165', 'p291']
+        échelle source bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 14 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle source libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle source libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 15 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p151', 'p291']
+        échelle libre fossile travail manuel million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle libre fossile manuel indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle source libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle libre indice minute pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p151', 'p158', 'p291']
+        échelle fossile manuel million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p151', 'p158', 'p165', 'p291']
+        échelle million indice minute pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p151', 'p158', 'p291']
+        libre fossile manuel million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 10 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle source libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle source libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p165', 'p291']
+        monnaie pierre échelle source bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p244', 'p291']
+        monnaie pierre échelle source bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p151', 'p165', 'p244', 'p291']
+        monnaie pierre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 15 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p151', 'p291']
+        échelle source libre fossile travail manuel bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle source libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p151', 'p165', 'p244', 'p291']
+        échelle source bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 13 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p116', 'p291']
+        monnaie pierre échelle libre fossile travail manuel automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle source libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle source libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p116', 'p151', 'p291']
+        monnaie pierre échelle fossile travail manuel bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p165', 'p291']
+        monnaie pierre échelle source bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p244', 'p291']
+        monnaie pierre échelle source bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p151', 'p165', 'p244', 'p291']
+        monnaie pierre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 11 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle source libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle source libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p116', 'p158', 'p291']
+        monnaie pierre échelle source fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p165', 'p291']
+        monnaie pierre échelle source indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p244', 'p291']
+        monnaie pierre échelle source indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p116', 'p158', 'p291']
+        monnaie pierre libre source fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 12 cores, max size 6
+     sz6 ['cover', 'p17', 'p37', 'p116', 'p158', 'p291']
+        monnaie pierre échelle libre fossile manuel indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz6 ['cover', 'p17', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre échelle libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz6 ['cover', 'p17', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre échelle libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 21 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle libre fossile manuel indice baguette acheter automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p116', 'p165', 'p291']
+        échelle libre fossile travail manuel pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p116', 'p244', 'p291']
+        échelle libre fossile travail manuel joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle libre bilan indice baguette travail acheter automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle source libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p151', 'p158', 'p291']
+        échelle fossile manuel bilan indice baguette acheter automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p151', 'p165', 'p291']
+        échelle fossile travail manuel bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p151', 'p244', 'p291']
+        échelle fossile travail manuel bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p151', 'p165', 'p244', 'p291']
+        échelle source bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p151', 'p158', 'p291']
+        libre fossile manuel bilan indice baguette acheter automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle source libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p158', 'p165', 'p291']
+        échelle source fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p116', 'p158', 'p244', 'p291']
+        échelle source fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p158', 'p165', 'p244', 'p291']
+        échelle source indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p165', 'p291']
+        libre source fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p244', 'p291']
+        libre source fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 10 cores, max size 6
+     sz6 ['p17', 'p37', 'p116', 'p158', 'p165', 'p291']
+        échelle libre fossile manuel indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz6 ['p17', 'p37', 'p116', 'p158', 'p244', 'p291']
+        échelle libre fossile manuel indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz6 ['p17', 'p37', 'p158', 'p165', 'p244', 'p291']
+        échelle libre indice pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  WRAP
+  V1 rep=allow: none
+  V2 rep=allow: 4 cores, max size 4
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: none
+  V3 rep=within: 2 cores, max size 4
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        économie passion science théorie libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 2 cores, max size 4
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        économie passion science théorie libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 6 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 11 cores, max size 4
+     sz4 ['p17', 'p37', 'p158', 'p291']
+        échelle mondial source libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p158', 'p165', 'p291']
+        libre indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p151', 'p158', 'p165', 'p291']
+        million indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 13 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: none
+  V6 rep=allow: 9 cores, max size 5
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: none
+  V7 rep=within: 4 cores, max size 4
+     sz4 ['cover', 'p37', 'p158', 'p291']
+        économie passion science théorie libre indice source automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        économie passion science théorie libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p244', 'p291']
+        économie passion science théorie libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 6 cores, max size 4
+     sz4 ['cover', 'p17', 'p158', 'p291']
+        économie passion science théorie échelle mondial indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p158', 'p291']
+        économie passion science théorie libre indice source automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        économie passion science théorie libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p158', 'p244', 'p291']
+        économie science théorie indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p165', 'p244', 'p291']
+        économie science théorie pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 13 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle mondial source libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p244', 'p291']
+        échelle mondial source libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 7 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle mondial libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p165', 'p291']
+        libre fossile manuel physique indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p244', 'p291']
+        libre fossile manuel physique indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  CREDITS OUT
+  V1 rep=allow: 3 cores, max size 4
+     sz4 ['cover', 'p17', 'p37', 'p291']
+        énergie monnaie pierre échelle mondial libre automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        énergie monnaie pierre libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        énergie monnaie pierre libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 3 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial énergie libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial énergie libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 2 cores, max size 4
+     sz4 ['cover', 'p17', 'p151', 'p291']
+        monnaie pierre échelle mondial bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p17', 'p165', 'p291']
+        monnaie pierre échelle mondial pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 6 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p158', 'p291']
+        monnaie pierre libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 7 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p158', 'p291']
+        monnaie pierre libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 1 cores, max size 4
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 10 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p158', 'p165', 'p291']
+        libre million indice minute pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 10 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p158', 'p165', 'p291']
+        libre million indice minute pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 7 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        énergie monnaie pierre échelle mondial libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        énergie monnaie pierre libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p244', 'p291']
+        énergie monnaie pierre libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 9 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial énergie libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial énergie libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 8 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle mondial libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle mondial libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p165', 'p291']
+        monnaie pierre échelle mondial bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p151', 'p244', 'p291']
+        monnaie pierre échelle mondial bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 8 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle mondial libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle mondial libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 8 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p165', 'p291']
+        monnaie pierre échelle mondial libre pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p37', 'p244', 'p291']
+        monnaie pierre échelle mondial libre joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p165', 'p291']
+        monnaie pierre échelle mondial indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p244', 'p291']
+        monnaie pierre échelle mondial indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 10 cores, max size 5
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle mondial libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 8 cores, max size 5
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle mondial libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 8 cores, max size 5
+     sz5 ['p17', 'p37', 'p165', 'p244', 'p291']
+        échelle mondial libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+== p291 exact-14 cores  P154 CAP
+  V1 rep=allow: 4 cores, max size 4
+     sz4 ['cover', 'p37', 'p151', 'p291']
+        énergie monnaie pierre libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p37', 'p165', 'p291']
+        énergie monnaie pierre libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['cover', 'p154', 'p165', 'p291']
+        énergie monnaie pierre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V2 rep=allow: 6 cores, max size 4
+     sz4 ['p17', 'p37', 'p154', 'p291']
+        échelle mondial énergie source libre million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=cross: 4 cores, max size 5
+     sz5 ['cover', 'p37', 'p154', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=within: 8 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p154', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V3 rep=any: 10 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p154', 'p165', 'p291']
+        monnaie pierre libre million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=cross: 7 cores, max size 4
+     sz4 ['p17', 'p37', 'p151', 'p291']
+        échelle mondial source libre bilan million automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p151', 'p165', 'p291']
+        énergie libre bilan million pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=within: 14 cores, max size 4
+     sz4 ['p17', 'p37', 'p158', 'p291']
+        échelle mondial source libre indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p17', 'p37', 'p165', 'p291']
+        échelle mondial source libre pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p37', 'p158', 'p165', 'p291']
+        libre indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p151', 'p158', 'p165', 'p291']
+        million indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz4 ['p154', 'p158', 'p165', 'p291']
+        million indice minute source pluie soleil automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V4 rep=any: 19 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p154', 'p158', 'p291']
+        échelle mondial libre million indice minute automne hiver noble élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'noble', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V5 rep=allow: 5 cores, max size 5
+     sz5 ['cover', 'p37', 'p151', 'p165', 'p291']
+        énergie monnaie pierre libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p151', 'p244', 'p291']
+        énergie monnaie pierre libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V6 rep=allow: 9 cores, max size 5
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=cross: 5 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p151', 'p291']
+        monnaie pierre échelle mondial source libre bilan automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=within: 10 cores, max size 5
+     sz5 ['cover', 'p17', 'p37', 'p158', 'p291']
+        monnaie pierre échelle mondial source libre indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V7 rep=any: 12 cores, max size 5
+     sz5 ['cover', 'p17', 'p158', 'p165', 'p291']
+        monnaie pierre échelle mondial indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p17', 'p158', 'p244', 'p291']
+        monnaie pierre échelle mondial indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p116', 'p158', 'p291']
+        monnaie pierre libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p165', 'p291']
+        monnaie pierre libre indice source pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p158', 'p244', 'p291']
+        monnaie pierre libre indice source joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['cover', 'p37', 'p165', 'p244', 'p291']
+        monnaie pierre libre pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=cross: 13 cores, max size 5
+     sz5 ['p17', 'p37', 'p151', 'p165', 'p291']
+        échelle mondial source libre bilan pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p151', 'p244', 'p291']
+        échelle mondial source libre bilan joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p151', 'p165', 'p244', 'p291']
+        énergie libre bilan pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=within: 11 cores, max size 5
+     sz5 ['p17', 'p37', 'p158', 'p165', 'p291']
+        échelle mondial source libre indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p17', 'p37', 'p158', 'p244', 'p291']
+        échelle mondial source libre indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+  V8 rep=any: 7 cores, max size 5
+     sz5 ['p17', 'p37', 'p116', 'p158', 'p291']
+        échelle mondial libre fossile manuel physique indice automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p165', 'p291']
+        libre fossile manuel physique indice pluie soleil automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p116', 'p158', 'p244', 'p291']
+        libre fossile manuel physique indice joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+     sz5 ['p37', 'p158', 'p165', 'p244', 'p291']
+        libre indice source pluie soleil joindre métier automne hiver élève silence parole recevoir donner
+        p291 contributes ['automne', 'hiver', 'élève', 'silence', 'parole', 'recevoir', 'donner']
+
+==== reference set lemma counts ====
+
+classic7
+  prim/Pa:23 | prim/Pc:20 | prim/Pw:17 | prim/Pa:16 | prim/pa:18 | prim/pc:15 | prim/pw:12 empty=p151 | prim/pa:11 empty=p151
+  femdrop/Pa:21 | femdrop/Pc:18 | femdrop/Pw:16 | femdrop/Pa:15 | femdrop/pa:16 | femdrop/pc:13 | femdrop/pw:11 empty=p151 | femdrop/pa:10 empty=p151
+  reserve/Pa:21 | reserve/Pc:19 | reserve/Pw:16 | reserve/Pa:15 | reserve/pa:16 | reserve/pc:14 * | reserve/pw:11 empty=p151 | reserve/pa:10 empty=p151
+  fem+res/Pa:19 | fem+res/Pc:17 | fem+res/Pw:15 | fem+res/Pa:14 * | fem+res/pa:14 * | fem+res/pc:12 | fem+res/pw:10 empty=p151 | fem+res/pa:9 empty=p151
+
+classic7+cover
+  prim/Pa:25 | prim/Pc:22 | prim/Pw:19 | prim/Pa:18 | prim/pa:20 | prim/pc:17 | prim/pw:14 empty=p151 * | prim/pa:13 empty=p151
+  femdrop/Pa:23 | femdrop/Pc:20 | femdrop/Pw:18 | femdrop/Pa:17 | femdrop/pa:18 | femdrop/pc:15 | femdrop/pw:13 empty=p151 | femdrop/pa:12 empty=p151
+  reserve/Pa:23 | reserve/Pc:21 | reserve/Pw:18 | reserve/Pa:17 | reserve/pa:18 | reserve/pc:16 | reserve/pw:13 empty=p151 | reserve/pa:12 empty=p151
+  fem+res/Pa:21 | fem+res/Pc:19 | fem+res/Pw:17 | fem+res/Pa:16 | fem+res/pa:16 | fem+res/pc:14 * | fem+res/pw:12 empty=p151 | fem+res/pa:11 empty=p151
+
+8 wb interiors (c7+p291)
+  prim/Pa:31 | prim/Pc:28 | prim/Pw:25 | prim/Pa:24 | prim/pa:25 | prim/pc:22 | prim/pw:19 empty=p151 | prim/pa:18 empty=p151
+  femdrop/Pa:29 | femdrop/Pc:26 | femdrop/Pw:24 | femdrop/Pa:23 | femdrop/pa:23 | femdrop/pc:20 | femdrop/pw:18 empty=p151 | femdrop/pa:17 empty=p151
+  reserve/Pa:29 | reserve/Pc:27 | reserve/Pw:24 | reserve/Pa:23 | reserve/pa:23 | reserve/pc:21 | reserve/pw:18 empty=p151 | reserve/pa:17 empty=p151
+  fem+res/Pa:27 | fem+res/Pc:25 | fem+res/Pw:23 | fem+res/Pa:22 | fem+res/pa:21 | fem+res/pc:19 | fem+res/pw:17 empty=p151 | fem+res/pa:16 empty=p151
+
+c7+cover+p291
+  prim/Pa:33 | prim/Pc:30 | prim/Pw:27 | prim/Pa:26 | prim/pa:27 | prim/pc:24 | prim/pw:21 empty=p151 | prim/pa:20 empty=p151
+  femdrop/Pa:31 | femdrop/Pc:28 | femdrop/Pw:26 | femdrop/Pa:25 | femdrop/pa:25 | femdrop/pc:22 | femdrop/pw:20 empty=p151 | femdrop/pa:19 empty=p151
+  reserve/Pa:31 | reserve/Pc:29 | reserve/Pw:26 | reserve/Pa:25 | reserve/pa:25 | reserve/pc:23 | reserve/pw:20 empty=p151 | reserve/pa:19 empty=p151
+  fem+res/Pa:29 | fem+res/Pc:27 | fem+res/Pw:25 | fem+res/Pa:24 | fem+res/pa:23 | fem+res/pc:21 | fem+res/pw:19 empty=p151 | fem+res/pa:18 empty=p151
+
+cover+p291 only
+  prim/Pa:11 | prim/Pc:11 | prim/Pw:11 | prim/Pa:11 | prim/pa:10 | prim/pc:10 | prim/pw:10 | prim/pa:10
+  femdrop/Pa:11 | femdrop/Pc:11 | femdrop/Pw:11 | femdrop/Pa:11 | femdrop/pa:10 | femdrop/pc:10 | femdrop/pw:10 | femdrop/pa:10
+  reserve/Pa:10 | reserve/Pc:10 | reserve/Pw:10 | reserve/Pa:10 | reserve/pa:9 | reserve/pc:9 | reserve/pw:9 | reserve/pa:9
+  fem+res/Pa:10 | fem+res/Pc:10 | fem+res/Pw:10 | fem+res/Pa:10 | fem+res/pa:9 | fem+res/pc:9 | fem+res/pw:9 | fem+res/pa:9
+
+p291 alone
+  prim/Pa:8 | prim/Pc:8 | prim/Pw:8 | prim/Pa:8 | prim/pa:7 | prim/pc:7 | prim/pw:7 | prim/pa:7
+  femdrop/Pa:8 | femdrop/Pc:8 | femdrop/Pw:8 | femdrop/Pa:8 | femdrop/pa:7 | femdrop/pc:7 | femdrop/pw:7 | femdrop/pa:7
+  reserve/Pa:8 | reserve/Pc:8 | reserve/Pw:8 | reserve/Pa:8 | reserve/pa:7 | reserve/pc:7 | reserve/pw:7 | reserve/pa:7
+  fem+res/Pa:8 | fem+res/Pc:8 | fem+res/Pw:8 | fem+res/Pa:8 | fem+res/pa:7 | fem+res/pc:7 | fem+res/pw:7 | fem+res/pa:7

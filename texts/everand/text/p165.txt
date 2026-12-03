@@ -1,0 +1,74 @@
+# Everand page 165 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Evènement Probabilités Réalisation Décisions Conséquences
+parapluie ——— protégé
+
+Pluie
+0,6 nn ————— mouillé
+Temps parapluie encombré
+0,4
+Soleil
+nn ——————— Non
+
+Bitcoin est utile économiquement en tant que système monétaire avec
+
+ses propriétés qui le différencie des systèmes classiques de monnaie-
+dette, comme sa résistance à la censure et sa quantité limitée. II est utile
+aussi socialement parce qu'il fixe indirectement un prix plancher plané-
+taire pour les flux d'énergie, les énergies renouvelables et le travail.
+
+Bien sûr, l'utilisation de l'énergie par Bitcoin l'expose aux comparaisons
+trompeuses des propagandistes du statu quo. Les systèmes bancaires, le
+minage de l'or, les data centers de Google et Youtube, tous ces systèmes
+utilisent chacun davantage d'énergie que Bitcoin. Ils utilisent une
+énergie en forte demande alors que le minage de Bitcoin ne peut utiliser
+que l'énergie la moins chère pour être rentable.
+
+Les data centers des banques doivent en effet se situer près des grands
+axes densément peuplés où la demande en énergie est déjà forte, alors
+que les mineurs Bitcoin peuvent pratiquer un arbitrage géographique
+pour opérer là où existent des surplus de production. Or les surplus
+n'apparaissent qu'avec un flux d'énergie (renouvelable) car la vente d'un
+
+----- RIGHT COLUMN -----
+stock d'énergie (fossile) peut toujours être différée pour le vendre au
+plus haut de la demande. Un prix plancher sécurise les investissements
+dans les énergies renouvelables.
+
+Notons enfin que la notion de bilan carbone brandie à l‘envi par certains
+soi-disant écologistes est souvent incomplète. L'ADEME (Agence de l'en-
+vironnement et de la maîtrise de l'énergie) en France, le WBCSD (World
+Business Council for Sustainable Development) et le WRI (World Resources
+Institute) aux USA ont défini un « bilan » qui ne s'intéresse qu'aux émis-
+sions de gaz à effets de serre et non à l'utilité telle que nous l'avons
+définie.
+
+Je cite la définition prônée par l'ADEME : « Un Bilan GES est une évaluation
+de la quantité de gaz à effet de serre émise (ou captée) dans l'atmosphère
+sur une année par les activités d'une organisation ou d'un territoire. »
+
+Le bilan est alors tronqué au sens comptable sous-tendu par le choix du
+mot « bilan ». Le coût énergétique et les émissions de gaz à effet de
+serre liés à la production ne représentent que la colonne « passif ». L'u-
+tilité, soit l'énergie économisée ou libérée, devrait y figurer dans une
+colonne « actif » qui manque aujourd'hui. Par exemple, Bitcoin, en tant
+que substitut à l'or, permettrait d'économiser le coût du minage de l'or,
+nettement plus polluant. De ce fait, exclure la colonne « utilité » du
+bilan carbone permet à certains d’exclure l'utilité du champ du débat
+pour décider arbitrairement ce qui est utile à la collectivité et ce qui ne
+l'est pas, en fonction de leur agenda.
+
+Quant à l'utilité, qui doit la définir si elle est subjective ? Il faut une
+logique totalitaire pour dicter à chacun ce qui lui est utile ou pas. Si le
+dictateur n'est pas amateur de ski, il va décréter que les pistes et les
+remontées mécaniques sont inutiles.
+
+Si le monopole monétaire est tellement vertueux, pourquoi n'en
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: decision tree with header table
+Text inside: Evènement | Probabilités | Réalisation | Décisions | Conséquences | Temps | 0,6 Pluie | parapluie — protégé | non — mouillé | 0,4 Soleil | parapluie — encombré | non — non
+Caption: (none)
+Sentence before: (tree is at the very top of p165: the sentence before is on missing p164)
+Sentence after: Bitcoin est utile économiquement en tant que système monétaire avec ses propriétés qui le différencie des systèmes classiques de monnaie-dette ...

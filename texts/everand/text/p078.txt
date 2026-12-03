@@ -1,0 +1,66 @@
+# Everand page 78 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+9. Bitcoin
+Bitcoin est la première monnaie décentralisée, mise en place grâce au
+protocole informatique conçu par Satoshi Nakamoto. Ce protocole a été
+publié le 31 octobre 2008 et fait fonctionner un réseau éponyme depuis
+janvier 2009.
+Bitcoin est un système monétaire sans autorité centrale, et s'apparente
+en cela à un système anarchique, qui vise à établir un ordre social sans
+pouvoir dominant. Le rapprochement entre anarchie et chaos est un
+oxymore fabriqué pour discréditer ce système politique au profit d'un
+pouvoir vertical et centralisé. La Suisse présente un exemple qui répond
+au critère permettant de caractériser l'anarchie : un pouvoir fédéral
+limité, équilibré par celui des cantons de sorte que personne ne sait qui
+gouverne vraiment. La Suisse c'est l'ordre sans le pouvoir, la définition
+même de l'anarchie.
+Bitcoin c'est la monnaie avec ou sans la banque. Contrairement à la poli-
+tique qui crée des dilemmes, Bitcoin crée de nouvelles options. En iden-
+tifiant le système monétaire comme principal élément structurant de la
+société, en amont de tout système politique, Bitcoin peut être qualifié de
+solution radicale, au sens étymologique du terme, à savoir une solution
+qui s'attaque à la racine d’un problème. La radicalité n'est pas synonyme
+d'obsession ni d'extrémisme, et ceux qui ne discernent pas de cause pre-
+mière ont beau jeu d'accuser ainsi ceux qui en ont trouvé une.
+Bitcoin s'appuie à la fois sur la théorie des jeux (mathématiques -
+économie des incitations), la théorie de l'information (physique - ther-
+modynamique) et la théorie des nombres (mathématiques - cryp-
+tographie). La théorie des jeux étudie et modélise les incitations qui
+façonnent les comportements dans l'économie, c'est-à-dire les échanges
+d'énergie entre des agents rationnels. À l'opposé, le communisme est un
+
+----- RIGHT COLUMN -----
+système qui ignore les incitations et privilégie une économie planifiée.
+Les incitations économiques offrent des compensations aux risques et
+aux efforts inhérents à la création d'entreprise.
+
+Sans la liberté et l'incitation d'entreprendre, la décision de servir tel be-
+soin plutôt que tel autre devient l'apanage de l'État et donc, in fine, d'une
+administration bureaucratique. Le prix est une information qui permet
+de situer les biens et services sur l'échelle énergétique commune que
+constitue un système monétaire.
+
+La formation des prix est un rouage essentiel du processus économique,
+qui permet notamment de décider quel produit doit être fabriqué. Une
+transaction traduit la rencontre d'une offre et d'une demande autour
+d'un certain prix.
+
+En l'absence d'incitation par le profit et d'un marché libre, la décision
+d'entreprendre la production d'un bien ou d'un service est planifiée par
+une administration centrale qui fixe les prix. En conséquence, on ob-
+serve souvent des pénuries ou des surplus liés à des prix déconnectés
+de la réalité, empêchant une rencontre spontanée et efficiente entre
+l'offre et la demande.
+
+Certaines idéologies telles que le communisme prétendent s'affranchir
+des mécanismes d'incitation en leur substituant des motivations égali-
+taristes, censées s'appliquer à tous et partout. Ce totalitarisme a eu le
+succès que l’on connaît.
+
+Les idéologues ont un problème avec Bitcoin. Celui-ci possède un lien
+concret et réel avec l'énergie grâce à sa preuve de travail. Le capitalisme
+possède aussi des problèmes indéniables. Cependant, ces derniers sont
+des conséquences directes non du système lui-même, mais de son
+dévoiement par une création monétaire débridée. En l'absence d'une
+concurrence des monnaies, le capitalisme se transforme. Subventionné

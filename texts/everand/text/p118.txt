@@ -1,0 +1,74 @@
+# Everand page 118 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+compte.
+
+Aristote énonce les différentes fonctions d'une monnaie mais laisse de
+côté cinq propriétés fondamentales, à savoir la rareté, la divisibilité, la
+transférabilité, la fongibilité et la liquidité.
+
+Je ne crois pas que la durabilité soit un critère intéressant ou fonda-
+mental car il ne servirait qu'à exclure les bananes ou les tulipes du
+champ des monnaies. Les monnaies métalliques ou numériques sont
+clairement durables. Certains ont même préconisé des monnaies
+numériques fondantes, c'est-à-dire des monnaies dont la durabilité est
+volontairement dégradée afin de dissuader l'épargne. Disons que la
+durabilité ne fait pas l'unanimité.
+
+La rareté est la quantité d'énergie nécessaire de déployer afin d'obtenir
+
+de la monnaie, soit par création monétaire avec une contrepartie
+énergétique sous forme d'une preuve ou d'une promesse d'énergie, soit
+
+par l'échange monétaire avec une contrepartie énergétique sous forme
+
+d'un bien ou d'un service.
+
+Ainsi, une monnaie sans contrepartie énergétique comme une monnaie
+à preuve d'enjeu n'est pas rare, même si ses promoteurs décident d'en
+
+limiter la quantité.
+
+tionne son usage comme moyen d'échange. À défaut, une limite à la
+divisibilité pourrait empêcher les petites transactions. Cette propriété
+est importante pour Bitcoin dont la quantité est limitée, qui voit la valeur
+des unités de base augmenter au fil du temps. Certains commentateurs
+entretiennent une confusion entre rareté et divisibilité car la divisibilité
+de l'euro, dont la valeur diminue dans le temps, peut s'arrêter aux cen-
+times, sans conséquence à court terme.
+
+La monnaie fiat a d'ailleurs un problème d'échelle et non de divisibilité.
+
+----- RIGHT COLUMN -----
+Pour masquer les effets de l'inflation, politiciens et banquiers ont imposé
+le passage du franc au nouveau franc en 1960 (avec un taux de conver-
+sion de 100 anciens francs pour 1 nouveau franc), puis le passage du
+nouveau franc à l'euro en 2002 (avec un taux de conversion de 6,56
+francs pour 1 euro). Sans ces manipulations, une baguette serait payée
+aujourd'hui non pas 1 euro mais 656 francs” !
+
+Notons aussi que, selon l'INSEE, « compte tenu de l'érosion monétaire due à
+l'inflation, le pouvoir d'achat d'un euro en 2022 est le même que celui de
+56,40 Anciens francs en 1960 », c'est à dire 0,09 €. En d'autres termes, la
+monnaie fiat a perdu 91 % de sa valeur depuis 1960, mais les change-
+ments d'unités ont permis de le dissimuler au grand public.
+
+La transférabilité caractérise la liberté d'envoyer instantanément une
+somme de monnaie à son voisin ou à un tiers à l'autre bout du monde.
+Elle va de soi pour une monnaie numérique mais peut être entravée par
+la régulation et, pour la monnaie fiat, par le manque de performance lié
+au monopole.
+
+Selon le dictionnaire Larousse, la fongibilité caractérise les biens qui se
+consomment par l'usage et qui peuvent être remplacés par des biens de
+même nature, de même qualité et de même quantité. Concrètement, la
+fongibilité conditionne la possibilité d'utiliser des bitcoins ou des euros
+indépendamment de leur historique transactionnel. À défaut, un com-
+merçant pourrait refuser un paiement avec une quantité de monnaie en
+liquide au motif qu'elle aurait servi précédemment pour des usages il-
+licites.
+
+La liquidité résulte de l'acceptation par un groupe d'utilisateurs suff-
+isamment large, doté d'infrastructures de marché comme des bourses
+d'échange. La taille du groupe permet alors d'acquérir ou de céder rapi-
+dement une quantité de monnaie significative.

@@ -1,0 +1,62 @@
+# Everand page 286 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Glossaire & notes
+
+Anthropocène
+l‘Anthropocène est une proposition d'époque géologique qui aurait
+débuté quand l'influence de l'être humain sur la géologie et les écosys-
+tèmes est devenue significative à l'échelle de l'histoire de la Terre.
+Le terme Anthropocène, qui signifie « l'Ère de l'humain », a été popu-
+larisé à la fin du XXe siècle par le météorologue et chimiste de l'atmo-
+sphère Paul Josef Crutzen, prix Nobel de chimie en 1995 et par Eugene
+Stoermer, biologiste. Il désigne une nouvelle époque géologique, qui
+aurait débuté selon eux à la fin du XVIIIe siècle avec la révolution indus-
+trielle, et succéderait ainsi à l'Holocène.
+
+Dharma
+Dans le bouddhisme, le dharma est la doctrine, la vérité commune à tous
+et pour toujours, proclamée par Bouddha. Le dharma, Bouddha et le
+sangha (la communauté des adeptes) forment le Triratna, les « trois joy-
+aux ».
+Dans la métaphysique bouddhiste, le pluriel, les dharmas désignent les
+éléments interconnectés qui forment le monde empirique.
+La thèse centrale de ce livre est que tous les éléments de notre univers
+observable sont interdépendants du fait qu'ils sont tous des formes dif-
+férentes d'une même force de la nature : l'énergie.
+Dharma a une signification différente dans l’hindouisme et le jainisme
+qui n'est pas pertinente dans ce livre.
+
+Énergie libre
+
+----- RIGHT COLUMN -----
+Cette expression désigne une énergie relativement facile à transformer
+en travail. Par exemple, l'énergie électrique est une énergie libre car elle
+peut être efficacement transformée en travail par un moteur électrique.
+
+Homéostasie
+En biologie et en systémique, l'homéostasie est un phénomène par
+lequel un paramètre important (par exemple, la température) est main-
+tenu autour d'une certaine valeur.
+Processus de régulation par lequel l'organisme maintient les différentes
+constantes du milieu intérieur (ensemble des liquides de l'organisme)
+entre les limites des valeurs normales.
+Caractéristique d'un écosystème qui résiste aux changements (pertur-
+bations) et conserve un état d'équilibre.
+
+Lightning
+
+Le réseau Lightning est au réseau Bitcoin ce que sont les réseaux Visa/
+Mastercard aux systèmes de paiements bancaires traditionnels. Sur les
+réseaux Visa/Mastercard comme sur Lightning circulent des messages
+d'autorisation de paiement qui seront ensuite agrégés et exécutés sur
+les réseaux bancaires ou sur le réseau Bitcoin.
+
+Comme l'explique Bastien Teinturier dans le numéro de la Jaune et la
+Rouge consacré à Bitcoin :
+
+« Deux utilisateurs, par exemple Alice et Bob, peuvent effectuer une
+transaction Bitcoin pour ouvrir un canal de paiement bidirectionnel
+(funding transaction). Une fois cette transaction confirmée, Alice et Bob
+peuvent décider de s'échanger des bitcoins à l’intérieur de ce canal de
+paiement. Ils vont pour cela créer une transaction qui décrit la

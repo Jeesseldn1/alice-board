@@ -1,0 +1,63 @@
+# Everand page 53 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+accèdent à un flux d'énergie plus faible, lié à la croissance des végétaux,
+ce qui limite leur capacité néguentropique“. Ils subissent une incertitude
+plus grande du fait de la présence des prédateurs dans leur environ-
+nement.
+
+Maximiser notre bien-être revient à réduire notre entropie ressentie,
+maximisant ainsi le flux d'énergie que nous pouvons capter. Voyons
+comment cette constatation simple s'applique au quotidien et explique
+nos comportements.
+
+Sport
+
+Chez les humains, le yang apprécie le sport comme une pratique ou un
+spectacle. Dans l'évolution darwinienne, la compétition sportive est un
+héritage de la nécessité dans un environnement hostile de déterminer
+ceux qui, au sein du groupe, seront les plus efficaces pour chasser une
+proie ou pour faire face à un danger. Le classement au sein du groupe se
+traduit par une réduction de l'entropie de ses membres. Ils pressentent
+que le groupe sera plus fort grâce à ce classement. La division du travail
+et la spécialisation au sein d’une société humaine s'inscrivent dans la
+même logique.
+
+Paysages
+La modification rapide d’un paysage naturel, par exemple avec l'instal-
+lation d'éoliennes, provoque un mal-être car il induit une augmentation
+de l'entropie de l'observateur. Son cadre de vie, la partie la plus visible de
+son environnement qu'il croyait immuable, devient changeant. L'effet
+anxiogène de l'entropie est amplifié quand ce changement émane de
+décideurs que l'observateur ne connaît pas car, dans ce cas, il ne voit pas
+
+----- RIGHT COLUMN -----
+comment réduire son entropie.
+
+Éducation
+
+Comme en sport, les évaluations qui mesurent la performance réduisent
+l'entropie de l'apprenant yang, contribuant ainsi à son bien-être. À l'in-
+verse, l'apprenant yin peut ressentir l'évaluation comme une remise en
+question de ses connexions avec les autres, formant la représentation
+d'une hiérarchie informelle. La connexion aux autres reste la méthode
+privilégiée du yin pour s'adapter à son environnement et réduire son en-
+tropie. Yang sera donc davantage enclin à la méritocratie et yin à l'égali-
+tarisme.
+
+Information et énergie
+
+Lorsque vous vous déplacez en terrain inconnu avec l'aide d'une navi-
+gation GPS, vous réduisez votre niveau d'entropie par rapport à votre
+objectif. Autrement dit, l'information fournie par le GPS équivaut à de
+l'énergie. Nous pouvons illustrer et même quantifier cette équivalence
+entre information et énergie : supposons que vous parcourez le chemin
+en deux heures avec les données GPS, mais qu'il vous aurait fallu trois
+heures sans ce dernier. L'information reçue équivaut donc à l'énergie
+que vous auriez utilisée pour une heure de marche supplémentaire.
+Dans un contexte donné, l'information représente une énergie
+économisée qui peut être alors utilisée à d'autres fins.Nous pouvons
+donc faire le lien entre information et énergie. L'information entretient
+avec l'énergie la même relation que la masse, une relation d'équivalence
+et non d'égalité. L'information se mesure en joules par kelvin, la masse
+en grammes et l'énergie en joules.

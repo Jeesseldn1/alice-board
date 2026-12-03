@@ -1,0 +1,12 @@
+# Everand page 18 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Ce principe de conservation - le premier principe de la thermody-
+namique - implique que tout système ouvert, échangeant de l'énergie
+avec l'extérieur est un convertisseur d'énergie, autrement dit une struc-
+ture dissipative qui reçoit de l'énergie et la transforme pour une partie
+en énergie libre (une forme d'énergie réutilisable) et pour une autre par-
+tie en chaleur.
+
+----- RIGHT COLUMN -----
+

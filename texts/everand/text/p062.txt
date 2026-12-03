@@ -1,0 +1,71 @@
+# Everand page 62 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+stock (par exemple des livres, ou une réputation) ou de flux (comme les
+agences de presse ou les chaînes d'information), selon qu'elle évolue en
+continu ou de manière plus sporadique (à la manière des éditions suc-
+cessives d'un livre).
+
+Par exemple, un flux d'information sportive procure du bien-être qui
+permet de libérer une petite quantité d'énergie chez celui qui la reçoit.
+
+Le supporter est redynamisé quand son équipe gagne : il se sent plus
+proche des vainqueurs, qui, par la démonstration de leur force, lui of-
+frent un sentiment de sécurité passager. L'actualité sportive est à cet
+égard moins utile que les informations du GPS reçues par un randon-
+neur qui les utilise pour économiser une quantité d'énergie significative.
+À mesure que l'utilité énergétique d'une information décroît, elle se rap-
+proche du divertissement qui ne fait que réduire temporairement l'en-
+
+tropie de son public. Quand l'utilité devient nulle, l'information n'est
+qu'une donnée. Le critère énergétique permet de qualifier le degré d'u-
+
+tilité d'une donnée, qui en fait une information véritable.
+
+Le philosophe Pascal avait déjà, en son temps, expliqué par son principe
+d'inquiétude, cette distinction fondamentale entre le moi diverti, qui
+reçoit un flux d'information inattendue et le sujet inquiet, qui cherche à
+réduire son entropie. Malheureusement, ignorant des concepts fonda-
+
+mentaux d'énergie et d'entropie, Pascal est resté dans la pensée mag-
+ique.
+
+Selon l'économiste autrichien Ludwig von Mises (1881-1973), le défi ma-
+jeur en économie réside dans la coordination de multiples agents, cha-
+cun possédant des informations imparfaites, tacites et souvent subjec-
+tives. L'objectif étant d'optimiser, collectivement, l'utilisation des
+
+ressources disponibles pour produire les biens et services répondant
+aux besoins de la société.
+
+----- RIGHT COLUMN -----
+Une société de plus en plus complexe est synonyme d'une quantité d'in-
+formation croissante. L'incitation fondamentale pour opérer ce mécan-
+isme de coordination est le profit, qui récompense le succès d'une en-
+
+treprise. Au cœur de ce mécanisme se trouve le processus de formation
+des prix. Les prix des biens et services représentent l'information cru-
+ciale qui permet aux agents économiques d'échanger de la valeur sur
+une base consensuelle. C'est également la base de la théorie des jeux,
+une branche des mathématiques qui permet d'étudier les incitations
+économiques entre différents agents. L'économie dirigée de l'URSS a
+
+périclité rapidement dès lors qu'une bureaucratie centrale a pris le con-
+
+trôle des prix.
+
+Imaginons que demain, une intelligence artificielle (LA) remplace la main
+invisible du marché afin de déterminer les prix.
+
+L'IA appliquée à ce mécanisme nécessite l'accès à des données de haute
+qualité, qui ne peuvent être générées que si le mécanisme fonctionne
+
+de manière efficace. Si l'économie devient trop centralisée et si les prof-
+
+its sont principalement captés par une autorité centrale, les incitations à
+agir en produisant et en utilisant des données de qualité disparaissent.
+Cela peut alors entraîner des distorsions de prix arbitraire et une baisse
+de la qualité des données.
+
+« La liberté d'opinion est une farce si l'information sur les faits n'est pas
+garantie. » Hannah Arendt

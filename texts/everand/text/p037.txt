@@ -1,0 +1,68 @@
+# Everand page 37 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+En dénonçant l'anthropomorphisme qui consiste à attribuer à Dieu des
+objectifs ou des émotions (Dieu « aime » les humains qu'il a créé),
+Spinoza le rend pratiquement indistinguable de cette force structurante,
+illimitée et ubiquitaire qu'est l'énergie.
+
+Le premier mystère réside moins dans l'émergence de la vie que dans les
+principes de fonctionnement de l'énergie. Dieu peut donc garder une
+place dans l'esprit des croyants, le grand architecte qui aurait conçu ces
+règles, mais elle est dès lors bien différente de celle que décrivent les
+textes sacrés.
+
+Le concept d'énergie, dont le niveau d'abstraction n'a d'égal que la puis-
+sance de ses manifestations dans le monde tangible, s'est développé
+parallèlement au langage des mathématiques. Les mathématiques sont
+en effet une manière de traduire les pensées abstraites en symboles, les
+raisonnements en suite de symboles et les conclusions en formules.
+Selon Roger Balian, qui fut mon professeur de physique à l'École Poly-
+technique, dans son article intitulé « La longue élaboration du concept
+d'énergie », le mathématicien Joseph-Louis Lagrange a fait émerger le
+concept d'énergie mécanique, qui était auparavant limité aux domaines
+de la dynamique et des forces, dans son ouvrage de 1788, Mécanique
+analytique.
+
+Plus tard, le mathématicien David Hilbert (1862-1943) jouerait un rôle
+comparable en posant les bases nécessaires à la mécanique quantique.
+Balian attribue la définition du concept général d'énergie à Hermann
+von Helmholtz, médecin prussien (1821-1892) qui découvrit que « /es
+transformations de la matière traduisent des changements de nature de l'én-
+ergie, et que la valeur totale de celle-ci reste conservée », confirmant ainsi le
+principe de conservation énoncé par Lavoisier un siècle plus tôt.
+Helmholtz a été précédé aussi par Ludvig Colding, physicien danois
+
+----- RIGHT COLUMN -----
+(1815-1888), qui imaginait déjà en 1843, « l'énergie comme l'essence des
+choses, une entité sous-jacente à la matière ».
+
+En établissant une équivalence entre masse et énergie, la fameuse équa-
+tion d'Einstein, E = mc”, a contribué à une généralisation progressive du
+concept d'énergie depuis deux siècles. Si la matière est elle-même
+énergie, elle en est une forme condensée, susceptible d'être libérée de
+multiples façons. Quand un noyau de deutérium et un noyau de tritium
+se rencontrent pour fusionner en un noyau d'hélium, la masse du pro-
+duit de cette réaction est inférieure à la somme des masses des noyaux
+fusionnés. La différence est transformée en énergie selon la formule
+d'Einstein.
+
+Énergie libre
+L'énergie libre se définit comme une forme d'énergie facilement util-
+isable, c'est-à-dire facilement convertible en travail, en une autre forme
+d'énergie libre ou bien en chaleur utile. L'énergie chimique, l'énergie
+électrique, l'énergie potentielle, l'énergie cinétique en sont des exem-
+ples.
+
+Energie Energie Energie Energie Energie
+thermique cinétique potentielle électrique chimique
+
+—_—_—_—_—eesss meme
+ÉNERGIE LIBRE
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: grey bar diagram of energy forms
+Text inside: Energie thermique | Energie cinétique | Energie potentielle | Energie électrique | Energie chimique | ÉNERGIE LIBRE (under a brace)
+Caption: (none; section heading above: Énergie libre)
+Sentence before: L'énergie libre se définit comme une forme d'énergie facilement utilisable, c'est-à-dire facilement convertible en travail, en une autre forme d'énergie libre ou bien en chaleur utile. L'énergie chimique, l'énergie électrique, l'énergie potentielle, l'énergie cinétique en sont des exemples.
+Sentence after: (end of right column; p38 missing)

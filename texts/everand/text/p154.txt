@@ -1,0 +1,80 @@
+# Everand page 154 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+par les économistes appointés par lesdites banques centrales. Les ban-
+quiers centraux évitent d'ailleurs soigneusement de parler de leur dette
+
+et préfèrent le mot bilan, même s'il est composé essentiellement de
+dettes. Dans leur esprit, ils ne doivent rien à personne alors même qu'ils
+ont monétisé l'énergie future de tout un pays pour des décennies voire
+
+des siècles. En fin de compte, si la monnaie peut être créée pour l'Etat ad
+libitum et ex nihilo, l'impôt n'est plus vraiment une nécessité financière
+mais une incitation pour que les contribuables continuent à produire
+
+des richesses. À cet égard, le maintien de l'impôt satisfait aussi bien les
+productivistes de droite que les égalitaristes de gauche.
+
+Timbre poste d'une valeur faciale de 5 000 marks modifiée
+
+en 2 millions de marks (république de Weimar)
+Un État ne peut assurer une monnaie-promesse nationale stable que s'il
+vit en autarcie ou dans une souveraineté absolue. Historiquement, seuls
+les empires comme les États-Unis ou la Chine ont pu réunir ces condi-
+tions sur une durée relativement longue. Un pays neutre comme la Su-
+isse peut aussi en être capable tant qu'il conserve sa souveraineté.
+Hyman Minsky a classé le financement des investissements par la dette
+en trois types.
+
+1. Le financement est couvert (hedge financing), et le rendement de
+l'investissement rembourse le principal et les intérêts.
+2. Le financement est spéculatif (speculative financing), et le
+
+----- RIGHT COLUMN -----
+rendement ne rembourse que les intérêts, le principal de la dette
+étant constamment reconduit.
+
+3. Il s'agit d’un financement de type Ponzi (Ponzi financing), où le
+rendement ne permet même pas de rembourser les intérêts, la
+dette augmentant constamment pour faire face aux paiements
+des intérêts.
+
+Les États-Unis des années 2000 ont donné un exemple de financement
+de Ponzi : un ménage états-unien pouvait alors souscrire un emprunt
+immobilier pour acquérir son logement, mais empruntait aussi pour
+payer ses mensualités en plaçant en garantie la plus-value future réal-
+isable avec ce patrimoine immobilier.
+
+Le discernement du spéculateur conditionne son succès car rareté et
+
+utilité sont des notions relatives, hautement dépendantes du contexte
+
+et de sa temporalité. L'eau est généralement abondante dans nos con-
+
+trées mais rare dans le désert. Une paire de skis est utile au skieur mais
+sans intérêt pour celui qui n'aime pas la montagne. Une calèche était
+utile au XIXe siècle, beaucoup moins après l'adoption de l'automobile.
+
+La spéculation est donc l'exact opposé du casino où les paris sont pure-
+
+ment aléatoires. Le hasard n'ayant pas de mémoire, il n'existe pas de
+martingale efficace à la table de jeu. L'espérance de gain au casino est
+négative car il faut bien que le casino fasse un profit.
+
+Au contraire, grâce au progrès technologique, l'espérance de gain est
+
+positive pour les spéculateurs avisés qui ont travaillé leur sujet. Pour les
+pourfendeurs de la spéculation, elle combine la recherche détestable
+
+d'un profit individuel avec une irresponsabilité sociale vis-à-vis du risque.
+
+Cette alternance commode entre une critique et son contraire (pile je
+
+gagne, face tu perds) est la signature d'une rhétorique totalitaire. Elle est
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: photo of a postage stamp (Weimar)
+Text inside: Deutsches Reich | 2 | Millionen | MARK (overprint on a 5000 mark stamp)
+Caption: Timbre poste d'une valeur faciale de 5 000 marks modifiée en 2 millions de marks (république de Weimar)
+Sentence before: À cet égard, le maintien de l'impôt satisfait aussi bien les productivistes de droite que les égalitaristes de gauche.
+Sentence after: Un État ne peut assurer une monnaie-promesse nationale stable que s'il vit en autarcie ou dans une souveraineté absolue.

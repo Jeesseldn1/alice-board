@@ -1,0 +1,48 @@
+# Everand page 32 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+univers complet.
+
+Cette condensation locale de l'énergie sous forme de structures dissi-
+patives traduit les fluctuations de l'énergie, qui se concentre pour mieux
+se diffuser. L'auto-organisation d'une structure dissipative est une réduc-
+
+tion d'entropie interne qui lui permet de recevoir un flux d'énergie plus
+
+important.
+
+Le troisième principe traite de production d'entropie maximale, car
+
+toute augmentation du flux d'énergie entrant s'accompagne d'une aug-
+
+mentation de la dissipation, même si celle-ci est parfois relativement
+faible, comme dans le cas d'un moteur électrique. Lorsque l'énergie dis-
+sipée est maximale, la structure s'éteint progressivement ou brutale-
+ment en explosant, et la dissipation diminue en conséquence.
+
+Par exemple, un prédateur réduit son entropie en accumulant des infor-
+
+mations sur ses proies, ce qui lui permet d'en capturer davantage et
+d'augmenter le flux d'énergie chimique que constitue son alimentation.
+Cette acquisition d'information par le prédateur se traduit par une
+réduction de son propre niveau d'entropie, tandis que l'environnement
+
+de ses proies devient plus incertain. En conséquence, le prédateur aug-
+mente l'entropie de ses proies, grâce à l'information qu'il a accumulée et
+à cause de sa captation d'énergie supplémentaire.
+
+En synthèse, une structure dissipative maximise sa captation d'énergie,
+d'une part en réduisant son entropie interne dans une stratégie d'opti-
+
+misation, d'autre part en exportant de l'entropie à l'extérieur dans une
+
+stratégie de conquête.
+
+Après l'énoncé des trois principes, nous allons développer les concepts
+fondamentaux d'énergie et d'entropie.
+
+Enfin, nous pouvons illustrer par des exemples concrets comment ces
+principes et ces concepts abstraits s'appliquent dans notre monde pour
+
+----- RIGHT COLUMN -----
+façonner les forces de la nature et les comportements.

@@ -1,0 +1,67 @@
+# Everand page 293 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+terme à terme ne peut être établie entre les concepts de la physique et
+le monde.
+
+Cette conception sémiotique de la physique a pour Bohr l'avantage de
+maintenir l'unité de l'objet référent (objet de connaissance) par-delà la
+diversité des représentations dans la connaissance.
+
+Bohr a écrit aussi sur la contextualité des phénomènes quantiques : « La
+grandeur finie du quantum d'action ne permet pas de faire entre
+phénomène et instrument d'observation la distinction nette qu'exige le con-
+cept d'observation. »
+
+Ces problèmes d'interaction entre le dispositif de mesure et le
+phénomène quantique n'existent pas à l'échelle macroscopique (la bal-
+ance ne change pas le poids de ce qui est pesé) et sont apparus avec les
+débuts de la physique quantique.
+
+Bohr est aussi l'inventeur du concept de complémentarité (qui nous ren-
+voie au yin-yang). L'impossibilité d’une compréhension unifiée et exhaus-
+tive des phénomènes à l'échelle quantique est alors envisagée, et les
+résultats de la théorie quantique qui semblent contradictoires paraissent
+liés aux perspectives prises par l'expérimentateur. Afin de rendre
+compte de façon cohérente et systématique de cette situation, Bohr
+introduit l'idée de complémentarité : la physique quantique doit admettre
+des couples de descriptions incompatibles entre elles, comme celui de la
+particule locale et de l'onde de propagation.
+
+Notamment, le principe de complémentarité permet de considérer
+comme mutuellement exclusifs les deux aspects fondamentaux de la de-
+scription classique des phénomènes que sont la localisation spatio-
+temporelle et la causalité.
+
+« Le contraire d'une affirmation juste est une affirmation fausse. Mais
+
+----- RIGHT COLUMN -----
+le contraire d'une vérité profonde peut être une autre vérité profonde. »
+Niels Bohr, Cité par Werner Heisenberg, La Partie et le Tout, Flam-
+marion (1990), p. 144
+
+Dans la cosmologie chinoise du yin et du yang, la mutation est l'élément
+structurant le cosmos, servant à aboutir à un principe supérieur, que la
+pensée chinoise nomme Dao. Un autre aspect de cette cosmologie où il
+
+n'y a pas de rupture est la mise en corrélation des différents éléments de
+l'univers. Selon le sinologue français Marcel Granet (1884-1940), « /a con-
+viction que le Tout et chacune des totalités qui le composent ont une nature
+cyclique et se résolvent en alternances, domine si bien la pensée que l'idée de
+succession est toujours primée par celle d'interdépendance. »
+
+Notes sur Gramsci
+« Il faut allier le pessimisme de l'intelligence à l'optimisme de la volonté. »
+Cette maxime que l'on attribue au philosophe Antonio Gramsci résonne
+avec force dans la période.
+L'hégémonie culturelle est un concept développé à la suite du théoricien
+marxiste non conformiste italien Antonio Gramsci. Il part du postulat que
+la conquête du pouvoir présuppose celle de l'opinion publique. Il décrit
+la domination culturelle de la classe dirigeante, ainsi que le rôle que les
+pratiques quotidiennes et les croyances collectives jouent dans l'étab-
+lissement des systèmes de domination.
+
+Notes sur les mesures de hashrate
+La puissance de calcul d'un réseau suivant un protocole de preuve de
+travail se mesure au nombre d'empreintes numériques (hash en anglais)
+calculées par seconde avec les unités suivantes :

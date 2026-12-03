@@ -1,0 +1,64 @@
+# Everand page 92 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+10. Inflation
+La définition généralement admise de l'inflation est qu'il s'agit d’ « une
+hausse généralisée et continue du niveau des prix. »
+Cette définition naïve traduit bien la confusion entretenue par les ban-
+quiers entre l'accroissement de la masse monétaire et l'augmentation
+des prix. Dans un contexte de monopole monétaire, les deux
+phénomènes se superposent, les banquiers influencent le premier, et le
+peuple subit le second comme conséquence du premier.
+Si la masse monétaire augmente de 10 % par an, cela revient à la multi-
+plier par quatre sur une période de quinze ans. Tout bien, service ou
+salaire dont le prix ne suit pas cette augmentation est donc dévalué
+d'autant. Si les salaires sont stables alors que les prix de l'immobilier
+quadruplent, les salariés devront supporter un coût du logement crois-
+sant et considérable au regard de leur rémunération.
+Lorsque nous acceptons de la monnaie comme salaire mensuel en
+échange de notre travail, nous échangeons notre travail contre une
+représentation d'énergie.
+Le travail du salarié est un flux d'énergie qui, intégré sur un mois, corre-
+spond au stock d'énergie délivré sous forme de monnaie par son em-
+ployeur. La monnaie doit représenter cette quantité d'énergie pour que
+l'échange travail-salaire soit équilibré.
+La monnaie peut exister sous trois formes différentes:
+
+1. La première est une monnaie-marchandise comme l'or. Une pièce
+d'or représente un certain stock d'énergie (une certaine masse
+d'or : € = mc”) et une preuve physique de l'énergie requise pour ex-
+traire le minerai, fabriquer la pièce et la sécuriser jusqu'à ce qu'elle
+soit échangée.
+
+----- RIGHT COLUMN -----
+2. La deuxième correspond à une monnaie-preuve d'énergie, comme
+Bitcoin. Chaque fraction de bitcoin comporte une preuve mathé-
+matique de l'énergie utilisée pour la miner et la sécuriser jusqu'à
+ce qu'elle soit échangée.
+
+3. Enfin la troisième est une monnaie-promesse d'énergie, à l'instar
+des monnaies traditionnelles comme l'euro, ou bien les actions
+d'une société cotée. Chaque unité monétaire porte une promesse
+d'énergie future fournie par une contrepartie.
+
+Dans le cas de l'euro, c'est un emprunteur qui va fournir de l'énergie en
+remboursant un prêt. L'émission du prêt bancaire est une création de
+monnaie par la banque, et chaque remboursement de l'emprunteur
+correspond ensuite à une destruction de monnaie. En pratique, il y a
+toujours plus de prêts bancaires émis que remboursés, donc la quantité
+d'euros en circulation augmente au fil du temps. Dans le cas des actions,
+l'entreprise fournira de l'énergie aux actionnaires sous forme de béné-
+fices futurs.
+
+La monnaie-promesse, émise en contrepartie de la promesse de rem-
+boursement d'une dette, est facile à créer. Il est tentant pour les ban-
+quiers d'en créer toujours plus car la contrepartie énergétique est
+fournie par l'emprunteur et non par le banquier. De fait, la monnaie-
+promesse finance des projets de moins en moins utiles, depuis l'industrie
+de l'armement jusqu'à l'extraction du pétrole, au risque d'épuiser les
+ressources et de détruire notre environnement.
+
+Le pétrole a le même destin que les cornes de rhinocéros. Comme les
+braconniers veulent chasser les derniers rhinos pour leurs cornes
+jusqu'à l'extinction, les pétroliers voudront aller chercher les dernières
+gouttes de pétrole. La tentation est d'autant plus grande que la création

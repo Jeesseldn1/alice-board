@@ -1,0 +1,70 @@
+# Everand page 291 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+représente entre autres le principe masculin, le soleil, la luminosité, le
+ciel, la chaleur, le printemps, l'élan, l'action, l'adret, etc.
+
+yin = l# PA
+yang = 8 [
+YANG
+Ciel
+Printemps |
+Été |
+Jour
+Flux
+Souverain |
+Inférieur Supérieur
+Féminin Masculin |
+Fils Père
+Cadet Aîné |
+Roturiers Nobles
+Réussite
+
+Mariage et naissance
+
+Impair
+Occupé Occupant
+Élève Maître
+Silence Parole |
+
+Recevoir Donner
+
+----- RIGHT COLUMN -----
+Masculin (yang) : contrôler son environnement et trouver l'information.
+Feminin (yin) : se connecter à son environnement et disséminer l'infor-
+mation.
+
+Yin et yang ne sont pas des stéréotypes mais plutôt une grille d'analyse
+pour comprendre les émotions et les comportements qui fondent le
+caractère et qui font l'unicité de chacun.
+
+Le yang est associé à une puissance d'activation et le yin porte l'aspect la-
+tent de la transformation.
+
+Dans Fondements théoriques de la médecine chinoise de Yin Huihe (1984),
+les interrelations du yin et du yang sont considérées comme différents
+types de manifestations du changement. L'auteur distingue quatre types
+d'interrelations :
+
+* Le contrôle par opposition : duili zhiyue ;
+
+* La dépendance mutuelle et l'usage mutuel : hugen huyong ;
+* L'équilibre de croissance-décroissance : xiaozhang pingheng ;
+* Latransformation mutuelle : xianghu zhuanhua .
+
+Le symbole du yin-yang fut cher à Niels Bohr (inventeur, entre autres,
+d'une modélisation fertile de l'atome qui permettra de nombreuses
+avancées en physique quantique) en son temps, qui en fit son blason.
+D'après Claude Chevalley, c’est la « théorie hiéroglyphique de la
+représentation », développée par Helmholtz qui influence les premières
+conceptions de Bohr : le langage de la physique renvoie bien au monde
+tel qu’il existe, mais il ne constitue pas un « reflet » de la réalité dans
+lequel les mots correspondent « de façon biunivoque à des « moellons »
+de la réalité ». Selon cette théorie, aucune relation de correspondance
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: table YIN / YANG (in the end matter, '8 pages left in this book')
+Text inside: YIN | YANG || Terres | Ciel || Automne | Printemps || Hiver | Été || Nuit | Jour || Stock | Flux || Ministre | Souverain || Inférieur | Supérieur || Féminin | Masculin || Fils | Père || Cadet | Aîné || Roturiers | Nobles || Misère | Réussite || Deuil | Mariage et naissance || Pair | Impair || Occupé | Occupant || Élève | Maître || Silence | Parole || Recevoir | Donner
+Caption: (none)
+Sentence before: yin = 陰阴 / yang = 陽阳 (just above: '... représente entre autres le principe masculin, le soleil, la luminosité, le ciel, la chaleur, le printemps, l'élan, l'action, l'adret, etc.')
+Sentence after: Masculin (yang) : contrôler son environnement et trouver l'information. Feminin (yin) : se connecter à son environnement et disséminer l'information.

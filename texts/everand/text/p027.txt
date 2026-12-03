@@ -1,0 +1,72 @@
+# Everand page 27 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+3. Troisième principe
+« Toute structure dissipative s'auto-organise pour maximiser le flux d'énergie
+quelle capte. »
+La paternité de ce principe revient à Ilya Prigogine (1917-2003), physi-
+cien belge d'origine russe, distingué pour cette découverte par le prix
+Nobel de chimie en 1977. Il publia notamment dès 1960 un article fonda-
+teur introduisant la notion de thermodynamique des processus ir-
+réversibles.
+Nous pouvons également citer Per Bak (1948-2002), qui fut le premier à
+formuler le concept de criticalité auto-organisée en 1987, avant que
+Roderick Dewar, dans une publication de 2002 sur le théorème de fluc-
+tuation-dissi-tion, ne fasse le lien entre la criticalité auto-organisée et le
+troisième principe.
+Le troisième principe synthétise donc des travaux, qui ont débuté avec
+ceux de Boltzmann et Josiah Willard Gibbs (£E/ementary principles in statis-
+tical physics, 1902) sur l'entropie en passant par ceux de Claude Shannon
+(le père de la théorie de l'information) et Jaynes.
+Il me faut d’abord éclaircir un débat autour de la désignation de ce
+troisième principe. Il est souvent évoqué comme principe de production
+d'entropie maximale, mais aussi principe de maximisation de la dissi-
+pation de l'énergie, ou parfois même principe de minimisation de la pro-
+duction d'entropie.
+Pour ajouter encore à la confusion, historiquement, le troisième principe
+énonçait que la valeur de l'entropie de tout corps pur dans l'état de
+cristal parfait est nulle à la température de O kelvin, dû à Walther Her-
+mann Nernst (prix Nobel de chimie de 1920) .
+En réalité, le principe de Nernst n'a pas grand-chose à voir avec celui de
+Prigogine et se rapproche plutôt du second principe pris en sens inverse
+
+----- RIGHT COLUMN -----
+: si l'entropie d'un système fermé a tendance à augmenter jusqu'à un
+maximum, il existe aussi un minimum qui correspond à une entropie
+nulle, ce qui permet d'avoir une valeur déterminée de l'entropie et non
+
+une valeur approchée à une constante additive près.
+
+Le principe de Prigogine affirme que le système évolue vers un état sta-
+tionnaire, qui minimise la production d'entropie quand il n'y a qu’un seul
+état stationnaire possible. Il reste à clarifier le principe de production
+d'entropie maximale (en anglais, Maximum Entropy Production, MEP en
+abrégé).
+
+Ce principe stipule qu'un système hors équilibre dans un état station-
+naire vise un état final qui maximise la production d'entropie. Par sys-
+tème hors équilibre, on entend par exemple un être vivant ou un dra-
+
+peau. Sans alimentation, l'être vivant meurt et sans vent le drapeau
+tombe sur son mât. Ces systèmes sont donc hors équilibre puisqu'ils sont
+des systèmes ouverts dont l'état stationnaire dépend d’un apport d'én-
+ergie extérieur.
+
+Le principe de maximisation de production d'entropie stipule qu'un sys-
+tème ouvert va évoluer, parmi tous les états stationnaires possibles, vers
+celui qui maximise la production d'entropie.
+
+Autrement dit, si les forces thermodynamiques sont fixées alors les flux
+thermodynamiques s'auto-organisent afin de maximiser la production
+d'entropie. Par exemple, l'eau suit la ligne de plus grande pente pour dis-
+
+siper au maximum son énergie potentielle gravitationnelle.
+
+Parce qu'il régit la dynamique de l'entropie, le principe de production
+
+d'entropie maximale complète le deuxième principe qui prédit son état
+final, à savoir une entropie maximale.
+
+Venons-en maintenant à l'explication de l'énoncé plus général proposé
+
+en tête de ce chapitre qui parle de captation d'énergie plutôt que de

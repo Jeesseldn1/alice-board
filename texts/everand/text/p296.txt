@@ -1,0 +1,61 @@
+# Everand page 296 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+GH/s (gigahash) 1 000 000 000
+
+TH/s (terahash) 1 000 000 000 000
+
+PH/s (petahash) 1 000 000 000 000 000
+
+EH/s (exahash) 1 000 000 000 000 000 000
+
+ZH/s (zettahash) 1 000 000 000 000 000 000000
+
+YH/s (yottahash) 1 000 000 000 000 000 000 000 000
+
+Chaque hash calculé correspond à une tentative de trouver une collision
+entre la fonction cryptographique de hachage (par exemple SHA256
+dans le cas du réseau Bitcoin) et la cible de difficulté fixée par le proto-
+cole (résultat du hachage inférieur à une certaine limite).
+
+----- RIGHT COLUMN -----
+6.
+7.
+
+Notes
+
+& La polymathie est la connaissance approfondie d'un grand
+
+nombre de sujets différents, en particulier dans le domaine des
+
+arts et des sciences.
+ehttps://www.santepubliquefrance.fr/content/download/189662/233087{
+
+© La loi des rendements décroissants énonce le principe selon
+lequel le rendement marginal (ou productivité marginale) obtenu
+par l'utilisation d'un facteur de production supplémentaire dimin-
+ue, toutes choses égales par ailleurs. (Wikipédia)
+
+© La néguentropie est une « entropie négative », une variation
+générant une baisse du degré de désorganisation d'un système.
+
+© Le Monde des religions, 18 janvier 2013.
+
+ehttp//ncase.me/fireflies-fr/
+ehttps://www.connaissancedesenergies.org/lelectricite-dans-le-monde-
+
+en-2021-annee-de-records-220330
+
+energetique-electricite-bitcoin-et-pays/
+
+9.
+
+«@ World - Major Central Bank M2 Money Supply : https://
+en.macromicro.me/series/4675/global-money-supply-m2
+
+10. «© Mi-février 2024, la capitalisation de bitcoin a dépassé les 1
+
+000 milliards de dollars (https://blockworks.co/price/btc).
+
+11. ehttps//Www.nouvelobs.com/rue89/rue89-
+economie/20090316.RUE8837/

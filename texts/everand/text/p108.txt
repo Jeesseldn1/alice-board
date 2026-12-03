@@ -1,0 +1,72 @@
+# Everand page 108 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+11. Monnaie
+Selon la définition du dictionnaire Larousse, la monnaie est une pièce de
+
+métal frappée par l'autorité souveraine pour servir à la mesure des
+valeurs, aux échanges, à l'épargne (monnaie d'or, d'argent, de cuivre) ou
+tout instrument légal ayant les mêmes fonctions (monnaie de papier,
+monnaie de compte).
+
+Une autre définition que je propose serait : « Une monnaie est une tech-
+nologie permettant de dépenser demain une valeur dont nous disposons au-
+jourd'hui » ou, plus généralement, une technologie permettant de trans-
+férer de la valeur dans l'espace et dans le temps.
+
+Une monnaie doit permettre la formation des prix sans interférence d'in-
+térêts publics ou privés. Si on lui donne d'autres fonctions, comme une
+certaine élasticité dans le but de financer l'État providence, on dégrade
+la première.
+
+On dit aussi qu'une monnaie est un consensus social mais ces deux
+définitions se rejoignent, car le consensus se fait bien autour de l'usage
+d'une technologie, hier la fonte de métaux précieux, aujourd'hui des
+réseaux numériques.
+
+J'ajouterai une autre définition inédite, inspirée par Satoshi Nakamoto et
+François Roddier qui ont établi le lien entre monnaie et énergie.
+
+Une monnaie est un système permettant de représenter une quantité
+d'énergie sous forme de promesses ou de preuves.
+
+L'emploi, dans la première définition, de l'expression « autorité sou-
+veraine » au singulier révèle déjà une idéologie sous-jacente : la néces-
+sité supposée d'un monopole de la monnaie, d’une monnaie unique
+gérée par une seule institution - la banque centrale.
+
+Parler de LA monnaie au singulier affiche le même biais cognitif ou
+plutôt le même soutien, délibéré ou inconscient, au statu quo et au
+
+----- RIGHT COLUMN -----
+monopole.
+
+Le réseau centralisé Euro a succédé au Franc en évitant soigneusement
+que la question du monopole soit posée. Depuis l'invention de Bitcoin,
+d'autres réseaux, plus ou moins décentralisés mais distincts du réseau
+Euro, servent aussi aux transactions sur Internet.
+
+Le monopole de fait est tombé mais subsiste le monopole de droit. Pour
+combien de temps ? Dans quel intérêt ? Dans l'histoire de l'humanité, le
+monopole monétaire est un phénomène récent, qui a progressivement
+mis fin au pluralisme monétaire avec la naissance des banques centrales
+au début du XIX siècle.
+
+Le pouvoir de la création monétaire, qualifié de « régalien », n'implique
+pourtant pas de monopole de facto. Il n'est d'ailleurs plus régalien car
+délégué à une entité, à savoir la banque centrale, supposée être in-
+dépendante des États. Le pouvoir politique est donc soumis désormais
+au pouvoir monétaire et non l'inverse. Si les politiques dépendent d'un
+monopole monétaire pour financer leurs campagnes électorales et exé-
+cuter ensuite leur programme, c'est bien ce monopole qui détient le
+véritable pouvoir.
+
+The Need for Order
+Une monnaie répond fondamentalement au besoin d'ordre, d'abord en
+permettant d'attribuer une valeur numérique à la valeur, toute subjec-
+tive, de chaque chose, mais aussi en permettant à chacun de détenir une
+richesse (une énergie) pour l'utiliser plus tard. Ce deuxième point est
+crucial car il suppose la liberté d'exercer un droit de propriété sur une
+certaine quantité de monnaie. Ce n'est pas si évident car il faut pouvoir
+assurer la sécurité des fonds soi-même (conservation autonome, ou self-
+custody en anglais) ou bien les confier à un tiers. La monnaie confiée à un

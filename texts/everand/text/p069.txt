@@ -1,0 +1,67 @@
+# Everand page 69 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+de mort, contribue aussi à notre perception du temps qui passe.
+
+Ilya Prigogine écrivait dans La Fin des certitudes en 1996 : « L'irréversibilité
+ne peut plus être attribuée à une simple apparence qui disparaîtrait si nous
+accédions à une connaissance parfaite. Elle est une condition essentielle de
+comportements cohérents de milliards de milliards de molécules. Selon une
+formule que j'aime à répéter, la matière est aveugle à l'équilibre là où la
+flèche du temps ne se manifeste pas ; mais lorsque celle-ci se manifeste, loin
+de l'équilibre, la matière commence à voir ! Sans la cohérence des processus
+irréversibles de non-équilibre, l'apparition de la vie sur la Terre serait incon-
+cevable. La thèse selon laquelle la flèche du temps est seulement phénomén-
+ologique est absurde. Ce n'est pas nous qui engendrons la flèche du temps.
+Bien au contraire, nous sommes ses enfants. »
+
+Notre perception du temps est relative car elle dépend de la vitesse de
+variation de notre entropie. Lors d'un voyage d'une semaine à la décou-
+verte d'un pays lointain où tout est nouveau pour nous, notre entropie
+diminue plus rapidement que d'ordinaire, et notre perception du temps
+sera altérée en conséquence.
+
+Tout se passe donc comme si une accélération de la diminution d'en-
+tropie ralentissait notre perception du temps. De même, une année
+dans notre jeunesse semble beaucoup plus longue qu'une année dans
+l'âge mûr, comme si le temps s'accélérait à mesure que l'on vieillissait.
+L'accumulation de la connaissance et de l'expérience diminue notre en-
+tropie mais ralentit notre flux entropique, comme l'indique la loi des
+rendements décroissants. Au fil du temps, notre exposition à de nou-
+velles connaissances et découvertes diminue de manière progressive.
+Cette observation est cohérente avec la théorie de la relativité. Par
+exemple, un astronaute qui voyagerait à une vitesse proche de celle de
+la lumière vieillirait moins vite que ceux qui seraient restés sur Terre.
+
+----- RIGHT COLUMN -----
+En résumé, moins il y a de changement ou de mouvement, plus le temps
+passe vite. La diminution de notre entropie est une fonction décrois-
+sante de notre vitesse dans le temps.
+
+Selon le mathématicien Ricardo Perez-Marco, cette perception pourrait
+trouver une racine physiologique dans la structure décentralisée des
+neurones. Il n'existe pas de zone du cerveau ni de catégorie de neu-
+rones qui le contrôlent, ce qui implique que les neurones fonctionnent à
+la manière d'un réseau décentralisé. Certaines zones peuvent être spé-
+cialisées, mais les spécialités ne sont pas hiérarchisées et ne débouchent
+pas sur une zone maîtresse qui dominerait les autres. Par conséquent,
+faute d'un chef d'orchestre, les neurones se synchronisent par vagues,
+exactement comme les validateurs du réseau Bitcoin se synchronisent
+par périodes de 10 minutes en moyenne. La fréquence des ondes neu-
+ronales est d'ailleurs du même ordre de grandeur que le plus petit inter-
+valle de temps que nous pouvons percevoir.
+
+La nécessité d’une période de synchronisation relève d'une optimisation
+: plus courte est la période, plus fréquentes sont les connexions actives
+entre les participants du réseau. Or, les neurones ne doivent pas seule-
+ment communiquer entre eux mais aussi accomplir des tâches de traite-
+ment des informations qu'ils reçoivent, à l'instar d'un artiste qui devrait
+parler en permanence à son public. Ce dernier serait alors moins pro-
+ductif et créatif que s'il disposait de périodes de temps calme, péri-
+odiquement interrompues par des conversations ou des présentations.
+La période de synchronisation des neurones introduit donc la percep-
+tion du temps. Cette hypothèse est corroborée par le fait qu'elle est per-
+turbée, voire disparaît pendant le sommeil ou l'inconscience, lorsque la
+fréquence des ondes de synchronisation neuronale change.
+
+Ce phénomène d'émergence d'une synchronisation spontanée au sein

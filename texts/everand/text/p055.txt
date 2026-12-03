@@ -1,0 +1,64 @@
+# Everand page 55 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+La variation d'entropie, en notant que l'information permet une réduc-
+tion de l'entropie (néguentropie), s'interprète donc comme la variation
+de l'énergie utilisée par un système pour passer d'un état à un autre.
+
+La masse représente un stock d'énergie (l'énergie de masse) tandis que
+l'information crée un flux d'entropie. Contrairement à la masse, l'infor-
+mation reçue vieillit au point de pouvoir devenir obsolète. En effet, le
+nombre et la probabilité des états que peut prendre un système varie au
+cours du temps tandis que l'énergie d'une masse constante reste fixe.
+Plus l'entropie d’un système est élevée, plus il faut d'information pour
+spécifier son état microscopique. La dissipation d'énergie - l'augmen-
+tation de l'entropie pour un observateur à l'extérieur du système -
+représente donc une perte d'information sur le système. Toute augmen-
+tation d'entropie entraîne une diminution de la faculté de produire de
+l'énergie libre. Inversement, un organisme vivant mémorise de l'infor-
+mation pour diminuer son entropie, lui permettant de capter davantage
+d'énergie qu'il convertit en travail mécanique.
+
+L'entropie d’une société humaine diminue grâce à la recherche scien-
+tifique, qui lui permet de produire de plus en plus d'énergie libre, con-
+vertie ensuite en travail et finalement dissipée sous forme de chaleur.
+L'entropie apparaît aussi bien comme une propriété de l'observateur
+que du système observé. En effet, l'information se réplique mais ne se
+propage pas instantanément, tous les observateurs n'ayant pas le même
+niveau d'information. La relativité de l'entropie par rapport à l'obser-
+vateur est encore accentuée du fait que tous les observateurs n'ont pas
+les mêmes capacités cognitives. Certains sont en capacité d'observer et
+de lier des informations que d'autres vont totalement ignorer.
+
+Nous avons remarqué qu'il existe deux voies pour maximiser l'énergie
+captée : établir davantage de connexions avec son environnement en
+
+----- RIGHT COLUMN -----
+s'adaptant (yin, essence du féminin dans la philosophie taoiste) ou con-
+trôler les sources d'énergie (yang, essence du masculin).
+
+Information et croyances
+Les connexions avec mon environnement me le rendent davantage
+prévisible, ce qui se traduit par une réduction d'entropie. Lorsque je fais
+partie d'un groupe, j'ai une meilleure capacité à anticiper les décisions
+prises par ce groupe que si j'étais à l'extérieur. Dans son ouvrage Sapiens,
+Yuval Harari a expliqué comment les groupes humains se forment au-
+tour de croyances partagées qui sont donc un moyen de réduire l'en-
+tropie de yin.
+L'effet des croyances revient à réduire l'entropie au sein du groupe. Si
+vous construisez une machine, vous êtes plus sûr d'obtenir le travail
+fourni par cette machine que si vous deviez compter sur des gens pour
+le même travail. Les besoins de la machine, tels que son approvi-
+sionnement en énergie et sa maintenance, sont davantage prévisibles
+que le comportement humain. La conception et la construction de la ma-
+chine réduisent donc l'entropie du « yang ».
+Pour construire sa machine, le yang ne peut pas se fier autant à la croy-
+ance mais utilise davantage la connaissance et la preuve scientifique. La
+croyance est yin, la preuve est yang. Yin et yang représentent deux ex-
+trémités d'un spectre, la notion de preuve-croyance n'étant pas binaire.
+La croyance et la preuve sont reliées par le chemin tortueux de la vérité.
+Une croyance a parfois un fond de vérité. Une preuve nécessite souvent
+une dose de foi dans les découvertes scientifiques. En pratique, utiliser
+ces connaissances ne nécessite pas de savoir refaire toutes les expéri-
+ences de physique ou de savoir démontrer tous les théorèmes math-
+ématiques qui les fondent.

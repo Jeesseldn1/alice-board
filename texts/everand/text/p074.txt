@@ -1,0 +1,54 @@
+# Everand page 74 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+8. Principes
+Un principe physique est une règle qui permet d'expliquer et mesurer
+des phénomènes physiques, avec une précision plus ou moins grande
+selon les conditions expérimentales.
+Tout comme l'application de la loi relève en pratique de l'appréciation
+d'un juge qui, dans le domaine du droit pénal, respecte le principe de
+l'individualisation de la peine, l'application d'un principe physique
+dépend de son contexte.
+Par exemple, le principe de conservation de la masse s'applique en mé-
+canique classique à vitesse normale, mais ne s'applique pas en relativité
+restreinte, lorsque les vitesses approchent celle de la lumière.
+L'univers se définit comme la plus grande structure dissipative qu'il nous
+soit donné d'observer. Georges Lemaître (1894-1966), prêtre catholique
+et physicien belge, avait découvert que l'univers était en expansion avant
+que Edwin Hubble ne le vérifie avec un télescope géant en 1929. Selon
+Lemaître, le Big Bang résulte de l'explosion d'un atome primitif dont l'ex-
+pansion se poursuit encore aujourd'hui. Il était convaincu que les lois
+physiques ne sont pas universelles mais s'appliquent à des sous-
+ensembles de l'univers. Si l'espace et le temps sont infinis, cela suppose
+une infinité d'univers parallèles et une infinité de lois, possiblement con-
+tradictoires, qui seraient simultanément à l'œuvre quelque part. Ce con-
+stat répond à l'objection des sceptiques qui s'étonnent que seuls
+quelques principes physiques simples suffisent à décrire notre univers.
+Le taoïsme (en chinois, « enseignement de la voie »), un des principaux
+courants philosophiques de la pensée chinoise avec le confucianisme et
+le bouddhisme, postule l'existence d'un principe à l'origine de toute
+chose, appelé « Tao », dans une sorte de prescience de la thermody-
+namique. Je considère cela comme une coïncidence mais pour les
+
+----- RIGHT COLUMN -----
+mystiques, les trois principes de la thermodynamique peuvent être inter-
+prétés comme une manifestation du Tao, car ils traitent des flux d'én-
+ergie entre des stocks d'énergie polarisés.
+
+Dans le taoisme, le yin et le yang sont deux formes d'énergie de polarités
+opposées, qui permettent d'interpréter les phénomènes naturels
+comme des flux d'énergie.
+
+Nous pouvons utiliser cette symbolique taoiste de yin et yang dans une
+approche anthropologique, qui distingue les tendances comporte-
+mentales opposées et complémentaires dans les sociétés humaines. Ces
+symboles, comme les symboles mathématiques, aident à structurer la
+pensée autour de concepts abstraits, mais leur usage n'implique pas une
+régression vers la pensée magique.
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: yin-yang symbol (black and white)
+Text inside: (no text)
+Caption: (none)
+Sentence before: ... les trois principes de la thermodynamique peuvent être interprétés comme une manifestation du Tao, car ils traitent des flux d'énergie entre des stocks d'énergie polarisés.
+Sentence after: Dans le taoïsme, le yin et le yang sont deux formes d'énergie de polarités opposées, qui permettent d'interpréter les phénomènes naturels comme des flux d'énergie.

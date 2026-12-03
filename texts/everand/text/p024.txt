@@ -1,0 +1,20 @@
+# Everand page 24 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+Pourquoi ? L'explication de cette loi fondamentale de la nature nous
+amène à la théorie des probabilités.
+
+----- RIGHT COLUMN -----
+Pour le comprendre en simplifiant, imaginons maintenant que nous
+ayons 4 molécules dans le caisson et qu'elles aient seulement 4 positions
+possibles dans chaque compartiment.
+
+ge |
+*l'ans/a "as e0"aja00"
+
+===== FIGURE (checked by eye on the screenshot) =====
+Kind: two diagrams: (a) box with dots on both sides of a dashed line; (b) 'domino' stacks of 4-dot boxes counted 1 4 6 4 1 with a callout
+Text inside: (a) no text | (b) Toutes les combinaisons dans la même colonne conduisent à la même mesure de pression. | 1 4 6 4 1
+Caption: (none)
+Sentence before: (a) sits at top of page: the sentence before is on missing p23. (b) Pour le comprendre en simplifiant, imaginons maintenant que nous ayons 4 molécules dans le caisson et qu'elles aient seulement 4 positions possibles dans chaque compartiment.
+Sentence after: (a) Pourquoi ? L'explication de cette loi fondamentale de la nature nous amène à la théorie des probabilités. (b) p25: Comme le montre l'illustration, notre système à 4 molécules a un seul état possible ...

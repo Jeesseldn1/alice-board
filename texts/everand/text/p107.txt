@@ -1,0 +1,41 @@
+# Everand page 107 of 299 (OCR by tesseract fra; figures checked visually where noted in REPORT.md)
+
+----- LEFT COLUMN -----
+les taxes.
+« La dette d'aujourd'hui, c'est l'impôt de demain », pour paraphraser « les
+profits d'aujourd'hui ce sont les investissements de demain. »
+
+Inflation et intérêts
+Quand les taux d'emprunt à la banque centrale sont à zéro, les banques
+en profitent pour emprunter et acheter avec ces liquidités des bons du
+Trésor, des obligations émises par un gouvernement pour financer sa
+politique. Ces bons du Trésor sont donc une dette qui rapporte typique-
+ment très peu à leurs détenteurs.
+Il s'agit d’une sorte de martingale tant que les taux bas perdurent, mais
+lorsque les banques centrales relèvent leurs taux brutalement, on peut
+observer des faillites bancaires. C'est exactement ce qu'il s'est passé aux
+États-Unis en mars 2023, lorsque trois banques ont fait faillite en seule-
+ment quelques jours : la Silvergate Bank le 8 mars, la Silicon Valley Bank
+le 10 et la Signature Bank le 11.
+En effet, les bons du Trésor que ces banques détenaient se sont dépré-
+ciés rapidement car, dans un contexte de forte inflation, le capital promis
+à maturité ne vaudrait plus grand chose dans dix ans. De ce fait, les ban-
+ques ont dû vendre ces obligations d’État à perte pour répondre aux
+demandes de liquidités de leurs clients. Cela signifie que toute les ban-
+ques du pays concerné peuvent se retrouver à court de liquidités si les
+clients décident, en nombre suffisant, de retirer leurs avoirs au même
+moment.
+Dans une telle situation, la banque centrale peut décider de sauvegarder
+les banques en leur prêtant à nouveau des liquidités en dernier ressort.
+La Fed s'est ainsi retrouvée dans l'obligation d'émettre en quelques jours
+300 milliards de dollars, pour sauver seulement deux banques.
+
+----- RIGHT COLUMN -----
+Imaginons la montagne de monnaie que la Fed devrait créer si toutes les
+banques demandaient de l'aide en même temps si tous les clients, en
+panique, voulaient retirer simultanément leur argent des banques. On
+assistera alors à un « bank run ». La création monétaire entraînerait alors
+une spirale inflationniste. Et sans création monétaire, l'économie s'ar-
+rêterait du fait des faillites bancaires. C'est tout le problème d’un mono-
+pole monétaire : en prétendant diminuer les risques d'instabilité, il crée
+un risque systémique qui n'existerait pas avec le pluralisme monétaire.
