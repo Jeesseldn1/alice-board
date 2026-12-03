@@ -1,0 +1,9 @@
+1-12: seq energie libre | noirceur blanchir | silence parole automne donner recevoir | bilan | argent papier | baguette travail | cloche hasard chance | achat metier
+13-14: pick energie monnaie
+15-16: pick olympic
+17: pierre alchimie
+18-19: pick monnaie progres amour bonheur science energie
+20-21: pick energie monnaie
+22: open
+23: always
+24: win

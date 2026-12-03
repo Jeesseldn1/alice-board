@@ -1,0 +1,3307 @@
+{
+  "name": "forka",
+  "built": "2026-12-02",
+  "filter": "soft A0 = million/minutes/opinions out; exact BIP39; fem out; credits-IN order",
+  "frame": "13-14 perm monnaie pierre; 15-16 perm vision vitesse; 17 accepter; 18-19 pick amour bonheur economie progres science; 20-21 perm energie physique; 22-24 open always win",
+  "phrases_per_12": 160,
+  "slices": [
+    {
+      "label": "a0_classic_reserve",
+      "file": "a0_classic_reserve/pool14.txt",
+      "n12": 91,
+      "phrases": 14560,
+      "pool": [
+        "echelle",
+        "source",
+        "libre",
+        "fossile",
+        "travail",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "stage": "01_classic_reserve",
+      "note": "C(14,12)=91; ~14.5k phrases"
+    },
+    {
+      "label": "a0_classic_noreserve",
+      "file": "a0_classic_noreserve/pool16.txt",
+      "n12": 1820,
+      "phrases": 291200,
+      "pool": [
+        "echelle",
+        "energie",
+        "source",
+        "libre",
+        "fossile",
+        "travail",
+        "manuel",
+        "physique",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "stage": "02_classic_noreserve",
+      "note": "C(16,12)=1820; ~291k phrases"
+    },
+    {
+      "label": "w1_gap",
+      "file": "w1_gap/w1_monnaie_pierre.txt",
+      "n12": 1,
+      "phrases": 160,
+      "pool": [
+        "echelle",
+        "energie",
+        "libre",
+        "fossile",
+        "travail",
+        "manuel",
+        "physique",
+        "indice",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "stage": "00_w1_gap",
+      "note": "160 phrases; W1 12 was run with energie/monnaie only"
+    },
+    {
+      "label": "a0_p291_noreserve",
+      "stage": "03_p291_noreserve",
+      "n_shards": 128,
+      "n12": 1352078,
+      "phrases": 216332480,
+      "shards": [
+        {
+          "label": "a0_p291_s000_k0_0000000",
+          "file": "a0_p291_noreserve/s000_k0_0000000.txt",
+          "n12": 1820,
+          "phrases": 291200,
+          "k_p291": 0,
+          "p291": []
+        },
+        {
+          "label": "a0_p291_s001_k1_1000000",
+          "file": "a0_p291_noreserve/s001_k1_1000000.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "automne"
+          ]
+        },
+        {
+          "label": "a0_p291_s002_k1_0100000",
+          "file": "a0_p291_noreserve/s002_k1_0100000.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "hiver"
+          ]
+        },
+        {
+          "label": "a0_p291_s003_k1_0010000",
+          "file": "a0_p291_noreserve/s003_k1_0010000.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291_s004_k1_0001000",
+          "file": "a0_p291_noreserve/s004_k1_0001000.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s005_k1_0000100",
+          "file": "a0_p291_noreserve/s005_k1_0000100.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s006_k1_0000010",
+          "file": "a0_p291_noreserve/s006_k1_0000010.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s007_k1_0000001",
+          "file": "a0_p291_noreserve/s007_k1_0000001.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 1,
+          "p291": [
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s008_k2_1100000",
+          "file": "a0_p291_noreserve/s008_k2_1100000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "hiver"
+          ]
+        },
+        {
+          "label": "a0_p291_s009_k2_1010000",
+          "file": "a0_p291_noreserve/s009_k2_1010000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291_s010_k2_1001000",
+          "file": "a0_p291_noreserve/s010_k2_1001000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s011_k2_1000100",
+          "file": "a0_p291_noreserve/s011_k2_1000100.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s012_k2_1000010",
+          "file": "a0_p291_noreserve/s012_k2_1000010.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s013_k2_1000001",
+          "file": "a0_p291_noreserve/s013_k2_1000001.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s014_k2_0110000",
+          "file": "a0_p291_noreserve/s014_k2_0110000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291_s015_k2_0101000",
+          "file": "a0_p291_noreserve/s015_k2_0101000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s016_k2_0100100",
+          "file": "a0_p291_noreserve/s016_k2_0100100.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s017_k2_0100010",
+          "file": "a0_p291_noreserve/s017_k2_0100010.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s018_k2_0100001",
+          "file": "a0_p291_noreserve/s018_k2_0100001.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s019_k2_0011000",
+          "file": "a0_p291_noreserve/s019_k2_0011000.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s020_k2_0010100",
+          "file": "a0_p291_noreserve/s020_k2_0010100.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s021_k2_0010010",
+          "file": "a0_p291_noreserve/s021_k2_0010010.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s022_k2_0010001",
+          "file": "a0_p291_noreserve/s022_k2_0010001.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s023_k2_0001100",
+          "file": "a0_p291_noreserve/s023_k2_0001100.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s024_k2_0001010",
+          "file": "a0_p291_noreserve/s024_k2_0001010.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s025_k2_0001001",
+          "file": "a0_p291_noreserve/s025_k2_0001001.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s026_k2_0000110",
+          "file": "a0_p291_noreserve/s026_k2_0000110.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s027_k2_0000101",
+          "file": "a0_p291_noreserve/s027_k2_0000101.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s028_k2_0000011",
+          "file": "a0_p291_noreserve/s028_k2_0000011.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 2,
+          "p291": [
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s029_k3_1110000",
+          "file": "a0_p291_noreserve/s029_k3_1110000.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291_s030_k3_1101000",
+          "file": "a0_p291_noreserve/s030_k3_1101000.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s031_k3_1100100",
+          "file": "a0_p291_noreserve/s031_k3_1100100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s032_k3_1100010",
+          "file": "a0_p291_noreserve/s032_k3_1100010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s033_k3_1100001",
+          "file": "a0_p291_noreserve/s033_k3_1100001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s034_k3_1011000",
+          "file": "a0_p291_noreserve/s034_k3_1011000.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s035_k3_1010100",
+          "file": "a0_p291_noreserve/s035_k3_1010100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s036_k3_1010010",
+          "file": "a0_p291_noreserve/s036_k3_1010010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s037_k3_1010001",
+          "file": "a0_p291_noreserve/s037_k3_1010001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s038_k3_1001100",
+          "file": "a0_p291_noreserve/s038_k3_1001100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s039_k3_1001010",
+          "file": "a0_p291_noreserve/s039_k3_1001010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s040_k3_1001001",
+          "file": "a0_p291_noreserve/s040_k3_1001001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s041_k3_1000110",
+          "file": "a0_p291_noreserve/s041_k3_1000110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s042_k3_1000101",
+          "file": "a0_p291_noreserve/s042_k3_1000101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s043_k3_1000011",
+          "file": "a0_p291_noreserve/s043_k3_1000011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s044_k3_0111000",
+          "file": "a0_p291_noreserve/s044_k3_0111000.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s045_k3_0110100",
+          "file": "a0_p291_noreserve/s045_k3_0110100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s046_k3_0110010",
+          "file": "a0_p291_noreserve/s046_k3_0110010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s047_k3_0110001",
+          "file": "a0_p291_noreserve/s047_k3_0110001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s048_k3_0101100",
+          "file": "a0_p291_noreserve/s048_k3_0101100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s049_k3_0101010",
+          "file": "a0_p291_noreserve/s049_k3_0101010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s050_k3_0101001",
+          "file": "a0_p291_noreserve/s050_k3_0101001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s051_k3_0100110",
+          "file": "a0_p291_noreserve/s051_k3_0100110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s052_k3_0100101",
+          "file": "a0_p291_noreserve/s052_k3_0100101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s053_k3_0100011",
+          "file": "a0_p291_noreserve/s053_k3_0100011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s054_k3_0011100",
+          "file": "a0_p291_noreserve/s054_k3_0011100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s055_k3_0011010",
+          "file": "a0_p291_noreserve/s055_k3_0011010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s056_k3_0011001",
+          "file": "a0_p291_noreserve/s056_k3_0011001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s057_k3_0010110",
+          "file": "a0_p291_noreserve/s057_k3_0010110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s058_k3_0010101",
+          "file": "a0_p291_noreserve/s058_k3_0010101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s059_k3_0010011",
+          "file": "a0_p291_noreserve/s059_k3_0010011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s060_k3_0001110",
+          "file": "a0_p291_noreserve/s060_k3_0001110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s061_k3_0001101",
+          "file": "a0_p291_noreserve/s061_k3_0001101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s062_k3_0001011",
+          "file": "a0_p291_noreserve/s062_k3_0001011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s063_k3_0000111",
+          "file": "a0_p291_noreserve/s063_k3_0000111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 3,
+          "p291": [
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s064_k4_1111000",
+          "file": "a0_p291_noreserve/s064_k4_1111000.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291_s065_k4_1110100",
+          "file": "a0_p291_noreserve/s065_k4_1110100.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s066_k4_1110010",
+          "file": "a0_p291_noreserve/s066_k4_1110010.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s067_k4_1110001",
+          "file": "a0_p291_noreserve/s067_k4_1110001.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s068_k4_1101100",
+          "file": "a0_p291_noreserve/s068_k4_1101100.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s069_k4_1101010",
+          "file": "a0_p291_noreserve/s069_k4_1101010.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s070_k4_1101001",
+          "file": "a0_p291_noreserve/s070_k4_1101001.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s071_k4_1100110",
+          "file": "a0_p291_noreserve/s071_k4_1100110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s072_k4_1100101",
+          "file": "a0_p291_noreserve/s072_k4_1100101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s073_k4_1100011",
+          "file": "a0_p291_noreserve/s073_k4_1100011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s074_k4_1011100",
+          "file": "a0_p291_noreserve/s074_k4_1011100.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s075_k4_1011010",
+          "file": "a0_p291_noreserve/s075_k4_1011010.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s076_k4_1011001",
+          "file": "a0_p291_noreserve/s076_k4_1011001.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s077_k4_1010110",
+          "file": "a0_p291_noreserve/s077_k4_1010110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s078_k4_1010101",
+          "file": "a0_p291_noreserve/s078_k4_1010101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s079_k4_1010011",
+          "file": "a0_p291_noreserve/s079_k4_1010011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s080_k4_1001110",
+          "file": "a0_p291_noreserve/s080_k4_1001110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s081_k4_1001101",
+          "file": "a0_p291_noreserve/s081_k4_1001101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s082_k4_1001011",
+          "file": "a0_p291_noreserve/s082_k4_1001011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s083_k4_1000111",
+          "file": "a0_p291_noreserve/s083_k4_1000111.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s084_k4_0111100",
+          "file": "a0_p291_noreserve/s084_k4_0111100.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s085_k4_0111010",
+          "file": "a0_p291_noreserve/s085_k4_0111010.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s086_k4_0111001",
+          "file": "a0_p291_noreserve/s086_k4_0111001.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s087_k4_0110110",
+          "file": "a0_p291_noreserve/s087_k4_0110110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s088_k4_0110101",
+          "file": "a0_p291_noreserve/s088_k4_0110101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s089_k4_0110011",
+          "file": "a0_p291_noreserve/s089_k4_0110011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s090_k4_0101110",
+          "file": "a0_p291_noreserve/s090_k4_0101110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s091_k4_0101101",
+          "file": "a0_p291_noreserve/s091_k4_0101101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s092_k4_0101011",
+          "file": "a0_p291_noreserve/s092_k4_0101011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s093_k4_0100111",
+          "file": "a0_p291_noreserve/s093_k4_0100111.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s094_k4_0011110",
+          "file": "a0_p291_noreserve/s094_k4_0011110.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s095_k4_0011101",
+          "file": "a0_p291_noreserve/s095_k4_0011101.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s096_k4_0011011",
+          "file": "a0_p291_noreserve/s096_k4_0011011.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s097_k4_0010111",
+          "file": "a0_p291_noreserve/s097_k4_0010111.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s098_k4_0001111",
+          "file": "a0_p291_noreserve/s098_k4_0001111.txt",
+          "n12": 12870,
+          "phrases": 2059200,
+          "k_p291": 4,
+          "p291": [
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s099_k5_1111100",
+          "file": "a0_p291_noreserve/s099_k5_1111100.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291_s100_k5_1111010",
+          "file": "a0_p291_noreserve/s100_k5_1111010.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s101_k5_1111001",
+          "file": "a0_p291_noreserve/s101_k5_1111001.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s102_k5_1110110",
+          "file": "a0_p291_noreserve/s102_k5_1110110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s103_k5_1110101",
+          "file": "a0_p291_noreserve/s103_k5_1110101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s104_k5_1110011",
+          "file": "a0_p291_noreserve/s104_k5_1110011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s105_k5_1101110",
+          "file": "a0_p291_noreserve/s105_k5_1101110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s106_k5_1101101",
+          "file": "a0_p291_noreserve/s106_k5_1101101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s107_k5_1101011",
+          "file": "a0_p291_noreserve/s107_k5_1101011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s108_k5_1100111",
+          "file": "a0_p291_noreserve/s108_k5_1100111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s109_k5_1011110",
+          "file": "a0_p291_noreserve/s109_k5_1011110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s110_k5_1011101",
+          "file": "a0_p291_noreserve/s110_k5_1011101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s111_k5_1011011",
+          "file": "a0_p291_noreserve/s111_k5_1011011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s112_k5_1010111",
+          "file": "a0_p291_noreserve/s112_k5_1010111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s113_k5_1001111",
+          "file": "a0_p291_noreserve/s113_k5_1001111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s114_k5_0111110",
+          "file": "a0_p291_noreserve/s114_k5_0111110.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s115_k5_0111101",
+          "file": "a0_p291_noreserve/s115_k5_0111101.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s116_k5_0111011",
+          "file": "a0_p291_noreserve/s116_k5_0111011.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s117_k5_0110111",
+          "file": "a0_p291_noreserve/s117_k5_0110111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s118_k5_0101111",
+          "file": "a0_p291_noreserve/s118_k5_0101111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s119_k5_0011111",
+          "file": "a0_p291_noreserve/s119_k5_0011111.txt",
+          "n12": 11440,
+          "phrases": 1830400,
+          "k_p291": 5,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s120_k6_1111110",
+          "file": "a0_p291_noreserve/s120_k6_1111110.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291_s121_k6_1111101",
+          "file": "a0_p291_noreserve/s121_k6_1111101.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s122_k6_1111011",
+          "file": "a0_p291_noreserve/s122_k6_1111011.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s123_k6_1110111",
+          "file": "a0_p291_noreserve/s123_k6_1110111.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s124_k6_1101111",
+          "file": "a0_p291_noreserve/s124_k6_1101111.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s125_k6_1011111",
+          "file": "a0_p291_noreserve/s125_k6_1011111.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s126_k6_0111111",
+          "file": "a0_p291_noreserve/s126_k6_0111111.txt",
+          "n12": 8008,
+          "phrases": 1281280,
+          "k_p291": 6,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291_s127_k7_1111111",
+          "file": "a0_p291_noreserve/s127_k7_1111111.txt",
+          "n12": 4368,
+          "phrases": 698880,
+          "k_p291": 7,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        }
+      ],
+      "note": "C(23,12)=1352078; ~216M phrases; 128 shards"
+    },
+    {
+      "label": "a0_p291_reserve",
+      "stage": "04_p291_reserve",
+      "n_shards": 128,
+      "n12": 293930,
+      "phrases": 47028800,
+      "shards": [
+        {
+          "label": "a0_p291r_s000_k0_0000000",
+          "file": "a0_p291_reserve/s000_k0_0000000.txt",
+          "n12": 91,
+          "phrases": 14560,
+          "k_p291": 0,
+          "p291": []
+        },
+        {
+          "label": "a0_p291r_s001_k1_1000000",
+          "file": "a0_p291_reserve/s001_k1_1000000.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "automne"
+          ]
+        },
+        {
+          "label": "a0_p291r_s002_k1_0100000",
+          "file": "a0_p291_reserve/s002_k1_0100000.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "hiver"
+          ]
+        },
+        {
+          "label": "a0_p291r_s003_k1_0010000",
+          "file": "a0_p291_reserve/s003_k1_0010000.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291r_s004_k1_0001000",
+          "file": "a0_p291_reserve/s004_k1_0001000.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s005_k1_0000100",
+          "file": "a0_p291_reserve/s005_k1_0000100.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s006_k1_0000010",
+          "file": "a0_p291_reserve/s006_k1_0000010.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s007_k1_0000001",
+          "file": "a0_p291_reserve/s007_k1_0000001.txt",
+          "n12": 364,
+          "phrases": 58240,
+          "k_p291": 1,
+          "p291": [
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s008_k2_1100000",
+          "file": "a0_p291_reserve/s008_k2_1100000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "hiver"
+          ]
+        },
+        {
+          "label": "a0_p291r_s009_k2_1010000",
+          "file": "a0_p291_reserve/s009_k2_1010000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291r_s010_k2_1001000",
+          "file": "a0_p291_reserve/s010_k2_1001000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s011_k2_1000100",
+          "file": "a0_p291_reserve/s011_k2_1000100.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s012_k2_1000010",
+          "file": "a0_p291_reserve/s012_k2_1000010.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s013_k2_1000001",
+          "file": "a0_p291_reserve/s013_k2_1000001.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "automne",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s014_k2_0110000",
+          "file": "a0_p291_reserve/s014_k2_0110000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291r_s015_k2_0101000",
+          "file": "a0_p291_reserve/s015_k2_0101000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s016_k2_0100100",
+          "file": "a0_p291_reserve/s016_k2_0100100.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s017_k2_0100010",
+          "file": "a0_p291_reserve/s017_k2_0100010.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s018_k2_0100001",
+          "file": "a0_p291_reserve/s018_k2_0100001.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "hiver",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s019_k2_0011000",
+          "file": "a0_p291_reserve/s019_k2_0011000.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s020_k2_0010100",
+          "file": "a0_p291_reserve/s020_k2_0010100.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s021_k2_0010010",
+          "file": "a0_p291_reserve/s021_k2_0010010.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s022_k2_0010001",
+          "file": "a0_p291_reserve/s022_k2_0010001.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s023_k2_0001100",
+          "file": "a0_p291_reserve/s023_k2_0001100.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s024_k2_0001010",
+          "file": "a0_p291_reserve/s024_k2_0001010.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s025_k2_0001001",
+          "file": "a0_p291_reserve/s025_k2_0001001.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s026_k2_0000110",
+          "file": "a0_p291_reserve/s026_k2_0000110.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s027_k2_0000101",
+          "file": "a0_p291_reserve/s027_k2_0000101.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s028_k2_0000011",
+          "file": "a0_p291_reserve/s028_k2_0000011.txt",
+          "n12": 1001,
+          "phrases": 160160,
+          "k_p291": 2,
+          "p291": [
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s029_k3_1110000",
+          "file": "a0_p291_reserve/s029_k3_1110000.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve"
+          ]
+        },
+        {
+          "label": "a0_p291r_s030_k3_1101000",
+          "file": "a0_p291_reserve/s030_k3_1101000.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s031_k3_1100100",
+          "file": "a0_p291_reserve/s031_k3_1100100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s032_k3_1100010",
+          "file": "a0_p291_reserve/s032_k3_1100010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s033_k3_1100001",
+          "file": "a0_p291_reserve/s033_k3_1100001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "hiver",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s034_k3_1011000",
+          "file": "a0_p291_reserve/s034_k3_1011000.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s035_k3_1010100",
+          "file": "a0_p291_reserve/s035_k3_1010100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s036_k3_1010010",
+          "file": "a0_p291_reserve/s036_k3_1010010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s037_k3_1010001",
+          "file": "a0_p291_reserve/s037_k3_1010001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s038_k3_1001100",
+          "file": "a0_p291_reserve/s038_k3_1001100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s039_k3_1001010",
+          "file": "a0_p291_reserve/s039_k3_1001010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s040_k3_1001001",
+          "file": "a0_p291_reserve/s040_k3_1001001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s041_k3_1000110",
+          "file": "a0_p291_reserve/s041_k3_1000110.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s042_k3_1000101",
+          "file": "a0_p291_reserve/s042_k3_1000101.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s043_k3_1000011",
+          "file": "a0_p291_reserve/s043_k3_1000011.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "automne",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s044_k3_0111000",
+          "file": "a0_p291_reserve/s044_k3_0111000.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s045_k3_0110100",
+          "file": "a0_p291_reserve/s045_k3_0110100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s046_k3_0110010",
+          "file": "a0_p291_reserve/s046_k3_0110010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s047_k3_0110001",
+          "file": "a0_p291_reserve/s047_k3_0110001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s048_k3_0101100",
+          "file": "a0_p291_reserve/s048_k3_0101100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s049_k3_0101010",
+          "file": "a0_p291_reserve/s049_k3_0101010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s050_k3_0101001",
+          "file": "a0_p291_reserve/s050_k3_0101001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s051_k3_0100110",
+          "file": "a0_p291_reserve/s051_k3_0100110.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s052_k3_0100101",
+          "file": "a0_p291_reserve/s052_k3_0100101.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s053_k3_0100011",
+          "file": "a0_p291_reserve/s053_k3_0100011.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "hiver",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s054_k3_0011100",
+          "file": "a0_p291_reserve/s054_k3_0011100.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s055_k3_0011010",
+          "file": "a0_p291_reserve/s055_k3_0011010.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s056_k3_0011001",
+          "file": "a0_p291_reserve/s056_k3_0011001.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s057_k3_0010110",
+          "file": "a0_p291_reserve/s057_k3_0010110.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s058_k3_0010101",
+          "file": "a0_p291_reserve/s058_k3_0010101.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s059_k3_0010011",
+          "file": "a0_p291_reserve/s059_k3_0010011.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s060_k3_0001110",
+          "file": "a0_p291_reserve/s060_k3_0001110.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s061_k3_0001101",
+          "file": "a0_p291_reserve/s061_k3_0001101.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s062_k3_0001011",
+          "file": "a0_p291_reserve/s062_k3_0001011.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s063_k3_0000111",
+          "file": "a0_p291_reserve/s063_k3_0000111.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 3,
+          "p291": [
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s064_k4_1111000",
+          "file": "a0_p291_reserve/s064_k4_1111000.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence"
+          ]
+        },
+        {
+          "label": "a0_p291r_s065_k4_1110100",
+          "file": "a0_p291_reserve/s065_k4_1110100.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s066_k4_1110010",
+          "file": "a0_p291_reserve/s066_k4_1110010.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s067_k4_1110001",
+          "file": "a0_p291_reserve/s067_k4_1110001.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s068_k4_1101100",
+          "file": "a0_p291_reserve/s068_k4_1101100.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s069_k4_1101010",
+          "file": "a0_p291_reserve/s069_k4_1101010.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s070_k4_1101001",
+          "file": "a0_p291_reserve/s070_k4_1101001.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s071_k4_1100110",
+          "file": "a0_p291_reserve/s071_k4_1100110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s072_k4_1100101",
+          "file": "a0_p291_reserve/s072_k4_1100101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s073_k4_1100011",
+          "file": "a0_p291_reserve/s073_k4_1100011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "hiver",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s074_k4_1011100",
+          "file": "a0_p291_reserve/s074_k4_1011100.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s075_k4_1011010",
+          "file": "a0_p291_reserve/s075_k4_1011010.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s076_k4_1011001",
+          "file": "a0_p291_reserve/s076_k4_1011001.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s077_k4_1010110",
+          "file": "a0_p291_reserve/s077_k4_1010110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s078_k4_1010101",
+          "file": "a0_p291_reserve/s078_k4_1010101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s079_k4_1010011",
+          "file": "a0_p291_reserve/s079_k4_1010011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s080_k4_1001110",
+          "file": "a0_p291_reserve/s080_k4_1001110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s081_k4_1001101",
+          "file": "a0_p291_reserve/s081_k4_1001101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s082_k4_1001011",
+          "file": "a0_p291_reserve/s082_k4_1001011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s083_k4_1000111",
+          "file": "a0_p291_reserve/s083_k4_1000111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "automne",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s084_k4_0111100",
+          "file": "a0_p291_reserve/s084_k4_0111100.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s085_k4_0111010",
+          "file": "a0_p291_reserve/s085_k4_0111010.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s086_k4_0111001",
+          "file": "a0_p291_reserve/s086_k4_0111001.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s087_k4_0110110",
+          "file": "a0_p291_reserve/s087_k4_0110110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s088_k4_0110101",
+          "file": "a0_p291_reserve/s088_k4_0110101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s089_k4_0110011",
+          "file": "a0_p291_reserve/s089_k4_0110011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s090_k4_0101110",
+          "file": "a0_p291_reserve/s090_k4_0101110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s091_k4_0101101",
+          "file": "a0_p291_reserve/s091_k4_0101101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s092_k4_0101011",
+          "file": "a0_p291_reserve/s092_k4_0101011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s093_k4_0100111",
+          "file": "a0_p291_reserve/s093_k4_0100111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "hiver",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s094_k4_0011110",
+          "file": "a0_p291_reserve/s094_k4_0011110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s095_k4_0011101",
+          "file": "a0_p291_reserve/s095_k4_0011101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s096_k4_0011011",
+          "file": "a0_p291_reserve/s096_k4_0011011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s097_k4_0010111",
+          "file": "a0_p291_reserve/s097_k4_0010111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s098_k4_0001111",
+          "file": "a0_p291_reserve/s098_k4_0001111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 4,
+          "p291": [
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s099_k5_1111100",
+          "file": "a0_p291_reserve/s099_k5_1111100.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole"
+          ]
+        },
+        {
+          "label": "a0_p291r_s100_k5_1111010",
+          "file": "a0_p291_reserve/s100_k5_1111010.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s101_k5_1111001",
+          "file": "a0_p291_reserve/s101_k5_1111001.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s102_k5_1110110",
+          "file": "a0_p291_reserve/s102_k5_1110110.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s103_k5_1110101",
+          "file": "a0_p291_reserve/s103_k5_1110101.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s104_k5_1110011",
+          "file": "a0_p291_reserve/s104_k5_1110011.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s105_k5_1101110",
+          "file": "a0_p291_reserve/s105_k5_1101110.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s106_k5_1101101",
+          "file": "a0_p291_reserve/s106_k5_1101101.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s107_k5_1101011",
+          "file": "a0_p291_reserve/s107_k5_1101011.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s108_k5_1100111",
+          "file": "a0_p291_reserve/s108_k5_1100111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "hiver",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s109_k5_1011110",
+          "file": "a0_p291_reserve/s109_k5_1011110.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s110_k5_1011101",
+          "file": "a0_p291_reserve/s110_k5_1011101.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s111_k5_1011011",
+          "file": "a0_p291_reserve/s111_k5_1011011.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s112_k5_1010111",
+          "file": "a0_p291_reserve/s112_k5_1010111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s113_k5_1001111",
+          "file": "a0_p291_reserve/s113_k5_1001111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "automne",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s114_k5_0111110",
+          "file": "a0_p291_reserve/s114_k5_0111110.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s115_k5_0111101",
+          "file": "a0_p291_reserve/s115_k5_0111101.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s116_k5_0111011",
+          "file": "a0_p291_reserve/s116_k5_0111011.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s117_k5_0110111",
+          "file": "a0_p291_reserve/s117_k5_0110111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s118_k5_0101111",
+          "file": "a0_p291_reserve/s118_k5_0101111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s119_k5_0011111",
+          "file": "a0_p291_reserve/s119_k5_0011111.txt",
+          "n12": 3432,
+          "phrases": 549120,
+          "k_p291": 5,
+          "p291": [
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s120_k6_1111110",
+          "file": "a0_p291_reserve/s120_k6_1111110.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir"
+          ]
+        },
+        {
+          "label": "a0_p291r_s121_k6_1111101",
+          "file": "a0_p291_reserve/s121_k6_1111101.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s122_k6_1111011",
+          "file": "a0_p291_reserve/s122_k6_1111011.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s123_k6_1110111",
+          "file": "a0_p291_reserve/s123_k6_1110111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s124_k6_1101111",
+          "file": "a0_p291_reserve/s124_k6_1101111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "hiver",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s125_k6_1011111",
+          "file": "a0_p291_reserve/s125_k6_1011111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "automne",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s126_k6_0111111",
+          "file": "a0_p291_reserve/s126_k6_0111111.txt",
+          "n12": 3003,
+          "phrases": 480480,
+          "k_p291": 6,
+          "p291": [
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        },
+        {
+          "label": "a0_p291r_s127_k7_1111111",
+          "file": "a0_p291_reserve/s127_k7_1111111.txt",
+          "n12": 2002,
+          "phrases": 320320,
+          "k_p291": 7,
+          "p291": [
+            "automne",
+            "hiver",
+            "eleve",
+            "silence",
+            "parole",
+            "recevoir",
+            "donner"
+          ]
+        }
+      ],
+      "note": "C(21,12)=293930; ~47M phrases; 128 shards"
+    }
+  ],
+  "dry_run_spotchecks": {
+    "w1_gap/w1_monnaie_pierre.txt": 160,
+    "a0_classic_reserve/pool14.txt": 14560,
+    "a0_classic_noreserve/pool16.txt": 291200,
+    "a0_p291_noreserve/s000_k0_0000000.txt": 291200,
+    "a0_p291_noreserve/s001_k1_1000000.txt": 698880,
+    "a0_p291_noreserve/s127_k7_1111111.txt": 698880
+  }
+}

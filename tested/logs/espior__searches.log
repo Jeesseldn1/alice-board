@@ -1,0 +1,323 @@
+{"time":"2026-11-17 15:22:41 UTC","work":"everand","template":"001_A_fwd_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":5.8,"rc":0,"hit":0}
+{"time":"2026-11-17 15:22:47 UTC","work":"everand","template":"002_A_rev_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":5.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:22:51 UTC","work":"everand","template":"003_A_fwd_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":4.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:22:52 UTC","work":"everand","template":"004_A_rev_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:23:50 UTC","work":"everand","template":"001_A_fwd_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:23:50 UTC","work":"everand","template":"002_A_rev_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:23:51 UTC","work":"everand","template":"003_A_fwd_ch04_p1.txt","family":"A-central","combinations":393120,"seconds":1.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:23:58 UTC","work":"everand","template":"004_A_rev_ch04_p1.txt","family":"A-central","combinations":393120,"seconds":6.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:04 UTC","work":"everand","template":"005_A_fwd_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":5.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:04 UTC","work":"everand","template":"006_A_rev_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:04 UTC","work":"everand","template":"007_A_fwd_ch11_s2.txt","family":"A-central","combinations":393120,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:08 UTC","work":"everand","template":"008_A_rev_ch11_s2.txt","family":"A-central","combinations":393120,"seconds":4.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:15 UTC","work":"everand","template":"009_A_fwd_ch11_p1.txt","family":"A-central","combinations":480480,"seconds":6.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:22 UTC","work":"everand","template":"010_A_rev_ch11_p1.txt","family":"A-central","combinations":480480,"seconds":7.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:28 UTC","work":"everand","template":"011_B_fwd_ch04_s2.txt","family":"B-oly-backup","combinations":131040,"seconds":6.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:39 UTC","work":"everand","template":"012_B_fwd_ch04_p1.txt","family":"B-oly-backup","combinations":5896800,"seconds":10.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:24:50 UTC","work":"everand","template":"013_B_fwd_ch11_s2.txt","family":"B-oly-backup","combinations":5896800,"seconds":10.7,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:00 UTC","work":"everand","template":"014_B_fwd_ch11_p1.txt","family":"B-oly-backup","combinations":7207200,"seconds":9.8,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:00 UTC","work":"everand","template":"015_C_fwd_ch01_p1.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:00 UTC","work":"everand","template":"016_C_rev_ch01_p1.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:00 UTC","work":"everand","template":"017_C_fwd_ch02_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:00 UTC","work":"everand","template":"018_C_rev_ch02_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:01 UTC","work":"everand","template":"019_C_fwd_ch02_p1.txt","family":"C-all-chapters","combinations":393120,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:01 UTC","work":"everand","template":"020_C_rev_ch02_p1.txt","family":"C-all-chapters","combinations":393120,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:01 UTC","work":"everand","template":"021_C_fwd_ch03_p1.txt","family":"C-all-chapters","combinations":244608,"seconds":0.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:02 UTC","work":"everand","template":"022_C_rev_ch03_p1.txt","family":"C-all-chapters","combinations":244608,"seconds":0.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:08 UTC","work":"everand","template":"023_C_fwd_ch05_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":5.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:13 UTC","work":"everand","template":"024_C_rev_ch05_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":5.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:19 UTC","work":"everand","template":"025_C_fwd_ch05_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":5.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:25 UTC","work":"everand","template":"026_C_rev_ch05_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":6.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:31 UTC","work":"everand","template":"027_C_fwd_ch06_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":5.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:37 UTC","work":"everand","template":"028_C_rev_ch06_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":5.7,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:43 UTC","work":"everand","template":"029_C_fwd_ch06_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":6.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:49 UTC","work":"everand","template":"030_C_rev_ch06_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":6.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:25:55 UTC","work":"everand","template":"031_C_fwd_ch07_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":5.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:01 UTC","work":"everand","template":"032_C_rev_ch07_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":5.8,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:08 UTC","work":"everand","template":"033_C_fwd_ch07_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":7.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:16 UTC","work":"everand","template":"034_C_rev_ch07_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":7.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:21 UTC","work":"everand","template":"035_C_fwd_ch08_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":5.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:23 UTC","work":"everand","template":"036_C_rev_ch08_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":1.7,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:23 UTC","work":"everand","template":"037_C_fwd_ch08_p1.txt","family":"C-all-chapters","combinations":576576,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:24 UTC","work":"everand","template":"038_C_rev_ch08_p1.txt","family":"C-all-chapters","combinations":576576,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:24 UTC","work":"everand","template":"039_C_fwd_ch09_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:24 UTC","work":"everand","template":"040_C_rev_ch09_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:30 UTC","work":"everand","template":"041_C_fwd_ch09_p1.txt","family":"C-all-chapters","combinations":1048320,"seconds":6.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:37 UTC","work":"everand","template":"042_C_rev_ch09_p1.txt","family":"C-all-chapters","combinations":1048320,"seconds":7.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:44 UTC","work":"everand","template":"043_C_fwd_ch10_p1.txt","family":"C-all-chapters","combinations":244608,"seconds":6.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:50 UTC","work":"everand","template":"044_C_rev_ch10_p1.txt","family":"C-all-chapters","combinations":244608,"seconds":6.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:52 UTC","work":"everand","template":"045_C_fwd_ch12_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":1.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:53 UTC","work":"everand","template":"046_C_rev_ch12_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:53 UTC","work":"everand","template":"047_C_fwd_ch12_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:53 UTC","work":"everand","template":"048_C_rev_ch12_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:53 UTC","work":"everand","template":"049_C_fwd_ch13_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:26:54 UTC","work":"everand","template":"050_C_rev_ch13_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:00 UTC","work":"everand","template":"051_C_fwd_ch14_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":6.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:06 UTC","work":"everand","template":"052_C_rev_ch14_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":6.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:13 UTC","work":"everand","template":"053_C_fwd_ch14_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":7.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:20 UTC","work":"everand","template":"054_C_rev_ch14_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":6.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:26 UTC","work":"everand","template":"055_C_fwd_ch15_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":6.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:33 UTC","work":"everand","template":"056_C_rev_ch15_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":6.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:39 UTC","work":"everand","template":"057_C_fwd_ch15_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":6.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:45 UTC","work":"everand","template":"058_C_rev_ch15_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":6.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:51 UTC","work":"everand","template":"059_C_fwd_ch16_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":6.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:53 UTC","work":"everand","template":"060_C_rev_ch16_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":1.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:53 UTC","work":"everand","template":"061_C_fwd_ch17_s2.txt","family":"C-all-chapters","combinations":87360,"seconds":0.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:54 UTC","work":"everand","template":"062_C_rev_ch17_s2.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:54 UTC","work":"everand","template":"063_C_fwd_ch17_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:54 UTC","work":"everand","template":"064_C_rev_ch17_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:54 UTC","work":"everand","template":"065_C_fwd_ch18_p1.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:55 UTC","work":"everand","template":"066_C_rev_ch18_p1.txt","family":"C-all-chapters","combinations":87360,"seconds":0.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:55 UTC","work":"everand","template":"067_C_fwd_ch19_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:27:56 UTC","work":"everand","template":"068_C_rev_ch19_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":0.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:05 UTC","work":"everand","template":"069_C_fwd_ch20_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":8.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:10 UTC","work":"everand","template":"070_C_rev_ch20_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":5.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:10 UTC","work":"everand","template":"071_C_fwd_ch21_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:10 UTC","work":"everand","template":"072_C_rev_ch21_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:11 UTC","work":"everand","template":"073_C_fwd_ch21_p1.txt","family":"C-all-chapters","combinations":794976,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:11 UTC","work":"everand","template":"074_C_rev_ch21_p1.txt","family":"C-all-chapters","combinations":794976,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:11 UTC","work":"everand","template":"075_C_fwd_ch22_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:11 UTC","work":"everand","template":"076_C_rev_ch22_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:12 UTC","work":"everand","template":"077_C_fwd_ch22_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:12 UTC","work":"everand","template":"078_C_rev_ch22_p1.txt","family":"C-all-chapters","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:12 UTC","work":"everand","template":"079_C_fwd_ch23_p1.txt","family":"C-all-chapters","combinations":480480,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:12 UTC","work":"everand","template":"080_C_rev_ch23_p1.txt","family":"C-all-chapters","combinations":480480,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:16 UTC","work":"everand","template":"081_C_fwd_ch24_p1.txt","family":"C-all-chapters","combinations":8736,"seconds":3.8,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:22 UTC","work":"everand","template":"082_C_rev_ch24_p1.txt","family":"C-all-chapters","combinations":8736,"seconds":5.9,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:28 UTC","work":"everand","template":"083_C_fwd_ch25_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":6.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:32 UTC","work":"everand","template":"084_C_rev_ch25_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":4.1,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:33 UTC","work":"everand","template":"085_C_fwd_ch25_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:33 UTC","work":"everand","template":"086_C_rev_ch25_p1.txt","family":"C-all-chapters","combinations":183456,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:33 UTC","work":"everand","template":"087_C_fwd_ch26_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:33 UTC","work":"everand","template":"088_C_rev_ch26_s2.txt","family":"C-all-chapters","combinations":26208,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:38 UTC","work":"everand","template":"089_C_fwd_ch26_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":4.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:44 UTC","work":"everand","template":"090_C_rev_ch26_p1.txt","family":"C-all-chapters","combinations":131040,"seconds":6.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:50 UTC","work":"everand","template":"091_C_fwd_ch27_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":6.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:28:57 UTC","work":"everand","template":"092_C_rev_ch27_s2.txt","family":"C-all-chapters","combinations":52416,"seconds":6.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:04 UTC","work":"everand","template":"093_C_fwd_ch27_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":7.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:12 UTC","work":"everand","template":"094_C_rev_ch27_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":7.6,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:18 UTC","work":"everand","template":"095_C_fwd_ch28_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":6.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:24 UTC","work":"everand","template":"096_C_rev_ch28_s2.txt","family":"C-all-chapters","combinations":8736,"seconds":6.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:33 UTC","work":"everand","template":"097_C_fwd_ch28_p1.txt","family":"C-all-chapters","combinations":1048320,"seconds":8.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:41 UTC","work":"everand","template":"098_C_rev_ch28_p1.txt","family":"C-all-chapters","combinations":1048320,"seconds":8.0,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:48 UTC","work":"everand","template":"099_C_fwd_ch29_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":7.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:49 UTC","work":"everand","template":"100_C_rev_ch29_p1.txt","family":"C-all-chapters","combinations":681408,"seconds":1.5,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:50 UTC","work":"everand","template":"101_C_fwd_ch30_s2.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:50 UTC","work":"everand","template":"102_C_rev_ch30_s2.txt","family":"C-all-chapters","combinations":87360,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:50 UTC","work":"everand","template":"103_C_fwd_ch30_p1.txt","family":"C-all-chapters","combinations":576576,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:50 UTC","work":"everand","template":"104_C_rev_ch30_p1.txt","family":"C-all-chapters","combinations":576576,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:51 UTC","work":"everand","template":"105_G_fwd_ch04_s2.txt","family":"G-generic-tail","combinations":104832,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-17 15:29:51 UTC","work":"everand","template":"106_G_fwd_ch11_s2.txt","family":"G-generic-tail","combinations":4717440,"seconds":0.4,"rc":0,"hit":0}
+{"time":"2026-11-17 15:39:34 UTC","work":"duality_cover","template":"001_A_fwd_ch04_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:39:37 UTC","work":"duality_cover","template":"002_A_rev_ch04_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:39:37 UTC","work":"duality_cover","template":"003_A_fwd_ch04_p1.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:39:37 UTC","work":"duality_cover","template":"004_A_rev_ch04_p1.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:39:37 UTC","work":"duality_cover","template":"005_A_fwd_ch11_s1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:39:38 UTC","work":"duality_cover","template":"006_A_rev_ch11_s1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:39:42 UTC","work":"duality_cover","template":"007_A_fwd_ch11_s2.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:39:48 UTC","work":"duality_cover","template":"008_A_rev_ch11_s2.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:39:54 UTC","work":"duality_cover","template":"009_A_fwd_ch11_p1.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 15:40:01 UTC","work":"duality_cover","template":"010_A_rev_ch11_p1.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 15:40:06 UTC","work":"duality_cover","template":"011_B_fwd_ch04_s2.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:40:17 UTC","work":"duality_cover","template":"012_B_fwd_ch04_p1.txt","combinations":5896800,"hit":0}
+{"time":"2026-11-17 15:40:27 UTC","work":"duality_cover","template":"013_B_fwd_ch11_s2.txt","combinations":5896800,"hit":0}
+{"time":"2026-11-17 15:40:31 UTC","work":"duality_cover","template":"014_B_fwd_ch11_p1.txt","combinations":7207200,"hit":0}
+{"time":"2026-11-17 15:40:31 UTC","work":"duality_cover","template":"015_C_fwd_ch01_p1.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:40:31 UTC","work":"duality_cover","template":"016_C_rev_ch01_p1.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:40:31 UTC","work":"duality_cover","template":"017_C_fwd_ch02_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:40:34 UTC","work":"duality_cover","template":"018_C_rev_ch02_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:40:41 UTC","work":"duality_cover","template":"019_C_fwd_ch02_p1.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:40:48 UTC","work":"duality_cover","template":"020_C_rev_ch02_p1.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 15:40:55 UTC","work":"duality_cover","template":"021_C_fwd_ch03_p1.txt","combinations":244608,"hit":0}
+{"time":"2026-11-17 15:41:01 UTC","work":"duality_cover","template":"022_C_rev_ch03_p1.txt","combinations":244608,"hit":0}
+{"time":"2026-11-17 15:41:06 UTC","work":"duality_cover","template":"023_C_fwd_ch05_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:41:12 UTC","work":"duality_cover","template":"024_C_rev_ch05_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:41:18 UTC","work":"duality_cover","template":"025_C_fwd_ch05_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:41:24 UTC","work":"duality_cover","template":"026_C_rev_ch05_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:41:28 UTC","work":"duality_cover","template":"027_C_fwd_ch06_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:41:34 UTC","work":"duality_cover","template":"028_C_rev_ch06_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:41:40 UTC","work":"duality_cover","template":"029_C_fwd_ch06_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:41:47 UTC","work":"duality_cover","template":"030_C_rev_ch06_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:41:50 UTC","work":"duality_cover","template":"031_C_fwd_ch07_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:41:56 UTC","work":"duality_cover","template":"032_C_rev_ch07_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:04 UTC","work":"duality_cover","template":"033_C_fwd_ch07_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:42:11 UTC","work":"duality_cover","template":"034_C_rev_ch07_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:42:13 UTC","work":"duality_cover","template":"035_C_fwd_ch08_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:13 UTC","work":"duality_cover","template":"036_C_rev_ch08_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:20 UTC","work":"duality_cover","template":"037_C_fwd_ch08_p1.txt","combinations":576576,"hit":0}
+{"time":"2026-11-17 15:42:21 UTC","work":"duality_cover","template":"038_C_rev_ch08_p1.txt","combinations":576576,"hit":0}
+{"time":"2026-11-17 15:42:21 UTC","work":"duality_cover","template":"039_C_fwd_ch09_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:22 UTC","work":"duality_cover","template":"040_C_rev_ch09_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:22 UTC","work":"duality_cover","template":"041_C_fwd_ch09_p1.txt","combinations":1048320,"hit":0}
+{"time":"2026-11-17 15:42:22 UTC","work":"duality_cover","template":"042_C_rev_ch09_p1.txt","combinations":1048320,"hit":0}
+{"time":"2026-11-17 15:42:22 UTC","work":"duality_cover","template":"043_C_fwd_ch10_p1.txt","combinations":244608,"hit":0}
+{"time":"2026-11-17 15:42:23 UTC","work":"duality_cover","template":"044_C_rev_ch10_p1.txt","combinations":244608,"hit":0}
+{"time":"2026-11-17 15:42:23 UTC","work":"duality_cover","template":"045_C_fwd_ch12_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:23 UTC","work":"duality_cover","template":"046_C_rev_ch12_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:42:23 UTC","work":"duality_cover","template":"047_C_fwd_ch12_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:42:23 UTC","work":"duality_cover","template":"048_C_rev_ch12_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:42:30 UTC","work":"duality_cover","template":"049_C_fwd_ch13_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:42:36 UTC","work":"duality_cover","template":"050_C_rev_ch13_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:42:42 UTC","work":"duality_cover","template":"051_C_fwd_ch14_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:42:47 UTC","work":"duality_cover","template":"052_C_rev_ch14_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:42:54 UTC","work":"duality_cover","template":"053_C_fwd_ch14_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:43:01 UTC","work":"duality_cover","template":"054_C_rev_ch14_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:43:07 UTC","work":"duality_cover","template":"055_C_fwd_ch15_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:43:12 UTC","work":"duality_cover","template":"056_C_rev_ch15_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:43:19 UTC","work":"duality_cover","template":"057_C_fwd_ch15_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:43:25 UTC","work":"duality_cover","template":"058_C_rev_ch15_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:43:31 UTC","work":"duality_cover","template":"059_C_fwd_ch16_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:37 UTC","work":"duality_cover","template":"060_C_rev_ch16_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:42 UTC","work":"duality_cover","template":"061_C_fwd_ch17_s2.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:43:49 UTC","work":"duality_cover","template":"062_C_rev_ch17_s2.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:43:49 UTC","work":"duality_cover","template":"063_C_fwd_ch17_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:49 UTC","work":"duality_cover","template":"064_C_rev_ch17_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:49 UTC","work":"duality_cover","template":"065_C_fwd_ch18_p1.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:43:49 UTC","work":"duality_cover","template":"066_C_rev_ch18_p1.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:43:50 UTC","work":"duality_cover","template":"067_C_fwd_ch19_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:50 UTC","work":"duality_cover","template":"068_C_rev_ch19_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:43:50 UTC","work":"duality_cover","template":"069_C_fwd_ch20_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:43:50 UTC","work":"duality_cover","template":"070_C_rev_ch20_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:43:51 UTC","work":"duality_cover","template":"071_C_fwd_ch21_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:43:51 UTC","work":"duality_cover","template":"072_C_rev_ch21_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:43:57 UTC","work":"duality_cover","template":"073_C_fwd_ch21_p1.txt","combinations":794976,"hit":0}
+{"time":"2026-11-17 15:44:05 UTC","work":"duality_cover","template":"074_C_rev_ch21_p1.txt","combinations":794976,"hit":0}
+{"time":"2026-11-17 15:44:11 UTC","work":"duality_cover","template":"075_C_fwd_ch22_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:44:17 UTC","work":"duality_cover","template":"076_C_rev_ch22_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:44:23 UTC","work":"duality_cover","template":"077_C_fwd_ch22_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:44:30 UTC","work":"duality_cover","template":"078_C_rev_ch22_p1.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 15:44:37 UTC","work":"duality_cover","template":"079_C_fwd_ch23_p1.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 15:44:43 UTC","work":"duality_cover","template":"080_C_rev_ch23_p1.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 15:44:46 UTC","work":"duality_cover","template":"081_C_fwd_ch24_p1.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:44:46 UTC","work":"duality_cover","template":"082_C_rev_ch24_p1.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"083_C_fwd_ch25_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"084_C_rev_ch25_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"085_C_fwd_ch25_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"086_C_rev_ch25_p1.txt","combinations":183456,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"087_C_fwd_ch26_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:44:47 UTC","work":"duality_cover","template":"088_C_rev_ch26_s2.txt","combinations":26208,"hit":0}
+{"time":"2026-11-17 15:44:48 UTC","work":"duality_cover","template":"089_C_fwd_ch26_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:44:48 UTC","work":"duality_cover","template":"090_C_rev_ch26_p1.txt","combinations":131040,"hit":0}
+{"time":"2026-11-17 15:44:48 UTC","work":"duality_cover","template":"091_C_fwd_ch27_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:44:50 UTC","work":"duality_cover","template":"092_C_rev_ch27_s2.txt","combinations":52416,"hit":0}
+{"time":"2026-11-17 15:44:52 UTC","work":"duality_cover","template":"093_C_fwd_ch27_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:44:54 UTC","work":"duality_cover","template":"094_C_rev_ch27_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:44:54 UTC","work":"duality_cover","template":"095_C_fwd_ch28_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:44:56 UTC","work":"duality_cover","template":"096_C_rev_ch28_s2.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 15:44:56 UTC","work":"duality_cover","template":"097_C_fwd_ch28_p1.txt","combinations":1048320,"hit":0}
+{"time":"2026-11-17 15:44:58 UTC","work":"duality_cover","template":"098_C_rev_ch28_p1.txt","combinations":1048320,"hit":0}
+{"time":"2026-11-17 15:44:58 UTC","work":"duality_cover","template":"099_C_fwd_ch29_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:44:58 UTC","work":"duality_cover","template":"100_C_rev_ch29_p1.txt","combinations":681408,"hit":0}
+{"time":"2026-11-17 15:45:04 UTC","work":"duality_cover","template":"101_C_fwd_ch30_s2.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:45:04 UTC","work":"duality_cover","template":"102_C_rev_ch30_s2.txt","combinations":87360,"hit":0}
+{"time":"2026-11-17 15:45:04 UTC","work":"duality_cover","template":"103_C_fwd_ch30_p1.txt","combinations":576576,"hit":0}
+{"time":"2026-11-17 15:45:09 UTC","work":"duality_cover","template":"104_C_rev_ch30_p1.txt","combinations":576576,"hit":0}
+{"time":"2026-11-17 15:45:10 UTC","work":"duality_cover","template":"105_G_fwd_ch04_s2.txt","combinations":104832,"hit":0}
+{"time":"2026-11-17 15:45:11 UTC","work":"duality_cover","template":"106_G_fwd_ch11_s2.txt","combinations":4717440,"hit":0}
+{"time":"2026-11-17 16:08:41 UTC","work":"attr8_dual","template":"001_A_fwd_ch04_s2_cov-energie-monnaie.txt","combinations":336,"hit":0}
+{"time":"2026-11-17 16:08:46 UTC","work":"attr8_dual","template":"001_A_fwd_ch04_s2_cov-monnaie-pierre.txt","combinations":336,"hit":0}
+{"time":"2026-11-17 16:08:51 UTC","work":"attr8_dual","template":"002_A_rev_ch04_s2_cov-energie-monnaie.txt","combinations":336,"hit":0}
+{"time":"2026-11-17 16:08:51 UTC","work":"attr8_dual","template":"002_A_rev_ch04_s2_cov-monnaie-pierre.txt","combinations":336,"hit":0}
+{"time":"2026-11-17 16:08:51 UTC","work":"attr8_dual","template":"003_A_fwd_ch04_p1_cov-energie-monnaie.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:08:51 UTC","work":"attr8_dual","template":"003_A_fwd_ch04_p1_cov-monnaie-pierre.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:08:55 UTC","work":"attr8_dual","template":"004_A_rev_ch04_p1_cov-energie-monnaie.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:00 UTC","work":"attr8_dual","template":"004_A_rev_ch04_p1_cov-monnaie-pierre.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:02 UTC","work":"attr8_dual","template":"005_A_fwd_ch11_s1_cov-energie-monnaie.txt","combinations":12096,"hit":0}
+{"time":"2026-11-17 16:09:02 UTC","work":"attr8_dual","template":"005_A_fwd_ch11_s1_cov-monnaie-pierre.txt","combinations":12096,"hit":0}
+{"time":"2026-11-17 16:09:06 UTC","work":"attr8_dual","template":"006_A_rev_ch11_s1_cov-energie-monnaie.txt","combinations":12096,"hit":0}
+{"time":"2026-11-17 16:09:11 UTC","work":"attr8_dual","template":"006_A_rev_ch11_s1_cov-monnaie-pierre.txt","combinations":12096,"hit":0}
+{"time":"2026-11-17 16:09:13 UTC","work":"attr8_dual","template":"007_A_fwd_ch11_s2_cov-energie-monnaie.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:14 UTC","work":"attr8_dual","template":"007_A_fwd_ch11_s2_cov-monnaie-pierre.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:14 UTC","work":"attr8_dual","template":"008_A_rev_ch11_s2_cov-energie-monnaie.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:17 UTC","work":"attr8_dual","template":"008_A_rev_ch11_s2_cov-monnaie-pierre.txt","combinations":15120,"hit":0}
+{"time":"2026-11-17 16:09:22 UTC","work":"attr8_dual","template":"009_A_fwd_ch11_p1_cov-energie-monnaie.txt","combinations":18480,"hit":0}
+{"time":"2026-11-17 16:09:28 UTC","work":"attr8_dual","template":"009_A_fwd_ch11_p1_cov-monnaie-pierre.txt","combinations":18480,"hit":0}
+{"time":"2026-11-17 16:09:33 UTC","work":"attr8_dual","template":"010_A_rev_ch11_p1_cov-energie-monnaie.txt","combinations":18480,"hit":0}
+{"time":"2026-11-17 16:09:39 UTC","work":"attr8_dual","template":"010_A_rev_ch11_p1_cov-monnaie-pierre.txt","combinations":18480,"hit":0}
+{"time":"2026-11-17 19:16:47 UTC","work":"ranksort","template":"ranksort_asc_001_ch04_s2_cov-energie-monnaie.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 19:16:50 UTC","work":"ranksort","template":"ranksort_asc_001_ch04_s2_cov-monnaie-pierre.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 19:16:52 UTC","work":"ranksort","template":"ranksort_asc_003_ch04_p1_cov-energie-monnaie.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:16:52 UTC","work":"ranksort","template":"ranksort_asc_003_ch04_p1_cov-monnaie-pierre.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:16:52 UTC","work":"ranksort","template":"ranksort_asc_005_ch11_s1_cov-energie-monnaie.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 19:16:52 UTC","work":"ranksort","template":"ranksort_asc_005_ch11_s1_cov-monnaie-pierre.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 19:16:53 UTC","work":"ranksort","template":"ranksort_asc_007_ch11_s2_cov-energie-monnaie.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:16:53 UTC","work":"ranksort","template":"ranksort_asc_007_ch11_s2_cov-monnaie-pierre.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:16:54 UTC","work":"ranksort","template":"ranksort_asc_009_ch11_p1_cov-energie-monnaie.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 19:17:02 UTC","work":"ranksort","template":"ranksort_asc_009_ch11_p1_cov-monnaie-pierre.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 19:17:02 UTC","work":"ranksort","template":"ranksort_desc_001_ch04_s2_cov-energie-monnaie.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 19:17:06 UTC","work":"ranksort","template":"ranksort_desc_001_ch04_s2_cov-monnaie-pierre.txt","combinations":8736,"hit":0}
+{"time":"2026-11-17 19:17:14 UTC","work":"ranksort","template":"ranksort_desc_003_ch04_p1_cov-energie-monnaie.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:17:21 UTC","work":"ranksort","template":"ranksort_desc_003_ch04_p1_cov-monnaie-pierre.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:17:28 UTC","work":"ranksort","template":"ranksort_desc_005_ch11_s1_cov-energie-monnaie.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 19:17:36 UTC","work":"ranksort","template":"ranksort_desc_005_ch11_s1_cov-monnaie-pierre.txt","combinations":314496,"hit":0}
+{"time":"2026-11-17 19:17:43 UTC","work":"ranksort","template":"ranksort_desc_007_ch11_s2_cov-energie-monnaie.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:17:50 UTC","work":"ranksort","template":"ranksort_desc_007_ch11_s2_cov-monnaie-pierre.txt","combinations":393120,"hit":0}
+{"time":"2026-11-17 19:17:57 UTC","work":"ranksort","template":"ranksort_desc_009_ch11_p1_cov-energie-monnaie.txt","combinations":480480,"hit":0}
+{"time":"2026-11-17 19:18:05 UTC","work":"ranksort","template":"ranksort_desc_009_ch11_p1_cov-monnaie-pierre.txt","combinations":480480,"hit":0}
+{"time":"2026-11-18 19:33:59 UTC","work":"everand","template":"001_A_fwd_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":0.3,"rc":0,"hit":0}
+{"time":"2026-11-18 19:34:00 UTC","work":"everand","template":"002_A_rev_ch04_s2.txt","family":"A-central","combinations":8736,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-18 19:34:00 UTC","work":"everand","template":"003_A_fwd_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-18 19:34:00 UTC","work":"everand","template":"004_A_rev_ch11_s1.txt","family":"A-central","combinations":314496,"seconds":0.2,"rc":0,"hit":0}
+{"time":"2026-11-19 05:12:30 UTC","batch":"trinity_2026-11-19","template":"A1_ch4_norepeat.txt","label":"A1_ch4_norepeat","combinations":37440,"checksum_hits":0,"seconds":0.34,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:30 UTC","batch":"trinity_2026-11-19","template":"A3_ch4_olympic_all.txt","label":"A3_ch4_olympic_all","combinations":144000,"checksum_hits":0,"seconds":0.17,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:31 UTC","batch":"trinity_2026-11-19","template":"A2_ch11_alt.txt","label":"A2_ch11_alt","combinations":2695680,"checksum_hits":0,"seconds":0.28,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:31 UTC","batch":"trinity_2026-11-19","template":"B1_citoyen_oaw.txt","label":"B1_citoyen_oaw","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:31 UTC","batch":"trinity_2026-11-19","template":"B1_citoyen_any8.txt","label":"B1_citoyen_any8","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:31 UTC","batch":"trinity_2026-11-19","template":"B2_soleil_oaw.txt","label":"B2_soleil_oaw","combinations":1,"checksum_hits":0,"seconds":0.15,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:31 UTC","batch":"trinity_2026-11-19","template":"B2_soleil_any8.txt","label":"B2_soleil_any8","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:32 UTC","batch":"trinity_2026-11-19","template":"B3_peuple_oaw.txt","label":"B3_peuple_oaw","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:32 UTC","batch":"trinity_2026-11-19","template":"B3_peuple_any8.txt","label":"B3_peuple_any8","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:32 UTC","batch":"trinity_2026-11-19","template":"B4_energie_oaw.txt","label":"B4_energie_oaw","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time":"2026-11-19 05:12:32 UTC","batch":"trinity_2026-11-19","template":"B4_energie_any8.txt","label":"B4_energie_any8","combinations":1,"checksum_hits":0,"seconds":0.16,"rc":0,"address_match":false}
+{"time": "2026-11-19 05:12:32 UTC", "batch": "trinity_2026-11-19", "template": "B1_citoyen_validlast", "label": "B1_citoyen_validlast", "combinations": 1, "checksum_hits": 0, "valid_last_count": 8, "author_eight_match": false, "seconds": 0.03, "address_match": false}
+{"time": "2026-11-19 05:12:32 UTC", "batch": "trinity_2026-11-19", "template": "B2_soleil_validlast", "label": "B2_soleil_validlast", "combinations": 1, "checksum_hits": 0, "valid_last_count": 8, "author_eight_match": false, "seconds": 0.022, "address_match": false}
+{"time": "2026-11-19 05:12:32 UTC", "batch": "trinity_2026-11-19", "template": "B3_peuple_validlast", "label": "B3_peuple_validlast", "combinations": 1, "checksum_hits": 0, "valid_last_count": 8, "author_eight_match": false, "seconds": 0.022, "address_match": false}
+{"time": "2026-11-19 05:12:32 UTC", "batch": "trinity_2026-11-19", "template": "B4_energie_validlast", "label": "B4_energie_validlast", "combinations": 1, "checksum_hits": 0, "valid_last_count": 8, "author_eight_match": false, "seconds": 0.021, "address_match": false}
+{"time": "2026-11-19 06:43:47 UTC", "batch": "hand_solve_2026-11-19", "template": "G1_vision_vitesse.txt", "label": "G1_vision_vitesse", "combinations": 40, "tested": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.102, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 06:43:47 UTC", "batch": "hand_solve_2026-11-19", "template": "G2_vitesse_vision.txt", "label": "G2_vitesse_vision", "combinations": 40, "tested": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.102, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 06:43:47 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "total_combos": 80, "tested": 80, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 0.205}
+{"time": "2026-11-19 06:48:14 UTC", "batch": "hand_solve_2026-11-19", "template": "G3_ch4_swapped.txt", "label": "G3_ch4_swapped", "combinations": 40, "tested": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.097, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 06:48:14 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G3_ch4_swapped", "total_combos": 40, "tested": 40, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 0.097}
+{"time": "2026-11-19 07:18:22 UTC", "batch": "hand_solve_2026-11-19", "template": "G4a_monnaie_piece.txt", "label": "G4a_monnaie_piece", "combinations": 520, "tested": 520, "checksum_required": false, "valid_checksum_count": 2, "seconds": 1.27, "rc": 0, "address_match": false, "hit_count": 0, "dropped_words": null, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 07:18:23 UTC", "batch": "hand_solve_2026-11-19", "template": "G4b_piece_metal.txt", "label": "G4b_piece_metal", "combinations": 520, "tested": 520, "checksum_required": false, "valid_checksum_count": 1, "seconds": 1.25, "rc": 0, "address_match": false, "hit_count": 0, "dropped_words": null, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 07:18:23 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G4_ch11", "total_combos": 1040, "tested": 1040, "checksum_required": false, "address_match": false, "hit_info": null, "seconds": 2.534}
+{"time": "2026-11-19 08:01:04 UTC", "batch": "hand_solve_2026-11-19", "template": "G5a_pic_perms.txt", "label": "G5a_pic_perms", "combinations": 1920, "tested": 1920, "checksum_required": false, "valid_checksum_count": 9, "seconds": 5.064, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:01:09 UTC", "batch": "hand_solve_2026-11-19", "template": "G5b_pic_perms_swapped.txt", "label": "G5b_pic_perms_swapped", "combinations": 1920, "tested": 1920, "checksum_required": false, "valid_checksum_count": 11, "seconds": 5.076, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:01:09 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G5_pic_perms", "total_combos": 3840, "tested": 3840, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 10.148}
+{"time": "2026-11-19 08:06:50 UTC", "batch": "hand_solve_2026-11-19", "template": "G6a_utopie_vision.txt", "label": "G6a_utopie_vision", "combinations": 40, "tested": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.101, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:06:50 UTC", "batch": "hand_solve_2026-11-19", "template": "G6b_utopie_vitesse.txt", "label": "G6b_utopie_vitesse", "combinations": 40, "tested": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.099, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:06:50 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G6_utopie", "total_combos": 80, "tested": 80, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 0.201}
+{"time": "2026-11-19 08:12:58 UTC", "batch": "hand_solve_2026-11-19", "template": "G7_olympic_years.txt", "label": "G7_olympic_years", "combinations": 65600, "tested": 65600, "checksum_required": false, "valid_checksum_count": 249, "seconds": 168.642, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:12:58 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G7_olympic_years", "total_combos": 65600, "tested": 65600, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 168.642}
+{"time": "2026-11-19 08:20:15 UTC", "batch": "hand_solve_2026-11-19", "template": "G8_repeats_1819.txt", "label": "G8_repeats_1819", "combinations": 137760, "tested": 72160, "skipped_already_in_G7": 65600, "checksum_required": false, "valid_checksum_count": 274, "seconds": 182.524, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 08:20:15 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G8_repeats_1819", "total_combos": 137760, "tested": 72160, "skipped_already_in_G7": 65600, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 182.524}
+{"time": "2026-11-19 09:24:51 UTC", "batch": "hand_solve_2026-11-19", "template": "G9a_cover_first_backtext.txt", "template_sha": "df2e67cf803a", "label": "G9a_cover_first_backtext", "combinations": 240, "tested": 240, "skipped_already_tested": 0, "new_only": 240, "checksum_required": false, "valid_checksum_count": 1, "seconds": 0.603, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 09:24:52 UTC", "batch": "hand_solve_2026-11-19", "template": "G9b_energie_monnaie.txt", "template_sha": "1f8e5502e848", "label": "G9b_energie_monnaie", "combinations": 20, "tested": 20, "skipped_already_tested": 0, "new_only": 20, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.049, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 09:24:52 UTC", "batch": "hand_solve_2026-11-19", "template": "G9c_monnaie_pierre.txt", "template_sha": "d5c01169dd55", "label": "G9c_monnaie_pierre", "combinations": 40, "tested": 40, "skipped_already_tested": 0, "new_only": 40, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.103, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 09:25:07 UTC", "batch": "hand_solve_2026-11-19", "template": "G10_gap_1112.txt", "template_sha": "7ccea4f2235f", "label": "G10_gap_1112", "combinations": 6240, "tested": 6240, "skipped_already_tested": 0, "new_only": 6240, "checksum_required": false, "valid_checksum_count": 27, "seconds": 15.419, "rc": 0, "address_match": false, "engine": "python-derive_addresses"}
+{"time": "2026-11-19 09:25:07 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G9_cover_first", "total_combos": 300, "tested": 300, "skipped_already_tested": 0, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 0.755, "valid_checksum_count": 1}
+{"time": "2026-11-19 09:25:07 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G10_gap_1112", "total_combos": 6240, "tested": 6240, "skipped_already_tested": 0, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 15.419, "valid_checksum_count": 27}
+{"time": "2026-11-19 09:48:51 UTC", "batch": "hand_solve_2026-11-19", "template": "G11_word17_book558.txt", "template_sha": "d16b62fde741", "label": "G11_word17_book558", "combinations": 22320, "tested": 22280, "skipped_already_tested": 40, "new_only": 22280, "checksum_required": false, "valid_checksum_count": 91, "seconds": 55.208, "rc": 0, "address_match": false, "engine": "python-derive_addresses", "pool_size": 558}
+{"time": "2026-11-19 09:48:51 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G11_word17_book558", "total_combos": 22320, "tested": 22280, "skipped_already_tested": 40, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 55.208, "valid_checksum_count": 91, "pool_size": 558}
+{"time": "2026-11-19 10:08:08 UTC", "batch": "hand_solve_2026-11-19", "template": "G13_pair1819_book558.txt", "template_sha": "98fbbe23446f", "label": "G13_pair1819_book558", "combinations": 311364, "tested": 311322, "skipped_already_tested": 42, "new_only": 311322, "checksum_required": false, "valid_checksum_count": 1218, "seconds": 775.162, "rc": 0, "address_match": false, "engine": "python-derive_addresses", "pool_size": 558}
+{"time": "2026-11-19 10:33:37 UTC", "batch": "hand_solve_2026-11-19", "template": "G12_pair1516_book558.txt", "template_sha": "7e698832f79d", "label": "G12_pair1516_book558", "combinations": 622728, "tested": 622616, "skipped_already_tested": 112, "new_only": 622616, "checksum_required": false, "valid_checksum_count": 2446, "seconds": 1528.809, "rc": 0, "address_match": false, "engine": "python-derive_addresses", "pool_size": 558}
+{"time": "2026-11-19 10:33:37 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G13_pair1819_book558", "total_combos": 311364, "tested": 311322, "skipped_already_tested": 42, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 775.162, "valid_checksum_count": 1218, "pool_size": 558}
+{"time": "2026-11-19 10:33:37 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G12_pair1516_book558", "total_combos": 622728, "tested": 622616, "skipped_already_tested": 112, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 1528.809, "valid_checksum_count": 2446, "pool_size": 558}
+{"time": "2026-11-19 12:05:23 UTC", "batch": "hand_solve_2026-11-19", "template": "G14_cluepool_cross.txt", "template_sha": "ca309d842255", "label": "G14_cluepool_cross", "combinations": 144060, "tested": 139351, "skipped_already_tested": 4709, "new_only": 139351, "checksum_required": false, "valid_checksum_count": 533, "seconds": 347.629, "rc": 0, "address_match": false, "engine": "python-derive_addresses", "p3_size": 7, "p4_size": 30, "p5_size": 7}
+{"time": "2026-11-19 12:05:23 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G14_cluepool_cross", "total_combos": 144060, "tested": 139351, "skipped_already_tested": 4709, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 347.629, "valid_checksum_count": 533, "p3_size": 7, "p4_size": 30, "p5_size": 7}
+{"time": "2026-11-19 12:40:51 UTC", "batch": "hand_solve_2026-11-19", "template": "G15_nopool_1112.txt", "template_sha": "f6de9dabeaf3", "label": "G15a_r3_nopool_1112", "combinations": 1310440, "tested": 1310440, "skipped_already_tested": 0, "new_only": 1310440, "checksum_required": false, "valid_checksum_count": 5173, "seconds": 460.097, "rc": 0, "address_match": false, "engine": "python-derive_addresses-mp7", "workers": 7, "nopool_size": 446, "r3_nopool_size": 181, "phase_pairs": 32761}
+{"time": "2026-11-19 13:20:11 UTC", "batch": "hand_solve_2026-11-19", "template": "G15_nopool_1112.txt", "template_sha": "f6de9dabeaf3", "label": "G15b_nopool446_rest_1112", "combinations": 6646200, "tested": 6646200, "skipped_already_tested": 0, "new_only": 6646200, "checksum_required": false, "valid_checksum_count": 25991, "seconds": 2360.237, "rc": 0, "address_match": false, "engine": "python-derive_addresses-mp7", "workers": 7, "nopool_size": 446, "r3_nopool_size": 181, "phase_pairs": 166155}
+{"time": "2026-11-19 13:20:11 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G15a_r3_nopool_1112", "total_combos": 1310440, "tested": 1310440, "skipped_already_tested": 0, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 460.097, "valid_checksum_count": 5173, "workers": 7, "nopool_size": 446, "r3_nopool_size": 181}
+{"time": "2026-11-19 13:20:11 UTC", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G15b_nopool446_rest_1112", "total_combos": 6646200, "tested": 6646200, "skipped_already_tested": 0, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 2360.237, "valid_checksum_count": 25991, "workers": 7, "nopool_size": 446, "r3_nopool_size": 181}
+{"time": "2026-11-19 15:31:10 UTC", "sgt_time": "2026-11-19 23:31:10 SGT", "batch": "hand_solve_2026-11-19", "template": "G18_libre_title.txt", "template_sha": "ecc9b797560b", "label": "G18_libre_title", "combinations": 32, "tested": 28, "skipped_already_tested": 4, "new_only": 28, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.085, "rc": 0, "address_match": false, "engine": "python-derive_addresses", "workers": 1, "found_secret": false}
+{"time": "2026-11-19 15:31:10 UTC", "sgt_time": "2026-11-19 23:31:10 SGT", "sgt_started": "2026-11-19 23:31:08 SGT", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G18_libre_title", "total_combos": 32, "tested": 28, "skipped_already_tested": 4, "new_only": 28, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 0.085, "valid_checksum_count": 0, "workers": 1, "found_secret": false}
+{"time": "2026-11-19 23:36:47 SGT", "finished_sgt": "2026-11-19 23:36:47 SGT", "batch": "hand_solve_2026-11-19", "template": "G16_pair1516_nopool446.txt", "template_sha": "510835cd2cb9", "label": "G16_pair1516_nopool446", "combinations": 7956640, "tested": 7558808, "skipped_already_tested": 397832, "new_only": 7558808, "checksum_required": false, "valid_checksum_count": 29363, "seconds": 5954.467, "rc": 0, "address_match": false, "engine": "python-derive_addresses-mp7", "workers": 7, "nopool_size": 446, "chunks": 28}
+{"time": "2026-11-19 23:36:47 SGT", "batch": "hand_solve_2026-11-19", "summary": true, "subset": "G16_pair1516_nopool446", "total_combos": 7956640, "tested": 7558808, "skipped_already_tested": 397832, "checksum_required": false, "address_match": false, "hit_group": null, "seconds": 5954.467, "valid_checksum_count": 29363, "workers": 7, "nopool_size": 446, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:26:49 SGT", "sgt_started": "2026-11-20 14:26:38 SGT", "sgt_finished": "2026-11-20 14:26:49 SGT", "batch": "hand_solve_2026-11-19", "template": "G18_user_rule.txt", "template_sha": "d2c28342c4db", "label": "G18_user_rule", "combinations": 22800, "tested": 22800, "skipped_already_tested": 0, "new_only": 22800, "prefixes_unique": 285, "per_set_new_prefixes": {"U1": 2, "U-all": 36, "U-min": 2, "ClaudeA": 35, "ClaudeB": 210}, "per_set_listed": {"U1": 2, "U-all": 58, "U-min": 2, "ClaudeA": 39, "ClaudeB": 273}, "per_set_unique_local": {"U1": 2, "U-all": 38, "U-min": 2, "ClaudeA": 35, "ClaudeB": 245}, "checksum_required": false, "valid_checksum_count": 90, "seconds": 8.075, "rc": 0, "address_match": false, "engine": "python-derive_addresses-mp7", "workers": 7, "found_secret": false}
+{"time": "2026-11-20 14:38:15 SGT", "batch": "hand_solve_2026-11-19", "label": "G19A", "combinations": 65600, "tested": 65600, "checksum_required": false, "valid_checksum_count": 249, "seconds": 24.226, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:38:16 SGT", "batch": "hand_solve_2026-11-19", "label": "G19B", "combinations": 168, "tested": 168, "checksum_required": false, "valid_checksum_count": 0, "seconds": 0.442, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:39:03 SGT", "batch": "hand_solve_2026-11-19", "label": "G19C", "combinations": 137760, "tested": 137760, "checksum_required": false, "valid_checksum_count": 523, "seconds": 47.767, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:46:10 SGT", "batch": "hand_solve_2026-11-19", "label": "G20P1", "combinations": 116160, "tested": 116160, "checksum_required": false, "valid_checksum_count": 470, "seconds": 40.361, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:48:57 SGT", "batch": "hand_solve_2026-11-19", "label": "G20P2", "combinations": 475200, "tested": 475200, "checksum_required": false, "valid_checksum_count": 1798, "seconds": 166.351, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 14:54:25 SGT", "batch": "hand_solve_2026-11-19", "label": "G21P1", "combinations": 204960, "tested": 204960, "checksum_required": false, "valid_checksum_count": 769, "seconds": 72.134, "address_match": false, "engine": "python-derive_addresses-mp7"}
+{"time": "2026-11-20 15:00:00 SGT", "batch": "hand_solve_2026-11-19", "label": "G21P2", "combinations": 960960, "tested": 960960, "checksum_required": false, "valid_checksum_count": 3790, "seconds": 335.041, "address_match": false, "engine": "python-derive_addresses-mp7"}

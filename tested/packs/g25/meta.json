@@ -1,0 +1,141 @@
+{
+  "h1_banned_plurals": [
+    "achat",
+    "animal",
+    "million",
+    "minute",
+    "noble",
+    "opinion",
+    "outil",
+    "passion"
+  ],
+  "h1_counts": {
+    "17": [
+      "echelle"
+    ],
+    "37": [
+      "libre"
+    ],
+    "41": [
+      "sequence"
+    ],
+    "50": [
+      "nombreux"
+    ],
+    "95": [
+      "ampleur"
+    ],
+    "116": [
+      "fossile",
+      "manuel",
+      "physique"
+    ],
+    "151": [
+      "bilan"
+    ],
+    "158": [
+      "indice",
+      "baguette",
+      "acheter"
+    ],
+    "165": [
+      "pluie",
+      "soleil"
+    ],
+    "244": [
+      "joindre",
+      "metier"
+    ]
+  },
+  "h1_rosters": 30,
+  "h3_unique": 97,
+  "t4_pairs": 20,
+  "t5_pairs": 86,
+  "oly_years": [
+    1896,
+    1900,
+    1904,
+    1908,
+    1912,
+    1920,
+    1924,
+    1928,
+    1932,
+    1936,
+    1948,
+    1952,
+    1956,
+    1960,
+    1964,
+    1968,
+    1972,
+    1976,
+    1980,
+    1984,
+    1988,
+    1992,
+    1994,
+    1996,
+    1998,
+    2000,
+    2002,
+    2004,
+    2006,
+    2008,
+    2010,
+    2012,
+    2014,
+    2016,
+    2018,
+    2020,
+    2022,
+    2024,
+    2026,
+    2028,
+    2030,
+    2032,
+    2034,
+    2036,
+    2038,
+    2040,
+    2042,
+    2044,
+    2046,
+    2048
+  ],
+  "oly_n": 50,
+  "slot17_n": 623,
+  "tests": {
+    "t1": {
+      "templates": 30,
+      "prefixes": 30,
+      "phrase_formula": "30 \u00d7 2(cover) \u00d7 2(vv) \u00d7 20(som) \u00d7 1(2021) = 2400"
+    },
+    "t4": {
+      "templates": 600,
+      "pairs_2021": 20,
+      "phrase_formula": "30 \u00d7 2 \u00d7 2 \u00d7 20 \u00d7 20 = 48000"
+    },
+    "t2": {
+      "templates": 97,
+      "phrase_formula": "97 \u00d7 2 \u00d7 2 \u00d7 20 = 7760"
+    },
+    "t5": {
+      "templates": 2580,
+      "pairs_2021": 86,
+      "phrase_formula": "30 \u00d7 2 \u00d7 2 \u00d7 20 \u00d7 86 = 206400"
+    },
+    "t7": {
+      "templates": 30,
+      "slot17": 623,
+      "phrase_formula": "30 \u00d7 2 \u00d7 2 \u00d7 20 \u00d7 623 = 1495200"
+    },
+    "t6": {
+      "templates": 30,
+      "oly_years": 50,
+      "oly_pairs": 2450,
+      "sommaire": 49,
+      "phrase_formula": "30 \u00d7 2(cover) \u00d7 2450(oly) \u00d7 49(som) \u00d7 1(2021) = 7203000"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+1-12: seq energie libre | mesure nombreux | silence parole automne donner recevoir | bilan | baguette travail | achat
+13-14: perm energie monnaie
+15-16: pick olympic
+17: pierre alchimie
+18-19: pick monnaie progres amour bonheur science energie
+20-21: pick piece metal
+22: en:open
+23: en:always
+24: win

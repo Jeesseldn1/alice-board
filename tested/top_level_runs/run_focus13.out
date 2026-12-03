@@ -1,0 +1,81 @@
+start 2026-11-17 18:54:02 SGT  templates: 26
+== t/w300_drop01_echelle.txt
+total combinations: 146160
+finished. hits: 0  (2 s, engine: C)
+== t/w300_drop02_libre.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop03_fossile.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop04_manuel.txt
+total combinations: 146160
+finished. hits: 0  (0 s, engine: C)
+== t/w300_drop05_physique.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop06_bilan.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop07_indice.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop08_baguette.txt
+total combinations: 146160
+finished. hits: 0  (0 s, engine: C)
+== t/w300_drop09_acheter.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop10_pluie.txt
+total combinations: 146160
+finished. hits: 0  (0 s, engine: C)
+== t/w300_drop11_soleil.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop12_joindre.txt
+total combinations: 146160
+finished. hits: 0  (1 s, engine: C)
+== t/w300_drop13_metier.txt
+total combinations: 146160
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop01_echelle.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop02_libre.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop03_fossile.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop04_manuel.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop05_physique.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop06_bilan.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== t/page_drop07_indice.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop08_baguette.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop09_acheter.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop10_pluie.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop11_soleil.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== t/page_drop12_joindre.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== t/page_drop13_metier.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+end 2026-11-17 18:54:32 SGT
+ALLDONE

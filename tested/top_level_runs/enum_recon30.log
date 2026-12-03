@@ -1,0 +1,17 @@
+H1|credits=IN|scope=global: sets=6 unique=6 launch=0 later=6
+H1|credits=IN|scope=subset: sets=9 unique=9 launch=0 later=9
+H1|credits=OUT|scope=global: sets=7 unique=7 launch=0 later=7
+H1|credits=OUT|scope=subset: sets=3 unique=3 launch=0 later=3
+tight|credits=IN|scope=global: sets=0 unique=0 launch=0 later=0
+tight|credits=IN|scope=subset: sets=5 unique=5 launch=0 later=5
+tight|credits=OUT|scope=global: sets=0 unique=0 launch=0 later=0
+tight|credits=OUT|scope=subset: sets=13 unique=13 launch=0 later=13
+USER|credits=IN|scope=global: sets=10 unique=10 launch=0 later=10
+USER|credits=IN|scope=subset: sets=19 unique=19 launch=0 later=19
+USER|credits=OUT|scope=global: sets=10 unique=10 launch=0 later=10
+USER|credits=OUT|scope=subset: sets=19 unique=19 launch=0 later=19
+loose|credits=IN|scope=global: sets=40 unique=40 launch=1 later=39
+loose|credits=IN|scope=subset: sets=79 unique=79 launch=1 later=78
+loose|credits=OUT|scope=global: sets=35 unique=35 launch=0 later=35
+loose|credits=OUT|scope=subset: sets=52 unique=52 launch=0 later=52
+wrote enum_recon30_out.json

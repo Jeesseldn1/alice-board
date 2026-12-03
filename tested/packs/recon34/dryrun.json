@@ -1,0 +1,19 @@
+{
+  "by_fam": {
+    "g35": {
+      "n_tpl": 231,
+      "phrases": 554400
+    },
+    "g23": {
+      "n_tpl": 35,
+      "phrases": 739200
+    },
+    "g25": {
+      "n_tpl": 1155,
+      "phrases": 813120
+    }
+  },
+  "grand_total": 2106720,
+  "fail": [],
+  "n_files": 1421
+}

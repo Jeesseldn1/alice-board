@@ -1,0 +1,23 @@
+{
+  "by_fam": {
+    "f2": {
+      "n_tpl": 83,
+      "phrases": 298800
+    },
+    "f3": {
+      "n_tpl": 83,
+      "phrases": 199200
+    },
+    "f4": {
+      "n_tpl": 1826,
+      "phrases": 7304
+    },
+    "f5": {
+      "n_tpl": 2739,
+      "phrases": 219120
+    }
+  },
+  "grand_total": 724424,
+  "fail": [],
+  "n_files": 4731
+}

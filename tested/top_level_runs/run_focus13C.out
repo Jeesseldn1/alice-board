@@ -1,0 +1,42 @@
+start 2026-11-17 18:59:43 SGT  templates: 13
+== tC/C_drop01_echelle.txt
+total combinations: 1696800
+finished. hits: 0  (3 s, engine: C)
+== tC/C_drop02_libre.txt
+total combinations: 1696800
+finished. hits: 0  (0 s, engine: C)
+== tC/C_drop03_fossile.txt
+total combinations: 1696800
+finished. hits: 0  (0 s, engine: C)
+== tC/C_drop04_manuel.txt
+total combinations: 1696800
+finished. hits: 0  (1 s, engine: C)
+== tC/C_drop05_physique.txt
+total combinations: 1696800
+finished. hits: 0  (4 s, engine: C)
+== tC/C_drop06_bilan.txt
+total combinations: 1696800
+finished. hits: 0  (4 s, engine: C)
+== tC/C_drop07_indice.txt
+total combinations: 1696800
+finished. hits: 0  (1 s, engine: C)
+== tC/C_drop08_baguette.txt
+total combinations: 1696800
+finished. hits: 0  (3 s, engine: C)
+== tC/C_drop09_acheter.txt
+total combinations: 1696800
+finished. hits: 0  (1 s, engine: C)
+== tC/C_drop10_pluie.txt
+total combinations: 1696800
+finished. hits: 0  (2 s, engine: C)
+== tC/C_drop11_soleil.txt
+total combinations: 1696800
+finished. hits: 0  (4 s, engine: C)
+== tC/C_drop12_joindre.txt
+total combinations: 1696800
+finished. hits: 0  (1 s, engine: C)
+== tC/C_drop13_metier.txt
+total combinations: 1696800
+finished. hits: 0  (0 s, engine: C)
+end 2026-11-17 19:00:16 SGT
+ALLDONE

@@ -1,0 +1,311 @@
+{
+  "pack": "g26a",
+  "built": "2026-11-22 Asia/Singapore (UTC+8)",
+  "note": "T7' skipped (99-word name list subset of finished G25-T7). G25-T6 already covered author years against locked energie physique; new value is opening 20-21.",
+  "h1_rosters": 30,
+  "h1_banned_plurals": [
+    "achat",
+    "animal",
+    "million",
+    "minute",
+    "noble",
+    "opinion",
+    "outil",
+    "passion"
+  ],
+  "year_ranks": {
+    "2018": "vision",
+    "2022": "vitesse",
+    "1980": "vedette",
+    "2012": "vipere",
+    "1960": "utopie"
+  },
+  "strong": [
+    "vision",
+    "vitesse"
+  ],
+  "weak": [
+    "vedette",
+    "vipere"
+  ],
+  "hail_mary": "utopie",
+  "year_pairs": {
+    "ss": [
+      [
+        "vision",
+        "vitesse"
+      ],
+      [
+        "vitesse",
+        "vision"
+      ]
+    ],
+    "sw": [
+      [
+        "vision",
+        "vedette"
+      ],
+      [
+        "vision",
+        "vipere"
+      ],
+      [
+        "vitesse",
+        "vedette"
+      ],
+      [
+        "vitesse",
+        "vipere"
+      ],
+      [
+        "vedette",
+        "vision"
+      ],
+      [
+        "vedette",
+        "vitesse"
+      ],
+      [
+        "vipere",
+        "vision"
+      ],
+      [
+        "vipere",
+        "vitesse"
+      ]
+    ],
+    "ww": [
+      [
+        "vedette",
+        "vipere"
+      ],
+      [
+        "vipere",
+        "vedette"
+      ]
+    ],
+    "hm": [
+      [
+        "utopie",
+        "vision"
+      ],
+      [
+        "utopie",
+        "vitesse"
+      ],
+      [
+        "utopie",
+        "vedette"
+      ],
+      [
+        "utopie",
+        "vipere"
+      ],
+      [
+        "vision",
+        "utopie"
+      ],
+      [
+        "vitesse",
+        "utopie"
+      ],
+      [
+        "vedette",
+        "utopie"
+      ],
+      [
+        "vipere",
+        "utopie"
+      ]
+    ]
+  },
+  "pairs_2021": [
+    [
+      "energie",
+      "physique"
+    ],
+    [
+      "physique",
+      "energie"
+    ],
+    [
+      "monnaie",
+      "octobre"
+    ],
+    [
+      "octobre",
+      "monnaie"
+    ],
+    [
+      "monnaie",
+      "piece"
+    ],
+    [
+      "piece",
+      "monnaie"
+    ]
+  ],
+  "pairs_2021_sources": [
+    {
+      "chapter": 4,
+      "first_two": [
+        "energie",
+        "physique"
+      ]
+    },
+    {
+      "chapter": 9,
+      "first_two": [
+        "monnaie",
+        "octobre"
+      ]
+    },
+    {
+      "chapter": 11,
+      "first_two": [
+        "monnaie",
+        "piece"
+      ]
+    }
+  ],
+  "sommaire": 49,
+  "sommaire_pool": [
+    "energie",
+    "economie",
+    "monnaie",
+    "progres",
+    "amour",
+    "bonheur",
+    "science"
+  ],
+  "phrases_per_template": 98,
+  "phrase_formula_per_template": "2(cover perm) × 1(year inorder) × 1(accepter) × 7×7(sommaire) × 1(20-21 inorder) = 98",
+  "tiers": {
+    "ss": {
+      "year_pairs": [
+        [
+          "vision",
+          "vitesse"
+        ],
+        [
+          "vitesse",
+          "vision"
+        ]
+      ],
+      "year_pair_n": 2,
+      "pairs_2021": 6,
+      "templates": 360,
+      "phrases": 35280,
+      "phrase_formula": "30 × 2(years) × 6(2021) × 2(cover) × 49(som) = 35280"
+    },
+    "sw": {
+      "year_pairs": [
+        [
+          "vision",
+          "vedette"
+        ],
+        [
+          "vision",
+          "vipere"
+        ],
+        [
+          "vitesse",
+          "vedette"
+        ],
+        [
+          "vitesse",
+          "vipere"
+        ],
+        [
+          "vedette",
+          "vision"
+        ],
+        [
+          "vedette",
+          "vitesse"
+        ],
+        [
+          "vipere",
+          "vision"
+        ],
+        [
+          "vipere",
+          "vitesse"
+        ]
+      ],
+      "year_pair_n": 8,
+      "pairs_2021": 6,
+      "templates": 1440,
+      "phrases": 141120,
+      "phrase_formula": "30 × 8(years) × 6(2021) × 2(cover) × 49(som) = 141120"
+    },
+    "ww": {
+      "year_pairs": [
+        [
+          "vedette",
+          "vipere"
+        ],
+        [
+          "vipere",
+          "vedette"
+        ]
+      ],
+      "year_pair_n": 2,
+      "pairs_2021": 6,
+      "templates": 360,
+      "phrases": 35280,
+      "phrase_formula": "30 × 2(years) × 6(2021) × 2(cover) × 49(som) = 35280"
+    },
+    "hm": {
+      "year_pairs": [
+        [
+          "utopie",
+          "vision"
+        ],
+        [
+          "utopie",
+          "vitesse"
+        ],
+        [
+          "utopie",
+          "vedette"
+        ],
+        [
+          "utopie",
+          "vipere"
+        ],
+        [
+          "vision",
+          "utopie"
+        ],
+        [
+          "vitesse",
+          "utopie"
+        ],
+        [
+          "vedette",
+          "utopie"
+        ],
+        [
+          "vipere",
+          "utopie"
+        ]
+      ],
+      "year_pair_n": 8,
+      "pairs_2021": 6,
+      "templates": 1440,
+      "phrases": 141120,
+      "phrase_formula": "30 × 8(years) × 6(2021) × 2(cover) × 49(som) = 141120"
+    }
+  },
+  "totals": {
+    "primary_ss_sw_ww": {
+      "templates": 2160,
+      "phrases": 211680
+    },
+    "with_hm": {
+      "templates": 3600,
+      "phrases": 352800
+    }
+  }
+}

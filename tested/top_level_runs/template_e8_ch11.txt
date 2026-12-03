@@ -1,0 +1,17 @@
+# 8 images, fixed word counts 1,1,1,1,2,2,2,2 (p17 p37 p50 p151 p158 p165 p244 p291)
+1: echelle
+2: libre
+3: outil nombreux
+4: bilan
+5-6: pick indice baguette acheter travail
+7-8: perm pluie soleil
+9-10: pick joindre metier achat
+11-12: pick automne hiver eleve silence parole recevoir donner
+13-14: perm energie monnaie
+15-16: pick olympic
+17: pierre alchimie
+18-19: pick energie economie monnaie progres amour bonheur science
+20-21: inorder monnaie piece metal mesure epargne argent cuivre legal papier depenser
+22: en:open
+23: en:always
+24: win

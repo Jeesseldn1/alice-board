@@ -1,0 +1,301 @@
+{
+  "templates": [
+    "core/p17_echelle_energie.txt",
+    "core/p17_energie_echelle.txt",
+    "hedged/t0_accepter_c0_echelle_energie.txt",
+    "hedged/t0_accepter_c0_energie_echelle.txt",
+    "hedged/t0_accepter_c1_echelle_energie.txt",
+    "hedged/t0_accepter_c1_energie_echelle.txt",
+    "hedged/t0_accepter_c2_echelle_energie.txt",
+    "hedged/t0_accepter_c2_energie_echelle.txt",
+    "hedged/t0_pierre_c0_echelle_energie.txt",
+    "hedged/t0_pierre_c0_energie_echelle.txt",
+    "hedged/t0_pierre_c1_echelle_energie.txt",
+    "hedged/t0_pierre_c1_energie_echelle.txt",
+    "hedged/t0_pierre_c2_echelle_energie.txt",
+    "hedged/t0_pierre_c2_energie_echelle.txt",
+    "hedged/t1_accepter_c1_echelle_energie.txt",
+    "hedged/t1_accepter_c1_energie_echelle.txt",
+    "hedged/t1_accepter_c2_echelle_energie.txt",
+    "hedged/t1_accepter_c2_energie_echelle.txt",
+    "hedged/t1_pierre_c0_echelle_energie.txt",
+    "hedged/t1_pierre_c0_energie_echelle.txt",
+    "hedged/t1_pierre_c1_echelle_energie.txt",
+    "hedged/t1_pierre_c1_energie_echelle.txt",
+    "hedged/t1_pierre_c2_echelle_energie.txt",
+    "hedged/t1_pierre_c2_energie_echelle.txt",
+    "hedged/t2_accepter_c0_echelle_energie.txt",
+    "hedged/t2_accepter_c0_energie_echelle.txt",
+    "hedged/t2_accepter_c1_echelle_energie.txt",
+    "hedged/t2_accepter_c1_energie_echelle.txt",
+    "hedged/t2_accepter_c2_echelle_energie.txt",
+    "hedged/t2_accepter_c2_energie_echelle.txt",
+    "hedged/t2_pierre_c0_echelle_energie.txt",
+    "hedged/t2_pierre_c0_energie_echelle.txt",
+    "hedged/t2_pierre_c1_echelle_energie.txt",
+    "hedged/t2_pierre_c1_energie_echelle.txt",
+    "hedged/t2_pierre_c2_echelle_energie.txt",
+    "hedged/t2_pierre_c2_energie_echelle.txt",
+    "hedged/t3_accepter_c0_echelle_energie.txt",
+    "hedged/t3_accepter_c0_energie_echelle.txt",
+    "hedged/t3_accepter_c1_echelle_energie.txt",
+    "hedged/t3_accepter_c1_energie_echelle.txt",
+    "hedged/t3_accepter_c2_echelle_energie.txt",
+    "hedged/t3_accepter_c2_energie_echelle.txt",
+    "hedged/t3_pierre_c0_echelle_energie.txt",
+    "hedged/t3_pierre_c0_energie_echelle.txt",
+    "hedged/t3_pierre_c1_echelle_energie.txt",
+    "hedged/t3_pierre_c1_energie_echelle.txt",
+    "hedged/t3_pierre_c2_echelle_energie.txt",
+    "hedged/t3_pierre_c2_energie_echelle.txt"
+  ],
+  "year_words_priority_first": [
+    "vision",
+    "vitesse",
+    "vedette",
+    "vipere",
+    "utopie",
+    "vitrine",
+    "torche",
+    "torrent",
+    "toucher",
+    "traction",
+    "train",
+    "tremper",
+    "tribunal",
+    "tripler",
+    "tronc",
+    "tulipe",
+    "tuteur",
+    "typhon",
+    "ultime",
+    "union",
+    "uranium",
+    "usine",
+    "vague",
+    "valable",
+    "vampire",
+    "vaseux",
+    "veloce",
+    "venimeux",
+    "vernir",
+    "verser",
+    "veston",
+    "vetuste",
+    "vexer",
+    "viande",
+    "vidange",
+    "vignette",
+    "vilain",
+    "vinaigre",
+    "virtuose",
+    "visage",
+    "visuel"
+  ],
+  "counts": [
+    {
+      "path": "core/p17_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "core/p17_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_accepter_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t0_pierre_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_accepter_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_accepter_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_accepter_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_accepter_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t1_pierre_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_accepter_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t2_pierre_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_accepter_c2_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c0_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c0_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c1_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c1_energie_echelle.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c2_echelle_energie.txt",
+      "phrases": 65600
+    },
+    {
+      "path": "hedged/t3_pierre_c2_energie_echelle.txt",
+      "phrases": 65600
+    }
+  ],
+  "stages": [
+    {
+      "name": "core",
+      "phrases": 131200
+    },
+    {
+      "name": "hedged",
+      "phrases": 3017600
+    }
+  ],
+  "total_phrases": 3148800,
+  "expected": 3148800
+}

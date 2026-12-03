@@ -1,0 +1,79 @@
+{
+  "name": "w2021",
+  "built": "2026-12-03",
+  "frame": {
+    "1-12": "classic loose-12 (held) inorder echelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre metier",
+    "13-14": "perm monnaie pierre",
+    "15-16": "perm vision vitesse",
+    "17": "accepter",
+    "18-19": "pick amour bonheur economie progres science",
+    "22-24": "open always win"
+  },
+  "vary": "20-21 ordered pairs from energie physique source travail chaleur",
+  "note": "KEEPS the exhausted classic 1-12 prefix; value only if 1-12 is right. --fast gate trusts clue-9 eight.",
+  "slices": [
+    {
+      "label": "W2021_energie_physique",
+      "file": "tpl/energie_physique.txt",
+      "phrases": 160,
+      "new": false
+    },
+    {
+      "label": "W2021_energie_source",
+      "file": "tpl/energie_source.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_energie_travail",
+      "file": "tpl/energie_travail.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_energie_chaleur",
+      "file": "tpl/energie_chaleur.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_physique_source",
+      "file": "tpl/physique_source.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_physique_travail",
+      "file": "tpl/physique_travail.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_physique_chaleur",
+      "file": "tpl/physique_chaleur.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_source_travail",
+      "file": "tpl/source_travail.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_source_chaleur",
+      "file": "tpl/source_chaleur.txt",
+      "phrases": 160,
+      "new": true
+    },
+    {
+      "label": "W2021_travail_chaleur",
+      "file": "tpl/travail_chaleur.txt",
+      "phrases": 160,
+      "new": true
+    }
+  ],
+  "phrases_total": 1600,
+  "phrases_new": 1440,
+  "pairs": 10
+}

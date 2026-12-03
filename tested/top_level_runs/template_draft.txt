@@ -1,0 +1,10 @@
+# Cover confirmed: title BIP39 words are only energie and monnaie
+1-12: seq energie libre | noirceur blanchir | silence parole | bilan | argent papier | baguette travail | cloche hasard | achat metier
+13-14: perm energie monnaie
+15-16: pick olympic
+17: pierre
+18-19: pick monnaie progres amour bonheur science energie
+20-21: pick monnaie energie
+22: open
+23: always
+24: win

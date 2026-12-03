@@ -1,0 +1,25 @@
+dry-running 1421 templates...
+  200/1421 done; fail=0
+  400/1421 done; fail=0
+  600/1421 done; fail=0
+  800/1421 done; fail=0
+  1000/1421 done; fail=0
+  1200/1421 done; fail=0
+  1400/1421 done; fail=0
+  1421/1421 done; fail=0
+FAIL: 0
+by_fam: {
+  "g35": {
+    "n_tpl": 231,
+    "phrases": 554400
+  },
+  "g23": {
+    "n_tpl": 35,
+    "phrases": 739200
+  },
+  "g25": {
+    "n_tpl": 1155,
+    "phrases": 813120
+  }
+}
+grand_total: 2106720

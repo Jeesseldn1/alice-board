@@ -1,0 +1,411 @@
+{
+  "pack": "recon36",
+  "templates": [
+    {
+      "id": "Q2/y01_drop_echelle.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y02_drop_libre.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y03_drop_fossile.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y04_drop_manuel.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y05_drop_bilan.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y06_drop_indice.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y07_drop_baguette.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y08_drop_acheter.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y09_drop_pluie.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y10_drop_soleil.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y11_drop_joindre.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q2/y12_drop_metier.txt",
+      "phrases": 1200
+    },
+    {
+      "id": "Q3/n01_drop_echelle_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n02_drop_echelle_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n03_drop_libre_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n04_drop_libre_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n05_drop_fossile_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n06_drop_fossile_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n07_drop_manuel_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n08_drop_manuel_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n09_drop_bilan_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n10_drop_bilan_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n11_drop_indice_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n12_drop_indice_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n13_drop_baguette_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n14_drop_baguette_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n15_drop_acheter_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n16_drop_acheter_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n17_drop_pluie_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n18_drop_pluie_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n19_drop_soleil_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n20_drop_soleil_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n21_drop_joindre_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n22_drop_joindre_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n23_drop_metier_pierre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q3/n24_drop_metier_abdiquer.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c01_drop_echelle_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c02_drop_echelle_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c03_drop_echelle_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c04_drop_echelle_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c05_drop_echelle_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c06_drop_libre_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c07_drop_libre_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c08_drop_libre_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c09_drop_libre_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c10_drop_libre_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c11_drop_fossile_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c12_drop_fossile_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c13_drop_fossile_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c14_drop_fossile_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c15_drop_fossile_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c16_drop_manuel_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c17_drop_manuel_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c18_drop_manuel_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c19_drop_manuel_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c20_drop_manuel_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c21_drop_bilan_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c22_drop_bilan_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c23_drop_bilan_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c24_drop_bilan_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c25_drop_bilan_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c26_drop_indice_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c27_drop_indice_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c28_drop_indice_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c29_drop_indice_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c30_drop_indice_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c31_drop_baguette_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c32_drop_baguette_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c33_drop_baguette_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c34_drop_baguette_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c35_drop_baguette_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c36_drop_acheter_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c37_drop_acheter_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c38_drop_acheter_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c39_drop_acheter_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c40_drop_acheter_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c41_drop_pluie_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c42_drop_pluie_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c43_drop_pluie_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c44_drop_pluie_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c45_drop_pluie_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c46_drop_soleil_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c47_drop_soleil_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c48_drop_soleil_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c49_drop_soleil_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c50_drop_soleil_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c51_drop_joindre_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c52_drop_joindre_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c53_drop_joindre_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c54_drop_joindre_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c55_drop_joindre_piece_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c56_drop_metier_physique_energie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c57_drop_metier_monnaie_octobre.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c58_drop_metier_octobre_monnaie.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c59_drop_metier_monnaie_piece.txt",
+      "phrases": 80
+    },
+    {
+      "id": "Q4/c60_drop_metier_piece_monnaie.txt",
+      "phrases": 80
+    }
+  ],
+  "phrases": 21120,
+  "by_family": {
+    "Q2": {
+      "templates": 12,
+      "phrases": 14400
+    },
+    "Q3": {
+      "templates": 24,
+      "phrases": 1920
+    },
+    "Q4": {
+      "templates": 60,
+      "phrases": 4800
+    }
+  },
+  "n_templates": 96,
+  "notes": {
+    "Q2": "bio years {1960,1980,2012,2018,2022,2024}; excluded Richot 1996/2008 (weak personal bio). 2/30 held overlap.",
+    "Q3": "in-book name words only (clue 8); noisette/querelle/creuser/alchimie rejected (not in book).",
+    "Q4": "ch9/ch11 first-2 both orders + ch4 reverse; held energie/physique omitted.",
+    "prefixes": "12 eye-slip drop-one (classic skipped). Spill omitted (fights cover sentence)."
+  }
+}

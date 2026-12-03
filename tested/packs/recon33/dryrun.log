@@ -1,0 +1,45 @@
+dry-running 4731 templates...
+  200/4731 done; fail=0
+  400/4731 done; fail=0
+  600/4731 done; fail=0
+  800/4731 done; fail=0
+  1000/4731 done; fail=0
+  1200/4731 done; fail=0
+  1400/4731 done; fail=0
+  1600/4731 done; fail=0
+  1800/4731 done; fail=0
+  2000/4731 done; fail=0
+  2200/4731 done; fail=0
+  2400/4731 done; fail=0
+  2600/4731 done; fail=0
+  2800/4731 done; fail=0
+  3000/4731 done; fail=0
+  3200/4731 done; fail=0
+  3400/4731 done; fail=0
+  3600/4731 done; fail=0
+  3800/4731 done; fail=0
+  4000/4731 done; fail=0
+  4200/4731 done; fail=0
+  4400/4731 done; fail=0
+  4600/4731 done; fail=0
+  4731/4731 done; fail=0
+FAIL: 0
+by_fam: {
+  "f2": {
+    "n_tpl": 83,
+    "phrases": 298800
+  },
+  "f3": {
+    "n_tpl": 83,
+    "phrases": 199200
+  },
+  "f4": {
+    "n_tpl": 1826,
+    "phrases": 7304
+  },
+  "f5": {
+    "n_tpl": 2739,
+    "phrases": 219120
+  }
+}
+grand_total: 724424

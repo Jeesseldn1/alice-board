@@ -1,0 +1,43 @@
+start 2026-11-17 19:00:16 SGT  templates: 13
+== tD/D_rev_drop01_metier.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop02_joindre.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== tD/D_rev_drop03_soleil.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop04_pluie.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== tD/D_rev_drop05_acheter.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== tD/D_rev_drop06_baguette.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop07_indice.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop08_bilan.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop09_physique.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop10_manuel.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+== tD/D_rev_drop11_fossile.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop12_libre.txt
+total combinations: 395136
+finished. hits: 0  (0 s, engine: C)
+== tD/D_rev_drop13_echelle.txt
+total combinations: 395136
+finished. hits: 0  (1 s, engine: C)
+end 2026-11-17 19:00:26 SGT
+ALLDONE
+CHAINDONE

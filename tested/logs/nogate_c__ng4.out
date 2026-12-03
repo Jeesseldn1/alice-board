@@ -1,0 +1,20 @@
+2026-12-04 03:44:28 NG4 start
+2026-12-04 03:47:36 NG4_gap5_noreserve_in_held tested=291200 secs=188.2 rate=1547/s hit=False
+2026-12-04 03:50:44 NG4_gap5_noreserve_out_held tested=291200 secs=187.2 rate=1555/s hit=False
+2026-12-04 03:54:03 NG4_gap5_q1_q1_in_energie_physique tested=305760 secs=199.9 rate=1530/s hit=False
+2026-12-04 03:57:20 NG4_gap5_q1_q1_in_metal_piece tested=305760 secs=196.3 rate=1557/s hit=False
+2026-12-04 04:00:37 NG4_gap5_q1_q1_in_monnaie_piece tested=305760 secs=197.0 rate=1552/s hit=False
+2026-12-04 04:03:52 NG4_gap5_q1_q1_in_physique_energie tested=305760 secs=195.5 rate=1564/s hit=False
+2026-12-04 04:07:10 NG4_gap5_q1_q1_in_physique_source tested=305760 secs=197.4 rate=1549/s hit=False
+2026-12-04 04:10:30 NG4_gap5_q1_q1_in_piece_metal tested=305760 secs=200.7 rate=1523/s hit=False
+2026-12-04 04:13:44 NG4_gap5_q1_q1_in_piece_monnaie tested=305760 secs=194.0 rate=1576/s hit=False
+2026-12-04 04:17:01 NG4_gap5_q1_q1_in_source_physique tested=305760 secs=196.5 rate=1556/s hit=False
+2026-12-04 04:20:13 NG4_gap5_q1_q1_out_energie_physique tested=305760 secs=191.8 rate=1594/s hit=False
+2026-12-04 04:23:32 NG4_gap5_q1_q1_out_metal_piece tested=305760 secs=199.7 rate=1531/s hit=False
+2026-12-04 04:26:51 NG4_gap5_q1_q1_out_monnaie_piece tested=305760 secs=198.9 rate=1537/s hit=False
+2026-12-04 04:30:06 NG4_gap5_q1_q1_out_physique_energie tested=305760 secs=194.2 rate=1575/s hit=False
+2026-12-04 04:43:13 NG4_gap5_q1_q1_out_physique_source tested=305760 secs=788.0 rate=388/s hit=False
+2026-12-04 04:46:34 NG4_gap5_q1_q1_out_piece_metal tested=305760 secs=201.0 rate=1522/s hit=False
+2026-12-04 04:57:45 NG4_gap5_q1_q1_out_piece_monnaie tested=305760 secs=670.2 rate=456/s hit=False
+2026-12-04 05:01:11 NG4_gap5_q1_q1_out_source_physique tested=305760 secs=206.3 rate=1482/s hit=False
+2026-12-04 05:01:11 NG4 ALLDONE

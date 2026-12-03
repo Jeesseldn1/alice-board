@@ -1,0 +1,9454 @@
+{
+ "manifest": [
+  {
+   "file": "a1f_001.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    37,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_002.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_003.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_004.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    41,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_005.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_006.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    41,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_007.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_008.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    41,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_009.txt",
+   "tag": "a1f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    50,
+    95,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_010.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    41,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_011.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    50,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_012.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    95,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_013.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_014.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    50,
+    95,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_015.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_016.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_017.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_018.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_019.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_020.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_021.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_022.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_023.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_024.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_025.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_026.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_027.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_028.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_029.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_030.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_031.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_032.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_033.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_034.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_035.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_036.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_037.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_038.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_039.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_040.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_041.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_042.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_043.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_044.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_045.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_046.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_047.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_048.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_049.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_050.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_051.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_052.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_053.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_054.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_055.txt",
+   "tag": "a1f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_056.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_057.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_058.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_059.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_060.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_061.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_062.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_063.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_064.txt",
+   "tag": "a1f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_065.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_066.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_067.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_068.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_069.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_070.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_071.txt",
+   "tag": "a1f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_072.txt",
+   "tag": "a1f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_073.txt",
+   "tag": "a1f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_074.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_075.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1f_076.txt",
+   "tag": "a1f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a1b_001.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_002.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    37,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_003.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    37,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_004.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    41,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_005.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_006.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    95,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_007.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    41,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_008.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_009.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    95,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_010.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    41,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_011.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    17,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_012.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    41,
+    50,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_013.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    37,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_014.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    41,
+    50,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_015.txt",
+   "tag": "a1b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    50,
+    95,
+    116,
+    151,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_016.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "baguette",
+    "acheter",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier"
+   ],
+   "pages": [
+    41,
+    50,
+    95,
+    116,
+    158,
+    165,
+    244
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_017.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    50,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_018.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    95,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_019.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_020.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    50,
+    95,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_021.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_022.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_023.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_024.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_025.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_026.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_027.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_028.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    41,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_029.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_030.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_031.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    50,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_032.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_033.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_034.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    37,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_035.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_036.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_037.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_038.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_039.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_040.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_041.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_042.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_043.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_044.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_045.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_046.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_047.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_048.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_049.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_050.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_051.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_052.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_053.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_054.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_055.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    50,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_056.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_057.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_058.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    41,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_059.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_060.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_061.txt",
+   "tag": "a1b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_062.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_063.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_064.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    50,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_065.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_066.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_067.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    41,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_068.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_069.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_070.txt",
+   "tag": "a1b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_071.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_072.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_073.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_074.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_075.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_076.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_077.txt",
+   "tag": "a1b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "bilan",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_078.txt",
+   "tag": "a1b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_079.txt",
+   "tag": "a1b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "bilan",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_080.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    116,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_081.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a1b_082.txt",
+   "tag": "a1b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    50,
+    95,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2f_001.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    50,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_002.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_003.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_004.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_005.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    41,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_006.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    37,
+    41,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_007.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_008.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_009.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_010.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_011.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_012.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_013.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_014.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_015.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_016.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_017.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_018.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_019.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_020.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_021.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_022.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_023.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_024.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_025.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_026.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_027.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_028.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_029.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_030.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_031.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_032.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_033.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_034.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_035.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_036.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_037.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_038.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_039.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_040.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_041.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_042.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_043.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_044.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_045.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_046.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_047.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_048.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_049.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_050.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_051.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_052.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_053.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_054.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_055.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_056.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_057.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_058.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_059.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_060.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_061.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_062.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_063.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_064.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_065.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_066.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_067.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_068.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_069.txt",
+   "tag": "a2f",
+   "words": [
+    "\u00e9chelle",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_070.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_071.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_072.txt",
+   "tag": "a2f",
+   "words": [
+    "libre",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_073.txt",
+   "tag": "a2f",
+   "words": [
+    "fossile",
+    "manuel",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    116,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_074.txt",
+   "tag": "a2f",
+   "words": [
+    "fossile",
+    "manuel",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    116,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_075.txt",
+   "tag": "a2f",
+   "words": [
+    "indice",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    151,
+    158,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_076.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_077.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_078.txt",
+   "tag": "a2f",
+   "words": [
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_079.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_080.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_081.txt",
+   "tag": "a2f",
+   "words": [
+    "nombreux",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_082.txt",
+   "tag": "a2f",
+   "words": [
+    "ampleur",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_083.txt",
+   "tag": "a2f",
+   "words": [
+    "ampleur",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2f_084.txt",
+   "tag": "a2f",
+   "words": [
+    "ampleur",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "front monnaie/pierre"
+  },
+  {
+   "file": "a2b_001.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    50,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_002.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_003.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_004.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    37,
+    41,
+    50,
+    95,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_005.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    41,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_006.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    37,
+    41,
+    50,
+    95,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_007.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_008.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_009.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_010.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_011.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_012.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "s\u00e9quence",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    41,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_013.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_014.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_015.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_016.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_017.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_018.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "libre",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    37,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_019.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_020.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_021.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_022.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_023.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_024.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_025.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_026.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_027.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_028.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_029.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_030.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_031.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_032.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_033.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_034.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_035.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_036.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_037.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_038.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_039.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_040.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_041.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_042.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_043.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_044.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_045.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_046.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_047.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_048.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "nombreux",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    50,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_049.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_050.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_051.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "s\u00e9quence",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    41,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_052.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_053.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_054.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    37,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_055.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_056.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_057.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_058.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_059.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_060.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_061.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "indice",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    116,
+    151,
+    158,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_062.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_063.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "ampleur",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    50,
+    95,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_064.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "fossile",
+    "manuel",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    116,
+    151,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_065.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_066.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "nombreux",
+    "ampleur",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    41,
+    50,
+    95,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_067.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_068.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_069.txt",
+   "tag": "a2b",
+   "words": [
+    "\u00e9chelle",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    17,
+    24,
+    25,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_070.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_071.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_072.txt",
+   "tag": "a2b",
+   "words": [
+    "libre",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    37,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_073.txt",
+   "tag": "a2b",
+   "words": [
+    "fossile",
+    "manuel",
+    "indice",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    116,
+    151,
+    158,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_074.txt",
+   "tag": "a2b",
+   "words": [
+    "fossile",
+    "manuel",
+    "indice",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    116,
+    151,
+    158,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_075.txt",
+   "tag": "a2b",
+   "words": [
+    "indice",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    151,
+    158,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_076.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_077.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_078.txt",
+   "tag": "a2b",
+   "words": [
+    "s\u00e9quence",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    41,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_079.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_080.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_081.txt",
+   "tag": "a2b",
+   "words": [
+    "nombreux",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    50,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_082.txt",
+   "tag": "a2b",
+   "words": [
+    "ampleur",
+    "fossile",
+    "manuel",
+    "pluie",
+    "soleil",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    116,
+    151,
+    165,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_083.txt",
+   "tag": "a2b",
+   "words": [
+    "ampleur",
+    "fossile",
+    "manuel",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    116,
+    151,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  },
+  {
+   "file": "a2b_084.txt",
+   "tag": "a2b",
+   "words": [
+    "ampleur",
+    "pluie",
+    "soleil",
+    "joindre",
+    "m\u00e9tier",
+    "automne",
+    "hiver",
+    "\u00e9l\u00e8ve",
+    "silence",
+    "parole",
+    "recevoir",
+    "donner"
+   ],
+   "pages": [
+    24,
+    25,
+    95,
+    151,
+    165,
+    244,
+    291
+   ],
+   "cover": "back science/theorie/economie"
+  }
+ ],
+ "drops": {
+  "A1_front_dropped": [
+   {
+    "words": [
+     "\u00e9chelle",
+     "libre",
+     "s\u00e9quence",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     37,
+     41,
+     116,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "libre",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     37,
+     95,
+     116,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "libre",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     37,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     41,
+     95,
+     116,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "s\u00e9quence",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     41,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     17,
+     95,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "libre",
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     37,
+     41,
+     95,
+     116,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "libre",
+     "s\u00e9quence",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     37,
+     41,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "libre",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     37,
+     95,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   },
+   {
+    "words": [
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ],
+    "pages": [
+     41,
+     95,
+     116,
+     151,
+     158,
+     165,
+     244
+    ]
+   }
+  ],
+  "A1_back_dropped": [
+   {
+    "words": [
+     "\u00e9chelle",
+     "libre",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ]
+   },
+   {
+    "words": [
+     "\u00e9chelle",
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ]
+   },
+   {
+    "words": [
+     "libre",
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ]
+   },
+   {
+    "words": [
+     "s\u00e9quence",
+     "ampleur",
+     "fossile",
+     "manuel",
+     "bilan",
+     "indice",
+     "baguette",
+     "acheter",
+     "pluie",
+     "soleil",
+     "joindre",
+     "m\u00e9tier"
+    ]
+   }
+  ],
+  "A2_front_dropped": [],
+  "A2_back_dropped": []
+ }
+}

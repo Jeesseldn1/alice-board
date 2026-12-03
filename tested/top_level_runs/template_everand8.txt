@@ -1,0 +1,10 @@
+# 8 images with valid BIP39 words, Everand page order: p17 p37 p50 p151 p158 p165 p244 p291
+1-12: seq echelle | libre | outil nombreux | bilan | indice baguette acheter travail | pluie soleil | joindre metier achat | automne hiver eleve silence parole recevoir donner
+13-14: perm energie monnaie
+15-16: pick olympic
+17: pierre alchimie
+18-19: pick energie economie monnaie progres amour bonheur science
+20-21: pick piece metal energie physique
+22: en:open
+23: en:always
+24: win

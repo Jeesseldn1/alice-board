@@ -1,0 +1,279 @@
+{
+  "pack": "recon35",
+  "built": "2026-11-23",
+  "idea": "credit eye-slip: source at p116 header",
+  "templates": [
+    {
+      "id": "P1/d01_drop_echelle.txt",
+      "drop": "echelle",
+      "words": [
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d02_drop_libre.txt",
+      "drop": "libre",
+      "words": [
+        "echelle",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d03_drop_fossile.txt",
+      "drop": "fossile",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d04_drop_manuel.txt",
+      "drop": "manuel",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d05_drop_bilan.txt",
+      "drop": "bilan",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d06_drop_indice.txt",
+      "drop": "indice",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d07_drop_baguette.txt",
+      "drop": "baguette",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d08_drop_acheter.txt",
+      "drop": "acheter",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d09_drop_pluie.txt",
+      "drop": "pluie",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d10_drop_soleil.txt",
+      "drop": "soleil",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d11_drop_joindre.txt",
+      "drop": "joindre",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "metier"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P1/d12_drop_metier.txt",
+      "drop": "metier",
+      "words": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre"
+      ],
+      "phrases": 80
+    },
+    {
+      "id": "P2/s01_13plus_monnaie.txt",
+      "cover14": "monnaie",
+      "words13": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 40
+    },
+    {
+      "id": "P2/s01_13plus_pierre.txt",
+      "cover14": "pierre",
+      "words13": [
+        "echelle",
+        "libre",
+        "source",
+        "fossile",
+        "manuel",
+        "bilan",
+        "indice",
+        "baguette",
+        "acheter",
+        "pluie",
+        "soleil",
+        "joindre",
+        "metier"
+      ],
+      "phrases": 40
+    }
+  ],
+  "phrases": 1040,
+  "p1_templates": 12,
+  "p2_templates": 2,
+  "note": "P1=12 drop-one (source drop=classic skipped) × standard frame 80. P2=2 spill × 40."
+}

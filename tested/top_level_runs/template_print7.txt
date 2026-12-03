@@ -1,0 +1,10 @@
+# print order, 7 interior images (P101 stamp dropped: no valid word), cover = 13-14
+1-12: seq libre energie | noirceur blanchir | silence parole donner recevoir automne hiver eleve | bilan | baguette travail indice acheter | cloche hasard chance mesure nombreux | achat metier joindre
+13-14: perm energie monnaie
+15-16: pick utopie verser veston vitrine
+17: pierre
+18-19: pick energie economie monnaie progres amour bonheur science
+20-21: inorder piece metal
+22: en:open
+23: en:always
+24: win

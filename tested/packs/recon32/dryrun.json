@@ -1,0 +1,1328 @@
+{
+ "by_tag": {
+  "a1b": {
+   "n_tpl": 82,
+   "phrases": 19680
+  },
+  "a1f": {
+   "n_tpl": 76,
+   "phrases": 6080
+  },
+  "a2b": {
+   "n_tpl": 84,
+   "phrases": 20160
+  },
+  "a2f": {
+   "n_tpl": 84,
+   "phrases": 6720
+  }
+ },
+ "grand_total": 52640,
+ "fail": [],
+ "per": [
+  {
+   "file": "recon32/a1b_001.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_002.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_003.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_004.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_005.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_006.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_007.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_008.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_009.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_010.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_011.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_012.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_013.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_014.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_015.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_016.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_017.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_018.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_019.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_020.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_021.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_022.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_023.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_024.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_025.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_026.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_027.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_028.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_029.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_030.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_031.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_032.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_033.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_034.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_035.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_036.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_037.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_038.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_039.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_040.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_041.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_042.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_043.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_044.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_045.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_046.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_047.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_048.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_049.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_050.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_051.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_052.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_053.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_054.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_055.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_056.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_057.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_058.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_059.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_060.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_061.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_062.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_063.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_064.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_065.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_066.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_067.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_068.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_069.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_070.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_071.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_072.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_073.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_074.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_075.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_076.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_077.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_078.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_079.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_080.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_081.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1b_082.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a1f_001.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_002.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_003.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_004.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_005.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_006.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_007.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_008.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_009.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_010.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_011.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_012.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_013.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_014.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_015.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_016.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_017.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_018.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_019.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_020.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_021.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_022.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_023.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_024.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_025.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_026.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_027.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_028.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_029.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_030.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_031.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_032.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_033.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_034.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_035.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_036.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_037.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_038.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_039.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_040.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_041.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_042.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_043.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_044.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_045.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_046.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_047.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_048.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_049.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_050.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_051.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_052.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_053.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_054.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_055.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_056.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_057.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_058.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_059.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_060.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_061.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_062.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_063.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_064.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_065.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_066.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_067.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_068.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_069.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_070.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_071.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_072.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_073.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_074.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_075.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a1f_076.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2b_001.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_002.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_003.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_004.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_005.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_006.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_007.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_008.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_009.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_010.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_011.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_012.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_013.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_014.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_015.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_016.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_017.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_018.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_019.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_020.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_021.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_022.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_023.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_024.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_025.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_026.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_027.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_028.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_029.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_030.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_031.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_032.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_033.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_034.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_035.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_036.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_037.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_038.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_039.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_040.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_041.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_042.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_043.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_044.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_045.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_046.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_047.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_048.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_049.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_050.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_051.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_052.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_053.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_054.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_055.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_056.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_057.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_058.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_059.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_060.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_061.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_062.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_063.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_064.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_065.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_066.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_067.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_068.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_069.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_070.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_071.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_072.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_073.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_074.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_075.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_076.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_077.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_078.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_079.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_080.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_081.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_082.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_083.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2b_084.txt",
+   "n": 240
+  },
+  {
+   "file": "recon32/a2f_001.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_002.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_003.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_004.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_005.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_006.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_007.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_008.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_009.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_010.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_011.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_012.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_013.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_014.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_015.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_016.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_017.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_018.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_019.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_020.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_021.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_022.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_023.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_024.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_025.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_026.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_027.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_028.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_029.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_030.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_031.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_032.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_033.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_034.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_035.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_036.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_037.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_038.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_039.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_040.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_041.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_042.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_043.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_044.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_045.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_046.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_047.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_048.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_049.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_050.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_051.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_052.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_053.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_054.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_055.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_056.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_057.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_058.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_059.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_060.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_061.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_062.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_063.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_064.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_065.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_066.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_067.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_068.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_069.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_070.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_071.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_072.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_073.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_074.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_075.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_076.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_077.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_078.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_079.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_080.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_081.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_082.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_083.txt",
+   "n": 80
+  },
+  {
+   "file": "recon32/a2f_084.txt",
+   "n": 80
+  }
+ ]
+}

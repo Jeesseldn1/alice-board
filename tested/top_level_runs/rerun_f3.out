@@ -1,0 +1,4 @@
+print7p_p06_t017_rerun rc=0 total combinations: 1219276800 finished. hits: 0  (32 s, engine: C) 
+recheck_p05_t027_rerun rc=0 total combinations: 2032128000 finished. hits: 0  (53 s, engine: C) 
+print7p_p06_t018_rerun rc=0 total combinations: 203212800 finished. hits: 0  (6 s, engine: C) 
+DONE

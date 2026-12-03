@@ -1,0 +1,4 @@
+2026-12-04 03:32:43 NG3 start
+2026-12-04 03:33:22 NG3_noreserve_out_held tested=291200 secs=39.4 rate=7400/s hit=False
+2026-12-04 03:42:51 NG3_gap5_q4 tested=873600 secs=569.1 rate=1535/s hit=False
+2026-12-04 03:42:51 NG3 ALLDONE

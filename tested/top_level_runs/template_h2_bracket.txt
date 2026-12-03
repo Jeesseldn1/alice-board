@@ -1,0 +1,9 @@
+1-12: seq echelle | libre | sequence | nombreux outil | bilan | indice baguette acheter travail | pluie soleil | joindre metier
+13-14: pick monnaie pierre energie
+15-16: pick utopie vedette veloce verser veston
+17: pierre alchimie querelle
+18-19: pick energie economie monnaie progres amour bonheur science
+20-21: pick piece metal energie physique angoisse
+22: en:open
+23: en:always
+24: win wins
