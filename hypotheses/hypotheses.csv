@@ -1,0 +1,52 @@
+id,title,origin,date,status,linked_tests
+1,The cover is one of the eight images,user,2026-11-13,Held / confirmed,
+2,The bitcoin address itself may contain a clue,user,2026-11-13,"Closed (looked at, nothing found)",
+3,"Flip / hidden face: back cover, and maybe backwards pictures",user,2026-11-13,Tested (all 0 hits),focus13D recon31
+4,"The physical book is inverted, so TOC and the central theme should swap",user,2026-11-13,Open / untested,
+5,"A trap sits in words we already treated as locked, especially 22 and 23",user,2026-11-14,Open / untested,
+6,"The author may have written 23 BIP39 words as a sentence, then made a checksum",user,2026-11-14,Open / untested,
+7,Énergie should drop from the cover pair,user,2026-11-14,Tested (all 0 hits),G22
+8,The name-related word is pierre,user,2026-11-16,Dropped / rejected,print8
+9,"Pictures credited with ""Source:"" should not count",user,2026-11-16,Open / untested,
+10,"He built the phrase from the end, starting near word 23",user,2026-11-17,Open / untested,
+11,"He started from chapter-opening BIP39 words, then found the rest",user,2026-11-17,Open / untested,
+12,The first 7 clues were meant to be enough; the second 7 are later clarifications,user,2026-11-17,Open / untested,
+13,"The trinity sentence hides a secret filter, and it applies only to pictures",user,2026-11-17,Open / untested,
+14,Digital-only pictures are booby traps; the original paper edition does not have them,user,2026-11-17,Open / untested,
+15,The core chapter is energy and money,user,2026-11-17,Held / confirmed,
+16,"Reversed Trinity: keep the repeated picture words, except the three he named",user,2026-11-17,Open / untested,
+17,"Clue 2 may mean his biography years 1960 and 2024, which also happen to be Olympic",user,2026-11-17,Dropped / rejected,
+18,The eight pictures are the dual ones,user,2026-11-17,Open / untested,
+19,"""Order"" might mean BIP39 rank, not picture-page order",user,2026-11-18,Open / untested,
+20,A word hunters have collectively locked may be wrong,user,2026-11-19,Open / untested,
+21,"Apply the Trinity filter to all 21 words, not only the pictures",user,2026-11-19,Open / untested,
+22,Utopie is missing because the 2025 chart is a later-edition change,user,2026-11-19,Open / untested,
+23,"Word 17 is ""linked"" to the author's name via the département, not the name itself",user,2026-11-19,Held / confirmed,
+24,"""Taken in order"" may mean the last two of the eight pictures are on the back of the cover",user,2026-11-19,Dropped / rejected,recon31
+25,"The first 7 clues were meant to give only 22 words, including the last three obvious ones",user,2026-11-19,Open / untested,
+26,"Clue 9 is hard to trust: ""no checksum,"" yet eight checksum words",user,2026-11-19,Open / untested,W1A
+27,Your repeat rule: cross-picture is OK; not several times in the same picture; not plural,user,2026-11-20,Open / untested,
+28,"There may be intentional trap clues, probably in clues 8–14",user,2026-11-20,Open / untested,
+29,Only two of the four year-words will appear as French text in the book,user,2026-11-21,Held / confirmed,
+30,Do not expand words 15–16 to all Olympic years,user,2026-11-22,Held / confirmed,G26-c
+31,The trinity ban itself may be wrong,user,2026-11-22,Open / untested,
+32,Monnaie and pierre are not the only cover words,user,2026-11-22,Tested (all 0 hits),recon31
+33,Baguette might not count if it is only a faint image in the chart,user,2026-11-23,Open / untested,
+34,"Pick seven pictures, including later-edition ones, then tight-filter down to exactly 12 words",user,2026-11-23,Tested (all 0 hits),G24 recon30
+35,"The first 7 clues were valid, but combinations or edition drift broke them; the second 7 made it worse",user,2026-11-28,Open / untested,
+36,The p291 table should count as a picture because it has words,user,2026-12-01,Open / untested,
+37,Clue 10’s million / minutes / opinions sentence reads more like a question than a rule,user,2026-12-01,Open / untested,
+38,The three clue-10 words are banned only because they are used in the plural; singular picture words stay valid even if repeated,user,2026-12-01,Open / untested,
+39,Cover need not be one of the eight pictures; an interior might carry the same words as the cover if repeats are allowed.,user,2026-12-01,Open / untested,
+40,"The cover is the prime example of how to pick picture words, and the same filter the cover passes must be applied to the other pictures.",user,2026-12-01,Open / untested,recon32
+41,"The 8 pictures yield more than 14 words even after the known filters, and some picture words may be in the page text around the pictures, not inside the images.",user,2026-12-02,Open / untested,
+42,"Every hunter's runs share the same 22–24 lock (open, always, win), so if that lock is wrong, everyone is wrong the same way.",user,2026-12-02,Dropped / rejected,W1 W1A W1Y
+43,Words 1–24 were built as one meaningful sentence (recovered from 19 Nov),user,2026-11-19,Open / untested,
+44,The real 24 may contain an author error (like his 2015 puzzle),assistant (bot-proposed),2026-12-03,Open / untested,
+45,"""Ordre d'apparition dans les images"" is the author's own hedged guess",assistant (bot-proposed),2026-12-03,Open / untested,
+46,"""Boussac"" handle corroborates accepter (word 17) from a primary source",assistant (bot-proposed),2026-12-03,Context / corroboration,
+47,"Noizat's encoding style is positional/ordinal, natural reading order, 1-based",assistant (bot-proposed),2026-12-03,Context / corroboration,
+48,15–16 are forced to vision/vitesse by the book itself,assistant (bot-proposed),2026-12-04,Held / confirmed,
+49,20–21 from the start of ch11 « Monnaie »: monnaie/pièce or pièce/métal,assistant (bot-proposed),2026-12-04,Tested (all 0 hits),Q1
+50,"Q1 — Fork A pool × widened frame (QUEUED, not run)",assistant (bot-proposed),2026-12-04,Tested (all 0 hits),Q1 Q3
+51,"Q2 — no-gate hedge (QUEUED, not run)",assistant (bot-proposed),2026-12-04,Tested (all 0 hits),Q1 Q2 Q4 Q5
