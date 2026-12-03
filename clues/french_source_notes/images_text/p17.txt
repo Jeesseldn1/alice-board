@@ -1,0 +1,7 @@
+[chart]
+Echelle mondiale
+PIB constant par habitant, en milliards de dollars
+Consommation d'énergie
+y = 7.0901x - 16049
+R² = 0.98985
+Source : The Shift Project

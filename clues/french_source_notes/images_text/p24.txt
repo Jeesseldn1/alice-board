@@ -1,0 +1,6 @@
+[left diagram: dots on both sides of a dashed line; no text in the graphic]
+Pourquoi ? L'explication de cette loi fondamentale de la nature nous amène à la théorie des probabilités.
+[right diagram: Pascal-like 4-dot boxes numbered 1 4 6 4 1]
+Toutes les combinaisons dans la même colonne conduisent à la même mesure de pression.
+1 4 6 4 1
+ayons 4 molécules dans le caisson et qu'elles aient seulement 4 positions possibles dans chaque compartiment.

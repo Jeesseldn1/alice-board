@@ -1,0 +1,48 @@
+===== ch1 =====
+Rien ne se perd, rien ne se crée, tout se transforme. Cet énoncé inspiré de Lavoisier reste le plus clair et le plus précis : le rien, ici, est aussi le tout, c'est-à-dire l'énergie, invisible mais omniprésente. En réalité, Lavoisier exprimait dès 1789 la conservation de la masse qui serait reliée à l'énergie deux siècles plus tard, avec la formulation de la relativité restreinte.
+
+===== c02 =====
+Sans échange d'énergie avec l'extérieur, l'énergie d'un système à tendance à se disperser le plus possible. La première formulation rigoureuse du deuxième principe est généralement attribuée au physicien allemand Rudolf Clausius
+
+===== c03 =====
+Toute structure dissipative s'auto-organise pour maximiser le flux d'énergie qu'elle capte. La paternité de ce principe revient à Ilya Prigogine, physicien belge d'origine russe, distingué pour cette découverte par le prix Nobel de chimie en 1977.
+
+===== c04 =====
+Pourquoi écrire sur l'énergie ? C'est à la fois une abstraction et une réalité physique universelle aux effets bien concrets. Sa puissance invisible suscite des angoisses et son utilité des convoitises, au point de constituer aujourd'hui un fonds de commerce électoral exploitable par des partis politiques qui se revendiquent comme écologistes.
+
+===== c05 =====
+L'entropie mesure le degré de dispersion de l'énergie dans l'espace et dans le temps. Autrement dit, l'entropie mesure le degré d'incertitude d'un observateur quant à son environnement.
+
+===== c06 =====
+L'information est une donnée qui permet de libérer ou d'économiser une quantité d'énergie. L'entropie du système observé mesure le manque d'information sur ce système.
+
+===== c07 =====
+Si l'énergie est impérissable et incréée, le temps est infini et l'énergie passe forcément une infinité de fois par tous les états possibles.
+
+===== c08 =====
+Un principe physique est une règle qui permet d'expliquer et mesurer des phénomènes physiques, avec une précision plus ou moins grande selon les conditions expérimentales.
+
+===== c09 =====
+Bitcoin est la première monnaie décentralisée, mise en place grâce au protocole informatique conçu par Satoshi Nakamoto. Ce protocole a été publié le 31 octobre 2008 et fait fonctionner un réseau éponyme depuis janvier 2009. Bitcoin est un système monétaire sans autorité centrale, et s'apparente en cela à un système anarchique
+
+===== c10 =====
+La définition généralement admise de l'inflation est qu'il s'agit d'une hausse généralisée et continue du niveau des prix. Cette définition naïve traduit bien la confusion entretenue par les banquiers entre l'accroissement de la masse monétaire et l'augmentation des prix.
+
+===== c11 =====
+Selon la définition du dictionnaire Larousse, la monnaie est une pièce de métal frappée par l'autorité souveraine pour servir à la mesure des valeurs, aux échanges, à l'épargne (monnaie d'or, d'argent, de cuivre) ou tout instrument légal ayant les mêmes fonctions (monnaie de papier, monnaie de compte).
+Une autre définition que je propose serait : « Une monnaie est une technologie permettant de dépenser demain une valeur dont nous disposons aujourd'hui » ou, plus généralement, une technologie permettant de transférer de la valeur dans l'espace et dans le temps.
+
+===== c12 =====
+Le progrès technologique qui libère le temps des humains grâce à une capture d'énergie maximisée résulte directement du troisième principe de la thermodynamique.
+
+===== c13 =====
+Promesse : Action de promettre ; ce que l'on s'engage à faire. L'Euro est une forme de monnaie-promesse, émise en contrepartie d'une promesse de remboursement par un emprunteur.
+
+===== c14 =====
+Rareté : Caractère de ce qui est rare, peu répandu, peu nombreux : rareté d'une denrée. Synonymes : insuffisance, manque, pénurie. Caractère de ce qui arrive, se produit peu souvent. Qualité de ce qui est peu ordinaire, peu commun.
+
+===== c15 =====
+Spéculation : Opération consistant à acheter un bien en vue de réaliser un bénéfice lors de sa revente ultérieure. Le mot spéculation s'est tellement chargé d'une connotation négative qu'il est désormais employé aussi pour désigner une construction abstraite, commentaire arbitraire et invérifiable, synonyme de supputation.
+
+===== c16 =====
+Utilité : 1) Fait de servir à quelque chose. 2) Caractère, qualité de quelque chose ou de quelqu'un qui sert à quelque chose : Le téléphone est d'une grande utilité. 3) Aptitude d'un bien à satisfaire un besoin ou à créer les conditions favorables à cette satisfaction.

@@ -1,0 +1,15 @@
+2 outils = 4 états possibles
+Marteau
+Scie
+États :
+Tous deux stockés
+Marteau sorti, scie rangée
+Marteau rangé, scie sortie
+Les deux sortent
+Complexité croissante
+5 outils = 32 états possibles
+M S D P W
+Nombre d'États = 2^5 = 32
+Trop nombreux pour être énumérés !
+Chaque outil peut être soit :
+Stocké ou sorti de l'établi

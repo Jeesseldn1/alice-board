@@ -1,0 +1,11 @@
+[phylogenetic tree]
+l'origine
+Bactéries
+Chloroflexi Bacteroidetes Gemmatimonadetes Verrucomicrobia Thermotogae WS6 Firmicutes Chlorobi Acidobacteria Actinobacteria TM7 Cyanobacteria chloroplast Proteobacteria mitochondria OP11 BRC1
+Archaea
+Crenarchaeota Euryarchaeota
+Eucarya
+Fungi Animals Choanoflagellates Red Algae Plants Stramenopiles Alveolates Acanthamoebae Euglenozoa Heterolobosea BQ1 BAQ1 Diplomonads Trichomonads Entamoebids
+[legend partly illegible]
+Changement de séquence
+Ordre de ramification non résolu

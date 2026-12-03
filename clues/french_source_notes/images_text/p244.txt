@@ -1,0 +1,12 @@
+Réputation — Ce que l'on dit sur moi
+Expression — Ce que je dis
+Audience
+Certificats — Qui peut certifier de mon identité
+Publications — Ce que je partage
+Achats — Ce que j'achète
+Opinions — Ce que j'aime
+Connaissances — Ce que je sais
+Hobbies — Mes passions
+Coordonnées — Comment et où me joindre
+Avatars — Mon apparence
+Profession — Quel est mon métier et où je travaille

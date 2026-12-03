@@ -1,0 +1,5 @@
+[red bell-curve chart]
+Probabilité
+200 400 600 800 1000
+Nombre de particules
+Probabilité de voir des particules X dans l'une des moitiés. 500 particules sont de loin les plus probables et les écarts deviennent de plus en plus improbables au fur et à mesure qu'ils sont plus importants.

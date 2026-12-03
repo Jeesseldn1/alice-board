@@ -1,0 +1,41 @@
+représente entre autres le principe masculin, le soleil, la luminosité, le ciel, la chaleur, le printemps, l'élan, l'action, l'adret, etc.
+yin = 陰阴
+yang = 陽阳
+YIN
+YANG
+Terres
+Ciel
+Automne
+Printemps
+Hiver
+Été
+Nuit
+Jour
+Stock
+Flux
+Ministre
+Souverain
+Inférieur
+Supérieur
+Féminin
+Masculin
+Fils
+Père
+Cadet
+Aîné
+Roturiers
+Nobles
+Misère
+Réussite
+Deuil
+Mariage et naissance
+Pair
+Impair
+Occupé
+Occupant
+Élève
+Maître
+Silence
+Parole
+Recevoir
+Donner

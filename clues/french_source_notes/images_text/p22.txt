@@ -1,0 +1,2 @@
+[caisson diagram: 10 blue dots on the left, empty right; no text in the graphic]
+Pour comprendre ce que l'entropie représente, considérons un système composé d'un caisson isotherme avec deux compartiments dont le compartiment de gauche contiendra 10 molécules de gaz.

@@ -1,0 +1,1 @@
+L'entropie mesure le degré de dispersion de l'énergie dans l'espace et dans le temps. Autrement dit, l'entropie mesure le degré d'incertitude d'un observateur quant à son environnement.

@@ -1,0 +1,14 @@
+Événement
+Probabilités
+Réalisation
+Décisions
+Conséquences
+Temps
+0,6
+Pluie
+parapluie — protégé
+non — mouillé
+0,4
+Soleil
+parapluie — encombré
+non — non
