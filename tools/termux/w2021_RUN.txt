@@ -1,0 +1,31 @@
+# Alice w2021 — word 20/21 reassessment. Paste in Termux. Unpacks into ~ beside hunt.py.
+# Holds the strong frame; varies 20-21 over central-theme chapter-opening candidates.
+# Counter W2021 i/N. Skip already-logged. Errors are shown and STOP. Hit = template name only.
+cd ~
+termux-wake-lock 2>/dev/null || true
+HUNT="$HOME/hunt.py"
+[ -f "$HUNT" ] || { echo "ERROR: ~/hunt.py not found"; exit 1; }
+cd "$HOME"
+if [ ! -d w2021 ]; then
+  f=$(find ~/storage/shared/Download ~/storage/downloads ~/downloads -name 'w2021*.tar.gz' 2>/dev/null | head -1)
+  echo "pack: $f"
+  [ -n "$f" ] || { echo "ERROR: w2021.tar.gz not found in Downloads"; exit 1; }
+  tar xzf "$f" -C . || { echo "ERROR: untar failed"; exit 1; }
+fi
+grep -o '"label": "W2021_[^"]*"' ~/searches.log 2>/dev/null | sed 's/.*"\(W2021_[^"]*\)"/\1/' | sort -u > ~/done_w2021.txt || true
+N=$(find w2021/tpl -name '*.txt' 2>/dev/null | wc -l)
+i=0; r=0
+for f in $(find w2021/tpl -name '*.txt' 2>/dev/null | sort); do
+  i=$((i+1)); base=$(basename "$f" .txt); L="W2021_$base"
+  if ! grep -qxF "$L" ~/done_w2021.txt 2>/dev/null; then
+    r=$((r+1))
+    python3 "$HUNT" solvefile "$HOME/$f" --fast --path "m/84'/0'/0'/0/0" --gap 1 --password-file "$HOME/.huntpw" --label "$L"
+    rc=$?
+    if [ $rc -ne 0 ]; then echo; echo "ERROR: hunt.py exited $rc on $L"; exit 1; fi
+    if [ -f ~/FOUND_SECRET.txt ]; then echo; echo "HIT $L"; exit 0; fi
+  fi
+  printf "\rW2021 %d/%d (run %d)" "$i" "$N" "$r"
+done
+echo; echo ALLDONE
+grep -c '"address_match": true' ~/searches.log 2>/dev/null || true
+ls -l ~/FOUND_SECRET.txt 2>/dev/null || echo "no FOUND_SECRET.txt (expected if no hit)"
