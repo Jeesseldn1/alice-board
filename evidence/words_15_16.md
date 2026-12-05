@@ -58,3 +58,8 @@ Clue 11 (@e_ducat, 19 Dec 2024): « Les années olympiques sont en lien avec la 
 - Coinaute (19 May 2023): born Paris 1974, Centrale Lyon 1997, Paymium 2014, Blockchain.io 2017, ACINQ founder. All false. https://coinaute.com/qui-est-pierre-noizat/
 - societe.com: merges a Gouzon namesake business registered 1960.
 - Le Figaro / BFMTV / Wikidata: born 1965. False, but published May 2025, after clue 11.
+
+
+## Cross-refs (5 Dec 2026 audit)
+
+See [words_15_24_audit.md](words_15_24_audit.md) for the 15–24 overview. New concrete weakness called out there: the held pair is forced more by “only 2018/2022 have a printed rank-word in the book” (`analysis/heavy_research_2026-12-04.md` F1) than by the biography alone — the strongest bio years (1960, 1980, 2012, 2024) fail the printed-word column. That is a strength *if* the launch post’s « 21 sont cachés dans ce livre » binds every French word; it is a weakness *if* Fork B (rank-word need not be printed) is allowed. Order remains open (both in the ×160).

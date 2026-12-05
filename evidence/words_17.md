@@ -35,3 +35,8 @@ Do not include pierre (already used for 13–14).
 ## Recommendation
 
 Keep accepter as the default. Only hedge with abdiquer and acteur if expanding the slot.
+
+
+## Cross-refs (5 Dec 2026 audit)
+
+See [words_15_24_audit.md](words_15_24_audit.md). Concrete weakness restated: clue 3 (« Département d'origine ») and clue 11 (« en lien avec le nom de l'auteur ») are the only batch-1/batch-2 pair that change the *subject* of a slot rather than only naming its position (`clue_split_analysis.md`). accepter is the combined reading (département of the surname → rank 23). It is not forced by either clue alone. pierre remains the literal-name alternative; it collides with held 13–14 only under a no-repeat rule the clues never state.

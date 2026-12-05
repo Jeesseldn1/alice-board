@@ -1,0 +1,73 @@
+# Evidence: words 20–21 (chapter opening)
+
+Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
+
+**Held value:** **énergie / physique** (both orders in the ×160 via `perm energie physique` → ×2). Locked to the opening of chapter 4 « Énergie ». Soft lock: circular with reserving physique out of the pictures (SETTLED).
+
+## Exact clues
+
+**Clue 5** (@e_ducat, 12 Sep 2024, https://x.com/e_ducat/status/1834167203626660292):
+
+> 2 dans un chapitre qui traite d'un thème central du livre.
+
+English gloss: “2 in a chapter that deals with a central theme of the book.”
+
+**Clue 13** (@e_ducat, 25 Dec 2024, https://x.com/e_ducat/status/1871841552265543813):
+
+> Les 20e et 21e mots apparaissent au début d’un chapitre qui traite d’un thème central du livre.
+
+English gloss: “The 20th and 21st words appear at the beginning of a chapter that deals with a central theme of the book.” Narrows clue 5 with « au début »; names positions 20–21. No conflict, only a tighter reading.
+
+## How the held expansion is generated
+
+- Interpret « thème central » as chapter **4. Énergie** (book title theme) rather than chapter **11. Monnaie** (subtitle theme).
+- Interpret « au début » as the first paragraph of that chapter.
+- Take the first two **distinct** exact French BIP39 words in reading order.
+
+Everand p34 (`everand/text/p034.txt`), opening after the heading « 4. Énergie »:
+
+> Pourquoi écrire sur l'énergie ? C'est à la fois une abstraction et une réalité **physique** universelle …
+
+First two distinct list words: **énergie** (rank 670), **physique** (rank 1478). Both are in the 558 list (énergie also in pictures; physique once inside p116).
+
+Held ×160 includes `perm energie physique` → 2 orders. (Some older templates fixed the appearance order only.)
+
+## Evidence for
+
+- Slot and « au début d'un chapitre … thème central » are explicit (clues 5 and 13).
+- Chapter 4 is titled Énergie; the book title leads with énergie.
+- Observation of the Everand opening is reproducible (p34).
+- w2021 (3 Dec, user Termux) cleared other pairs over `{énergie, physique, source, travail, chaleur}` under the held 1–19 + 22–24 frame (1,600 phrases, gated 0). That clears those pairs **on the classic 1–12 prefix only**.
+
+## Concrete weaknesses
+
+- **« Au début » is vague:** first sentence, first paragraph, first page, or chapter title alone. Not defined.
+- **Which chapter:** article « un », not « le ». Chapter 11 Monnaie is equally “a” central theme (subtitle of the book). First BIP39 words there (p108): **monnaie, pièce, métal, mesure, …** → main alternates monnaie/pièce and pièce/métal (hypothesis #49; tested inside Q1 with 0 hits on the Fork A 1–12 pool, not on every 1–12).
+- **Circularity with the picture filter (SETTLED / ledger):** énergie fails a cross-picture repeat ban on its own (cover + p17 + p37×6 + p116×5). **physique** is printed **once** on p116 and would survive a pure Trinity filter; it is reserved out of 1–12 **because** it is held for 20–21. That reservation is what makes the classic loose-12 reach exactly 12 without physique. Bidirectional circularity is real.
+- **Edition risk:** hunters report chapter-opening text changed between the May 2024 print and later ebooks (`clue_split_analysis.md`). Everand p34 / p108 may not match the launch print. Unverified without a print photo.
+- Ch4 opening also contains **source** and **relatif** later in the first screen; a looser “first page” reading expands the pair set.
+
+## Real alternatives (verified BIP39 + 558)
+
+| Pair | Source | In BIP39? | In 558? | Notes |
+|---|---|---|---|---|
+| énergie / physique (held) | ch4 first two | yes | yes | circular with pictures |
+| physique / source | ch4 early words | yes | yes | cleared under held 1–12 by w2021 (gated) |
+| monnaie / pièce | ch11 first two | yes | yes | H49; Q1 0 on Fork A prefixes |
+| pièce / métal | ch11 after dropping repeated monnaie | yes | yes | H49; Q1 0 on Fork A prefixes |
+| mesure / … | ch11 “mesure des valeurs” | yes | yes | early in ch11; not a preferred lock |
+
+Whole-chapter pools (clue 5 without « au début ») are much larger and were searched by other hunters without hits; not re-opened here.
+
+## Confidence
+
+**Medium.** The slot is explicit; the exact pair depends on chapter choice, how long « au début » is, and the physique reservation. Stronger than 18–19’s unknown pair only because the reading produces a unique ordered pair once those choices are fixed — and those choices are the soft part.
+
+## Single check that would most raise confidence
+
+A side-by-side photo of the May 2024 print’s first paragraph of chapter 4 and chapter 11 versus Everand p34 / p108.
+
+## Cross-refs
+
+- Circularity: SETTLED held frame; `ledger_13_24_2026-11-20.md` §20–21; [../risks/CURRENT_RISKS.md](../risks/CURRENT_RISKS.md) R1
+- H49: [../hypotheses/H49.md](../hypotheses/H49.md)

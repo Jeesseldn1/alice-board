@@ -1,0 +1,65 @@
+# Evidence: words 18–19 (sommaire)
+
+Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
+
+**Held candidate set (not one pair):** any ordered pair from `{amour, bonheur, économie, progrès, science}` → **20** orientations. That is the « sommaire 5 » piece of the held ×160 expansion (`pick amour bonheur economie progres science` = P(5,2) = 20).
+
+## Exact clues
+
+**Clue 4** (@e_ducat, 6 Sep 2024, https://x.com/e_ducat/status/1831964801645568417):
+
+> 2 dans le sommaire.
+
+English gloss: “2 in the table of contents.”
+
+**Clue 12** (@e_ducat, 25 Dec 2024, https://x.com/e_ducat/status/1871841169136918709):
+
+> Les 18e et 19e mots sont dans le sommaire.
+
+English gloss: “The 18th and 19th words are in the table of contents.” Restates clue 4 with positions named. No conflict between the two clues.
+
+## How the held expansion is generated
+
+- Full inventory of exact French BIP39 words that appear as **chapter / part titles in the sommaire** (Everand p2–p3; also `images_text/sommaire.txt`): **énergie, économie, monnaie, progrès, amour, bonheur, science** (7 words). Re-checked 5 Dec 2026 against `french.txt` and `book_bip39_exact_558.tsv`. Other TOC titles (bitcoin, inflation, entropie, information, religion, confiance, …) are **not** French BIP39 words.
+- Team trim (interpretive, not in the clue): drop énergie and monnaie because they are used as held 13–14 / 20–21 under a no-repeat reading → leftover **5** → `pick` 2 of 5 = **20** ordered pairs.
+- Order inside the sommaire is **not** required by the clue; the held frame tries every orientation.
+- Ranks (1-based French): amour 97, bonheur 261, économie 618, progrès 1555, science 1728. All **yes** in the 558 list (body text; none of these five is a picture word).
+
+## Evidence for
+
+- Slot location is explicit twice (clue 4 then clue 12).
+- The 7-word inventory is exhaustive for chapter-title BIP39 words in the Everand sommaire (p2: Partie I–II titles; p3: 17 Amour … 23 Science, plus earlier économie / monnaie / progrès / énergie).
+- Hunters report the sommaire did not change between editions (`locked_words_audit_2026-11-19.md`).
+- Q1-wide templates used the full 7 (`pick energie economie monnaie progres amour bonheur science` = 42 pairs); the held ×160 uses the trimmed 5.
+
+## Concrete weaknesses
+
+- **Which pair is unknown.** The clue only says « 2 dans le sommaire ». Confidence in the pool is high; confidence in any single pair is low.
+- **No-repeat trim to 5 is a team choice**, not in the clue. If 13–14 or 20–21 are not énergie/monnaie, the pool should stay at 7 (42 pairs). If the author allows the same French word twice in the phrase, énergie and monnaie stay.
+- **Part / section titles vs chapter titles.** « Partie I : Qu'est-ce que l'énergie ? » and « Partie II : Économie et monnaie » put énergie / économie / monnaie in the sommaire; counting only numbered chapter titles would still leave those three plus progrès, amour, bonheur, science.
+- **2024-print sommaire unverified.** Heavy research (4 Dec) notes the Everand text is a later revision; if chapter titles were edited, the pool could shift. Unverified.
+
+## Real alternatives (verified BIP39 + 558)
+
+| Set | Size | In French BIP39? | In 558? | Notes |
+|---|---|---|---|---|
+| Held 5: amour, bonheur, économie, progrès, science | 20 ordered pairs | yes | yes | current held |
+| Full 7: held 5 + énergie + monnaie | 42 ordered pairs | yes | yes | Q1-wide; restores words dropped only by no-repeat |
+| Fixed sommaire reading order (two consecutive BIP39 titles) | small | yes | yes | author silent on order; not used in held |
+| Same word twice (e.g. amour amour) | +7 | yes | yes | usually out; clue never bans it |
+
+Do **not** invent non-BIP39 TOC titles as candidates.
+
+## Confidence
+
+**Medium** for the 5-or-7 pool; **weak** for any one pair. The slot is explicit; the pair is not. The trim to 5 is the main soft step.
+
+## Single check that would most raise confidence
+
+A photo of the May 2024 print sommaire (same page as the Everand p2–p3 TOC), confirming the seven BIP39 titles are unchanged and that no extra BIP39 title appears.
+
+## Cross-refs
+
+- Expansion math: [words_15_24_audit.md](words_15_24_audit.md)
+- Risks: [../risks/CURRENT_RISKS.md](../risks/CURRENT_RISKS.md) R1 (18–19 = largest combinatorial piece inside 15–21)
+- Prior ledger: `ledger_13_24_2026-11-20.md` §18–19 (working box)
