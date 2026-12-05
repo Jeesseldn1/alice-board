@@ -8,3 +8,4 @@ One page per word slot (or slot pair). `clues/SETTLED.md` still wins.
 - Words 20–21: [words_20_21.md](words_20_21.md) (stubs [word_20.md](word_20.md), [word_21.md](word_21.md))
 - Words 22–24: [words_22_24.md](words_22_24.md) (stubs [word_22.md](word_22.md), [word_23.md](word_23.md), [word_24.md](word_24.md))
 - **Overview 15–24:** [words_15_24_audit.md](words_15_24_audit.md) (5 Dec 2026)
+- **Photo re-audit 15–21 (6 Dec 2026):** [re_audit_15_21.md](re_audit_15_21.md)
