@@ -2,7 +2,9 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
-**Held value:** **énergie / physique** (both orders in the ×160 via `perm energie physique` → ×2). Locked to the opening of chapter 4 « Énergie ». Soft lock: circular with reserving physique out of the pictures (SETTLED).
+> **Accepted 6 Dec 2026 (03:04 SGT, user):** held 20–21 is now the 8 ordered pairs énergie/physique, physique/énergie, physique/source, source/physique, monnaie/pièce, pièce/monnaie, pièce/métal, métal/pièce. Held 13–24 frame ×1344 (with 18–19 at 42 pairs). Text below describes the earlier single-pair hold.
+
+**Earlier held value:** **énergie / physique** (both orders in the ×160 via `perm energie physique` → ×2). Locked to the opening of chapter 4 « Énergie ». Soft lock: circular with reserving physique out of the pictures (SETTLED).
 
 ## Exact clues
 

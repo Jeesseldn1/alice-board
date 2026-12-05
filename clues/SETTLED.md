@@ -37,8 +37,8 @@ Last corrected 2026-12-04 03:32 SGT.
 - 15–16: vision / vitesse, user lock. Fork B still open: clue 11 may mean the rank-word need not be printed.
   - 4 Dec corpus fact: of all Olympic years 1960–2024, **only 2018 vision and 2022 vitesse** map to an exact word printed in the book (launch post 15 Aug 2024: « dont 21 sont cachés dans ce livre »). Fork B is the only way any other year comes back. See analysis/heavy_research_2026-12-04.md.
 - 17: accepter, user lock. pierre / abdiquer only burned on old prefixes. Clue 11 says the name.
-- 18–19: sommaire 5 (amour bonheur économie progrès science).
-- 20–21: énergie / physique, locked to ch4 opening, **circular** with reserving them out of the pictures.
+- 18–19: full sommaire 7 (amour bonheur économie progrès science énergie monnaie), 42 ordered pairs. User decision 6 Dec 2026 02:39 SGT (t995u), replacing the no-repeat trim to 5.
+- 20–21: held set of 8 ordered pairs, accepted by the user 6 Dec 2026 03:04 SGT (t998u): énergie/physique, physique/énergie, physique/source, source/physique, monnaie/pièce, pièce/monnaie, pièce/métal, métal/pièce (ch4 opening p34 + ch11 opening p108). Lead pair still énergie/physique. Held 13–24 frame is now ×1344 (2×2×1×42×8×1). Physique reservation out of 1–12 remains circular.
 - Do not re-sweep 15–21 on the classic prefix.
 - 1 Dec arithmetic: “only plurals banned” on the classic 7 gives 14 *interior* words; adding cover monnaie/pierre makes 16. Clue 10 puts 13–14 inside the 14. Same problem for “only the three named” if every survivor must be the 14. Fork A (three out, then choose from a larger pool) is not killed by that alone.
 
