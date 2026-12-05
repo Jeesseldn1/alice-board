@@ -2,7 +2,9 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
-**Held candidate set (not one pair):** any ordered pair from `{amour, bonheur, économie, progrès, science}` → **20** orientations. That is the « sommaire 5 » piece of the held ×160 expansion (`pick amour bonheur economie progres science` = P(5,2) = 20).
+> **User decision 6 Dec 2026 (02:39 SGT):** 18–19 pool raised to the full sommaire 7 (amour, bonheur, économie, progrès, science, énergie, monnaie) → **42** ordered pairs. Held 13–24 frame is now ×336. The 5-word text below is the earlier state.
+
+**Earlier held candidate set (not one pair):** any ordered pair from `{amour, bonheur, économie, progrès, science}` → **20** orientations. That is the « sommaire 5 » piece of the held ×160 expansion (`pick amour bonheur economie progres science` = P(5,2) = 20).
 
 ## Exact clues
 

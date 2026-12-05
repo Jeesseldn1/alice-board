@@ -4,6 +4,8 @@ Written ~18:45 SGT (Asia/Singapore), user plan t994u. **Analysis only: no solver
 
 **Plan restated.** Words 1–14 stay freely open and alternating. Goal: raise confidence in 15–24 before any brute force of 1–14.
 
+> **Update 6 Dec 2026:** user raised 18–19 to the full sommaire 7 (42 pairs); held frame is now 2×2×1×42×2×1 = **×336**. Table rows below show the earlier ×160 state.
+
 **Held ×160 expansion (what the number means):**
 
 | Slots | Rule in templates | Factor |
