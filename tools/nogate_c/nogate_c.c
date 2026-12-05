@@ -2,7 +2,9 @@
  * No clue-9 gate. Never prints a phrase. On hit: writes FOUND_SECRET (arg) and "HIT\n".
  * usage: ./nogate_c blocks.bin english.txt target_h160_hex win_idx gap found_path
  * blocks.bin format matches hunt.py run_fast packing (nl, base[4], sc, expected[8], lists).
- * sc/expected ignored. */
+ * sc/expected ignored.
+ * v2 (5 Dec 2026): PBKDF2 + chain node computed once per phrase and reused for all gap indexes;
+ * derive failures are counted (atomic) and printed as a separate stdout line "FAILS n" before "DONE a b". */
 #include <stdio.h>
 #include <stdlib.h>
 #include <stdint.h>
@@ -20,6 +22,7 @@ static List *lists; static uint32_t nl;
 static uint64_t base[4];
 static uint64_t outer_total; static volatile uint64_t outer_done;
 static volatile int g_hit = 0;
+static volatile uint64_t g_fail = 0; /* derive failures (atomic), reported as a FAILS line */
 static pthread_mutex_t mu = PTHREAD_MUTEX_INITIALIZER;
 static int nthreads;
 static char *words[2048];
@@ -101,14 +104,23 @@ static int ckd(uint8_t k[32], uint8_t c[32], uint32_t i) {
     return 0;
 }
 
-/* derive m/84'/0'/0'/0/{idx} P2WPKH hash160 */
-static int derive_h160(const char *mn, int idx, uint8_t out[20]) {
-    uint8_t seed[64], I[64], k[32], c[32];
+/* v2 (5 Dec 2026): seed reuse. PBKDF2 + master + m/84'/0'/0'/0 once per phrase,
+ * then one CKD + hash160 per address index. Same results as the old derive_h160. */
+static int derive_chain(const char *mn, uint8_t k[32], uint8_t c[32]) {
+    uint8_t seed[64], I[64];
     pbkdf2_mnemonic(mn, seed);
     hmac_sha512((const uint8_t *)"Bitcoin seed", 12, seed, 64, I);
     memcpy(k, I, 32); memcpy(c, I + 32, 32);
-    uint32_t path[5] = { 84u | 0x80000000u, 0u | 0x80000000u, 0u | 0x80000000u, 0u, (uint32_t)idx };
-    for (int s = 0; s < 5; s++) if (ckd(k, c, path[s]) != 0) return -1;
+    uint32_t path[4] = { 84u | 0x80000000u, 0u | 0x80000000u, 0u | 0x80000000u, 0u };
+    for (int s = 0; s < 4; s++) if (ckd(k, c, path[s]) != 0) return -1;
+    return 0;
+}
+
+/* ckd() modifies k and c in place, so work on copies of the chain node. */
+static int derive_child_h160(const uint8_t k0[32], const uint8_t c0[32], uint32_t idx, uint8_t out[20]) {
+    uint8_t k[32], c[32];
+    memcpy(k, k0, 32); memcpy(c, c0, 32);
+    if (ckd(k, c, idx) != 0) return -1;
     secp256k1_pubkey pub;
     if (!secp256k1_ec_pubkey_create(ctx, &pub, k)) return -1;
     uint8_t ser[33]; size_t outlen = 33;
@@ -236,8 +248,10 @@ static void *worker(void *arg) {
             extract_idxs(w, idxs);
             build_mnemonic(idxs, mn, sizeof mn);
             if (!mn[0]) continue;
+            uint8_t ck[32], cc[32];
+            if (derive_chain(mn, ck, cc) != 0) { __sync_add_and_fetch(&g_fail, 1); continue; }
             for (int gi = 0; gi < gap; gi++) {
-                if (derive_h160(mn, gi, h) != 0) continue;
+                if (derive_child_h160(ck, cc, (uint32_t)gi, h) != 0) { __sync_add_and_fetch(&g_fail, 1); continue; }
                 if (memcmp(h, target_h160, 20) == 0) {
                     report_hit(mn);
                     break;
@@ -252,9 +266,10 @@ static void *worker(void *arg) {
 
 /* single-phrase mode for validation: argv style --one MNEMONIC */
 static int mode_one(const char *mn, int gap_n) {
-    uint8_t h[20];
+    uint8_t h[20], ck[32], cc[32];
+    if (derive_chain(mn, ck, cc) != 0) { printf("DERIVE_FAIL chain\n"); return 1; }
     for (int gi = 0; gi < gap_n; gi++) {
-        if (derive_h160(mn, gi, h) != 0) { printf("DERIVE_FAIL %d\n", gi); return 1; }
+        if (derive_child_h160(ck, cc, (uint32_t)gi, h) != 0) { printf("DERIVE_FAIL %d\n", gi); return 1; }
         for (int i = 0; i < 20; i++) printf("%02x", h[i]);
         printf("\n");
     }
@@ -313,6 +328,8 @@ int main(int argc, char **argv) {
 
     fprintf(stderr, "nogate_c: done outer_done=%llu hit=%d\n",
             (unsigned long long)outer_done, g_hit);
+    if (g_fail) fprintf(stderr, "nogate_c: WARNING %llu derive failures\n", (unsigned long long)g_fail);
+    printf("FAILS %llu\n", (unsigned long long)g_fail);
     printf("DONE %llu %llu\n", (unsigned long long)outer_done, (unsigned long long)outer_total);
     return g_hit ? 0 : 0;
 }
