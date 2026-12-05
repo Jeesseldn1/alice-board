@@ -67,6 +67,14 @@ Two additional unnumbered rules for choosing the 12 interior picture words. They
 | [picture_12_H_C_hamming.md](picture_12_H_C_hamming.md) | Hamming weight 1 on the launch pictures (keep words that appear in exactly one of the 7) | user | 2026-12-05 | Open / untested |
 | [picture_12_H_A_degree.md](picture_12_H_A_degree.md) | Lowest-degree 7 launch pictures, then the ordered exact words inside them | user | 2026-12-05 | Open / untested |
 
+## Next three 1–12 frames (5 Dec 2026)
+
+Three location-constrained candidate lists for words 1–12, none the classic loose-12 and none Hypothesis A's list. Status: Open / untested. No solver was run. All three sit inside pools already swept under the clue-9 gate (see the file).
+
+| File | Frames | Origin | Date | Status |
+|---|---|---|---|---|
+| [next_frames.md](next_frames.md) | 1 W1 sibling (within-picture ban, énergie reserved, source header kept); 2 rarity incl. p291 (12 rarest picture words); 3 two words per picture (14 = 7×2) | assistant (bot-proposed), requested by user t992u | 2026-12-05 | Open / untested |
+
 ## Counts by status
 
 - Open / untested: 31
