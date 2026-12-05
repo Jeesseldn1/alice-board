@@ -1,0 +1,37 @@
+# Evidence: word 17 (linked to the author's name)
+
+Added 5 Dec 2026 SGT. `clues/SETTLED.md` still wins. Held value: **accepter** (user lock).
+
+- Clue 3: « Département d'origine. »
+- Clue 11: « Le 17e mot est en lien avec le nom de l'auteur. »
+
+## Primary reading (current lock)
+
+- Département d'origine of the Noizat surname = **Creuse (23)**.
+- French BIP39 1-based rank 23 = **accepter**.
+- accepter is in the book's 558 exact-form words (5 occurrences in the Everand text).
+- Confidence: high (about 75–80 %). Still an inference, because clue 11 says « nom », not explicitly « département ».
+
+## Alternative name / département links worth carrying
+
+| Département / link | Number | Rank | Word | In 558? | Notes |
+|---|---|---|---|---|---|
+| Creuse (primary) | 23 | 23 | accepter | yes | strongest |
+| Allier | 03 | 3 | abdiquer | yes | third-strongest concentration |
+| Indre | 36 | 36 | acteur | **no** (book has only the plural « acteurs ») | second-strongest |
+| adopter | - | 46 | adopter | yes | weaker name-play |
+| creuser | - | 470 | creuser | **no** (not printed in the book) | direct Creuse verb |
+
+Ranks checked against the official French BIP39 list. "In 558?" checked against `book_bip39_exact_558.tsv` and the Everand page text. The surname-concentration order (Creuse, then Indre, then Allier) is as supplied by the user, not re-verified here.
+
+Do not include pierre (already used for 13–14).
+
+## Tests already run (from SETTLED / runs.csv)
+
+- accepter: held in the main frame.
+- pierre / abdiquer: 0, but only on old 1–12 prefixes.
+- adopter: Q5, 14.6k, 0 hits (4 Dec 2026).
+
+## Recommendation
+
+Keep accepter as the default. Only hedge with abdiquer and acteur if expanding the slot.
