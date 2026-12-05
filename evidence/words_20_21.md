@@ -2,6 +2,35 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
+> **Accepted 6 Dec 2026 (03:23 SGT, user):** held 20–21 is now **24 ordered pairs**, every ordered pair of two different words from the first four BIP39 words of the ch4 opening (p34: énergie, physique, source, relatif) or of the ch11 opening (p108: monnaie, pièce, métal, mesure). No cross-chapter pairs (clue 13: « au début d'un chapitre »). Held 13–24 frame **×4032**. Replaces the 8-pair set of 03:04.
+>
+> | # | 20 | 21 | Source |
+> |---|---|---|---|
+> | 1 | énergie | physique | ch4 p34 |
+> | 2 | énergie | source | ch4 p34 |
+> | 3 | énergie | relatif | ch4 p34 |
+> | 4 | physique | énergie | ch4 p34 |
+> | 5 | physique | source | ch4 p34 |
+> | 6 | physique | relatif | ch4 p34 |
+> | 7 | source | énergie | ch4 p34 |
+> | 8 | source | physique | ch4 p34 |
+> | 9 | source | relatif | ch4 p34 |
+> | 10 | relatif | énergie | ch4 p34 |
+> | 11 | relatif | physique | ch4 p34 |
+> | 12 | relatif | source | ch4 p34 |
+> | 13 | monnaie | pièce | ch11 p108 |
+> | 14 | monnaie | métal | ch11 p108 |
+> | 15 | monnaie | mesure | ch11 p108 |
+> | 16 | pièce | monnaie | ch11 p108 |
+> | 17 | pièce | métal | ch11 p108 |
+> | 18 | pièce | mesure | ch11 p108 |
+> | 19 | métal | monnaie | ch11 p108 |
+> | 20 | métal | pièce | ch11 p108 |
+> | 21 | métal | mesure | ch11 p108 |
+> | 22 | mesure | monnaie | ch11 p108 |
+> | 23 | mesure | pièce | ch11 p108 |
+> | 24 | mesure | métal | ch11 p108 |
+
 > **Accepted 6 Dec 2026 (03:04 SGT, user):** held 20–21 is now the 8 ordered pairs énergie/physique, physique/énergie, physique/source, source/physique, monnaie/pièce, pièce/monnaie, pièce/métal, métal/pièce. Held 13–24 frame ×1344 (with 18–19 at 42 pairs). Text below describes the earlier single-pair hold.
 
 **Earlier held value:** **énergie / physique** (both orders in the ×160 via `perm energie physique` → ×2). Locked to the opening of chapter 4 « Énergie ». Soft lock: circular with reserving physique out of the pictures (SETTLED).

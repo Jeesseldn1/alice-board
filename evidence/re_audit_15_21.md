@@ -1,5 +1,7 @@
 # Re-audit words 15–21 against page images
 
+> **Resolution 6 Dec 2026 03:23 SGT (user):** gaps 1–4 covered. 20–21 held = first four BIP39 words of each opening, all within-chapter ordered pairs = **24** (12 ch4 + 12 ch11; the report's option 4 counted 16 because it kept only 4 ch11 pairs and left out mesure). Frame ×4032. Remaining open: print photos of p34/p108/sommaire; optional 17 hedge.
+
 Written 6 Dec 2026 ~03:20 SGT (Asia/Singapore), user t999u. **Analysis only: no solver, no derivation, no phrase.** `clues/SETTLED.md` wins. Final calls stay with the user. Absence of an interpretation is not evidence against a reading.
 
 **Images opened this pass (Read on the files):** `photos/everand_pages/p002.jpg`, `p003.jpg`, `p019.jpg`, `p034.jpg`, `p048.jpg`, `p069.jpg`, `p072.jpg`, `p099.jpg`, `p102.jpg`, `p108.jpg`. Cross-check TOC: `photos/sample_pages/p002.jpg` (Kindle/Amazon reader). Print spine/back only: `spine/back_cover.jpg`, `spine/marseille_shelf.jpg` (no chapter-opening photos of the May 2024 print in the repo). OCR companions: `everand/text/pNNN.txt`. Membership: official `french.txt` (NFC) + `book_bip39_exact_558.tsv`.
