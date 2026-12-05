@@ -4,6 +4,8 @@ Written ~18:45 SGT (Asia/Singapore), user plan t994u. **Analysis only: no solver
 
 **Plan restated.** Words 1–14 stay freely open and alternating. Goal: raise confidence in 15–24 before any brute force of 1–14.
 
+> **Update 6 Dec 2026 (03:39 SGT):** 13–14 = 30 ordered pairs (front monnaie/pierre lead + back-cover once-only six); full 13–24 frame **×60480**. See [words_13_14.md](words_13_14.md).
+>
 > **Update 6 Dec 2026 (03:23 SGT):** 20–21 = 24 within-chapter ordered pairs (first four BIP39 words of ch4 p34 and ch11 p108); frame **×4032**.
 >
 > **Update 6 Dec 2026 (03:04 SGT):** user set 20–21 to 8 ordered pairs (ch4 énergie/physique, physique/source; ch11 monnaie/pièce, pièce/métal; both orders); held frame now 2×2×1×42×8×1 = **×1344**.

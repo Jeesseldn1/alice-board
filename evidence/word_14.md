@@ -1,3 +1,3 @@
-# Evidence parameters: word 14
+# Word 14
 
-_To be filled._
+See [words_13_14.md](words_13_14.md) (30 ordered pairs, accepted 6 Dec 2026).
