@@ -58,6 +58,15 @@ Status is the archive editor's classification of the recorded status line (the o
 | 50 | [Q1 — Fork A pool × widened frame (QUEUED, not run)](H50.md) | assistant (bot-proposed) | 2026-12-04 | Tested (all 0 hits) | Q1, Q3 |
 | 51 | [Q2 — no-gate hedge (QUEUED, not run)](H51.md) | assistant (bot-proposed) | 2026-12-04 | Tested (all 0 hits) | Q1, Q2, Q4, Q5 |
 
+## Picture-12 selection rules (5 Dec 2026)
+
+Two additional unnumbered rules for choosing the 12 interior picture words. They are not part of #1–51. Status: Open / untested. No solver was run.
+
+| File | Rule | Origin | Date | Status |
+|---|---|---|---|---|
+| [picture_12_H_C_hamming.md](picture_12_H_C_hamming.md) | Hamming weight 1 on the launch pictures (keep words that appear in exactly one of the 7) | user | 2026-12-05 | Open / untested |
+| [picture_12_H_A_degree.md](picture_12_H_A_degree.md) | Lowest-degree 7 launch pictures, then the ordered exact words inside them | user | 2026-12-05 | Open / untested |
+
 ## Counts by status
 
 - Open / untested: 31
