@@ -73,7 +73,7 @@ Three location-constrained candidate lists for words 1–12, none the classic lo
 
 | File | Frames | Origin | Date | Status |
 |---|---|---|---|---|
-| [next_frames.md](next_frames.md) | 1 W1 sibling (within-picture ban, énergie reserved, source header kept); 2 rarity incl. p291 (12 rarest picture words); 3 two words per picture (14 = 7×2) | assistant (bot-proposed), requested by user t992u | 2026-12-05 | Open / untested |
+| [next_frames.md](next_frames.md) | 1 W1 sibling (within-picture ban, énergie reserved, source header kept); 2 rarity incl. p291 (12 rarest picture words); 3 two words per picture (14 = 7×2); plus Frame 1 source-in-slot-2 alternate | assistant (bot-proposed), requested by user t992u, tested t993u | 2026-12-05 | Tested (all 0 hits) |
 
 ## Counts by status
 

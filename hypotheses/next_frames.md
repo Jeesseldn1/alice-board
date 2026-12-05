@@ -1,6 +1,6 @@
 # Next three 1–12 frames (location-constrained)
 
-Written 5 Dec 2026 (analysis only: **no solver, no hunt.py, no nogate_c, no derivation, no checksum, no 24-word phrase**; only 12-word lists). `clues/SETTLED.md` wins over this file. Status of all three: **Open / untested** (see "Status against spent pools" below). Requested by the user (t992u).
+Written 5 Dec 2026 (analysis only: **no solver, no hunt.py, no nogate_c, no derivation, no checksum, no 24-word phrase**; only 12-word lists). `clues/SETTLED.md` wins over this file. Status of all three: **Tested (all 0 hits)** on 5 Dec 2026 18:38 SGT under the held 15–24 frame (see Tested section). Requested by the user (t992u).
 
 **Context restated.** Clue 10: words 1–14 are « contenus dans les images, prises dans l'ordre »; 13–14 are monnaie / pierre on the cover; million / minutes / opinions are out. So words 1–12 come from the interior pictures in picture order, and within a picture in reading order. Pool: the exact French BIP39 words printed in the book (`book_bip39_exact_558.tsv`, locations in `book_bip39_558_locations_2026-11-19.tsv` and the Everand page text `everand/text/pNNN.txt`). Later-edition pictures (p22, p24, p25, p41, p50, p67, p95) are out. The classic loose-12 (`échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier`) is **not** reused. Hypothesis A's new 12 (`bilan pluie soleil joindre métier` + the p291 seven) is **not** reused.
 
@@ -181,6 +181,18 @@ Verified programmatically: 12 words, 12 distinct, all in `french.txt` (NFC), all
 Per `SETTLED.md` (4 Dec) every picture-order 12-subset of the N=16 and N=23 pools was cleared under the held 15–24 frame **with the clue-9 gate**, so these three are only open (a) if clue 9's eight words or the held 15–24 frame are wrong, or (b) as no-gate checks. I grepped `tested/` for these exact word sequences (accent-folded) and found no fixed-prefix record of any of them. This is a text search, not a re-run. Nothing was run to produce this file.
 
 None of these three reaches outside the Everand picture pool, so they do not touch the other live axes (print-vs-ebook pictures, words outside the pool).
+
+
+## Tested 5 Dec 2026 18:38 SGT (user go t993u)
+
+Box run, pack `nf_frames/`. Held 15–24 ×160 on each 12. Hardened hunt.py `--fast` (C, gap 1) and `nogate_batch_v2` (gap 5, seed-reuse). No phrases logged. No FOUND_SECRET.
+
+- Frame 1 (W1 sibling): gated 160, 0 gate survivors, 0 hits; no-gate 160 derived (gap 5), 0 hits.
+- Frame 1 alternate (source in slot 2): gated 160, 0 gate survivors, 0 hits; no-gate 160 derived (gap 5), 0 hits.
+- Frame 2 (rarity): gated 160, 0 gate survivors, 0 hits; no-gate 160 derived (gap 5), 0 hits.
+- Frame 3 (two words per picture): gated 160, 0 gate survivors, 0 hits; no-gate 160 derived (gap 5), 0 hits.
+
+Total: 640 gated + 640 no-gate (3,200 addresses). Status: **Tested (all 0 hits)** under the held 15–24 frame, both with and without the clue-9 gate. Duplicate convention: Frame 1 and the alternate kept held 20–21 as énergie/physique even though physique is already in the 12, same as W1; hunt.py does not drop cross-slot repeats.
 
 ## Sources
 
