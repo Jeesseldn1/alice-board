@@ -1,6 +1,8 @@
 # Evidence: word 17 (linked to the author's name)
 
-Added 5 Dec 2026 SGT. `clues/SETTLED.md` still wins. Held value: **accepter** (user lock).
+Added 5 Dec 2026 SGT. `clues/SETTLED.md` still wins. Held set (6 Dec 2026 12:07 SGT, t1007u): **{accepter, abdiquer, adopter}** (×3). Lead/default: **accepter**. **Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = {accepter, abdiquer, adopter} (3); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×181,440**; after standing no-repeat prune **×103,680**. Always/open swap still untested.
+
+Former single lock was accepter only.
 
 - Clue 3: « Département d'origine. »
 - Clue 11: « Le 17e mot est en lien avec le nom de l'auteur. »
@@ -32,9 +34,9 @@ Do not include pierre (already used for 13–14).
 - pierre / abdiquer: 0, but only on old 1–12 prefixes.
 - adopter: Q5, 14.6k, 0 hits (4 Dec 2026).
 
-## Recommendation
+## Recommendation / status
 
-Keep accepter as the default. Only hedge with abdiquer and acteur if expanding the slot.
+User expanded the held set to {accepter, abdiquer, adopter} on 6 Dec 2026. accepter remains the lead. acteur stays out (plural only in book). pierre stays out of 17 (held 13–14 under no-repeat).
 
 
 ## Cross-refs (5 Dec 2026 audit)

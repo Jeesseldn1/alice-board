@@ -2,6 +2,8 @@
 
 Added 5 Dec 2026 SGT. `clues/SETTLED.md` still wins. Held value: **vision / vitesse** (2018 / 2022).
 
+**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = {accepter, abdiquer, adopter} (3); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×181,440**; after standing no-repeat prune **×103,680**. Always/open swap still untested.
+
 Clue 11 (@e_ducat, 19 Dec 2024): « Les années olympiques sont en lien avec la biographie de l'auteur (15e et 16e mots). Attention, il y a de fausses infos sur certain sites peu fiables. Le 17e mot est en lien avec le nom de l'auteur. »
 
 ## Parameters
@@ -62,4 +64,4 @@ Clue 11 (@e_ducat, 19 Dec 2024): « Les années olympiques sont en lien avec la 
 
 ## Cross-refs (5 Dec 2026 audit)
 
-See [words_15_24_audit.md](words_15_24_audit.md) for the 15–24 overview. New concrete weakness called out there: the held pair is forced more by “only 2018/2022 have a printed rank-word in the book” (`analysis/heavy_research_2026-12-04.md` F1) than by the biography alone — the strongest bio years (1960, 1980, 2012, 2024) fail the printed-word column. That is a strength *if* the launch post’s « 21 sont cachés dans ce livre » binds every French word; it is a weakness *if* Fork B (rank-word need not be printed) is allowed. Order remains open (both orders are in the current held frame: raw ×60,480, ×34,560 after no-repeat).
+See [words_15_24_audit.md](words_15_24_audit.md) for the 15–24 overview. New concrete weakness called out there: the held pair is forced more by “only 2018/2022 have a printed rank-word in the book” (`analysis/heavy_research_2026-12-04.md` F1) than by the biography alone — the strongest bio years (1960, 1980, 2012, 2024) fail the printed-word column. That is a strength *if* the launch post’s « 21 sont cachés dans ce livre » binds every French word; it is a weakness *if* Fork B (rank-word need not be printed) is allowed. Order remains open (both orders are in the current held frame: raw ×181,440, ×103,680 after no-repeat).

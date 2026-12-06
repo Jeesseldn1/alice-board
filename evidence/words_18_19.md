@@ -2,7 +2,7 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
-**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = accepter (1); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×60,480**; after standing no-repeat prune **×34,560**. Always/open swap still untested.
+**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = {accepter, abdiquer, adopter} (3); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×181,440**; after standing no-repeat prune **×103,680**. Always/open swap still untested.
 
 > **User decision 6 Dec 2026 (02:39 SGT):** 18–19 pool raised to the full sommaire 7 (amour, bonheur, économie, progrès, science, énergie, monnaie) → **42** ordered pairs (current). Interim frame that day was ×336 (historical).
 
@@ -33,7 +33,7 @@ English gloss: “The 18th and 19th words are in the table of contents.” Resta
 
 - Slot location is explicit twice (clue 4 then clue 12).
 - The 7-word inventory is exhaustive for chapter-title BIP39 words in the Everand sommaire (p2: Partie I–II titles; p3: 17 Amour … 23 Science, plus earlier économie / monnaie / progrès / énergie).
-- Hunters report the sommaire did not change between editions (`locked_words_audit_2026-11-19.md`).
+- Hunters report the sommaire did not change between editions (`locked_words_audit_2026-11-19.md`). User 6 Dec 2026: same as first print (ruling; no print photo).
 - Q1-wide templates already used the full 7 (`pick energie economie monnaie progres amour bonheur science` = 42 pairs). The historical held ×160 used the trimmed 5; **current held 18–19 is the full 42**.
 
 ## Concrete weaknesses
@@ -41,7 +41,7 @@ English gloss: “The 18th and 19th words are in the table of contents.” Resta
 - **Which pair is unknown.** The clue only says « 2 dans le sommaire ». Confidence in the pool is high; confidence in any single pair is low.
 - **No-repeat trim to 5 is a team choice**, not in the clue. If 13–14 or 20–21 are not énergie/monnaie, the pool should stay at 7 (42 pairs). If the author allows the same French word twice in the phrase, énergie and monnaie stay.
 - **Part / section titles vs chapter titles.** « Partie I : Qu'est-ce que l'énergie ? » and « Partie II : Économie et monnaie » put énergie / économie / monnaie in the sommaire; counting only numbered chapter titles would still leave those three plus progrès, amour, bonheur, science.
-- **2024-print sommaire unverified.** Heavy research (4 Dec) notes the Everand text is a later revision; if chapter titles were edited, the pool could shift. Unverified.
+- **2024-print sommaire:** **closed by user ruling 6 Dec 2026 12:07 SGT** (« our sommaire is the same as the first print »). No May 2024 print sommaire photo is on file (only Everand p002–p003 and Kindle/Amazon `sample_pages/p002.jpg`). Not confirmed by a print photo.
 
 ## Real alternatives (verified BIP39 + 558)
 
@@ -60,7 +60,7 @@ Do **not** invent non-BIP39 TOC titles as candidates.
 
 ## Single check that would most raise confidence
 
-A photo of the May 2024 print sommaire (same page as the Everand p2–p3 TOC), confirming the seven BIP39 titles are unchanged and that no extra BIP39 title appears.
+~~A photo of the May 2024 print sommaire~~ — **no longer required.** Closed by user ruling 6 Dec 2026 (no print photo on file; user states the sommaire matches the first print).
 
 ## Cross-refs
 

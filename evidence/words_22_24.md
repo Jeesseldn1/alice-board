@@ -2,7 +2,7 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
-**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = accepter (1); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×60,480**; after standing no-repeat prune **×34,560**. Always/open swap still untested.
+**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = {accepter, abdiquer, adopter} (3); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×181,440**; after standing no-repeat prune **×103,680**. Always/open swap still untested.
 
 **Held value:** **open always win** (English BIP39 words, used as written). The always/open order swap has **never** been run (SETTLED).
 
@@ -52,7 +52,7 @@ French near-equivalents: gagner and victoire are French BIP39; ouvrir / toujours
 - Identify Samsung Galaxy anthem **« Open Always Wins »** (Jul 2024, with TOMORROW X TOGETHER; Galaxy Unpacked Paris). Sources recorded in `research_22_23.md` (Samsung Global Newsroom 17 Jul 2024 and press mirrors).
 - « wins » ∉ English BIP39 → singularise to **win**.
 - Order = slogan order: open, always, win.
-- Templates write `22: en:open`, `23: en:always`, `24: win` (English indexes). Factor ×1 in the current held frame (raw ×60,480 / no-repeat ×34,560). The always/open ×2 swap is still **untested**.
+- Templates write `22: en:open`, `23: en:always`, `24: win` (English indexes). Factor ×1 in the current held frame (raw ×181,440 / no-repeat ×103,680). The always/open ×2 swap is still **untested**.
 
 ## Evidence for
 

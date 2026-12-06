@@ -405,3 +405,10 @@ These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools alr
 - Held 13–24: raw ×60480 → **×34560** after prune (25,920 dropped). Main collisions: économie/monnaie/science (13–14∩18–19), monnaie (13–14∩20–21), monnaie/énergie (18–19∩20–21).
 - Against next_frames 1–12 (no internal repeats in any): F1 18720 (physique+source collide 20–21), F2 34560 (no overlap), F3 24816 (source). No solver run.
 - Evidence `words_13_14.md` / `words_15_24_audit.md` updated to ×34560. SETTLED (box + clues/) updated.
+
+## 2026-12-06 12:07 SGT — 17 hedge ×3 + sommaire risk closed (user t1007u)
+- Slot 17 held set expanded to {accepter, abdiquer, adopter}. Both hedges are NFC French BIP39 (ranks 3, 46) and in the 558; neither appears in F1/F2/F3.
+- Held 13–24: raw **×181,440** (was ×60,480); no-repeat **×103,680** (was ×34,560). Pure enum via hunt.py norepeat_combination_count; no solver.
+- Against next_frames: F1 56,160; F2 103,680; F3 74,448 (all ×3 vs prior joint counts).
+- Sommaire print-photo risk: **no print photo on file** (Everand p002–p003 + Kindle sample only). Closed by **user ruling** « our sommaire is the same as the first print », not by a photo.
+- p34/p108 print photos: optional only (would catch print-vs-ebook wording on ch4/ch11 openings); 24-pair set stays locked without them.

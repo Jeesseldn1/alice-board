@@ -45,9 +45,11 @@ Lead monnaie/pierre both orders (front). Plus every ordered pair from the 6 back
 | 29 | théorie | pierre | back cover |
 | 30 | théorie | science | back cover |
 
-Held 13–24 raw product: 30 × 2 (15–16) × 1 (17) × 42 (18–19) × 24 (20–21) × 1 (22–24) = **60,480** per 1–12 list.
+Held 13–24 raw product (with 17 hedge ×3): 30 × 2 (15–16) × 3 (17) × 42 (18–19) × 24 (20–21) × 1 (22–24) = **181,440** per 1–12 list.
 
-**Update 6 Dec 2026 (11:19 SGT, t1003u):** standing no-repeat rule — no BIP39 word twice in one phrase (NFC). After pruning cross-slot repeats the held 13–24 frame is **×34,560** (25,920 dropped). Main collisions: économie, monnaie, science (13–14∩18–19); monnaie (13–14∩20–21); monnaie, énergie (18–19∩20–21).
+**Update 6 Dec 2026 (12:07 SGT, t1007u):** slot 17 = {accepter, abdiquer, adopter}. Raw **×181,440**; no-repeat **×103,680** (abdiquer/adopter collide with nothing in 13–24). F1/F2/F3 contain neither hedge.
+
+**Update 6 Dec 2026 (11:19 SGT, t1003u):** standing no-repeat rule — no BIP39 word twice in one phrase (NFC). With 17={accepter} only, pruned frame was **×34,560** (25,920 dropped). Main collisions unchanged: économie, monnaie, science (13–14∩18–19); monnaie (13–14∩20–21); monnaie, énergie (18–19∩20–21).
 
 ## Residual risks
 - « la couverture » most naturally means the front; the back is usually « quatrième de couverture ». Back is a hedge.
