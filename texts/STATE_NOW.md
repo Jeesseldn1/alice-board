@@ -425,3 +425,4 @@ These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools alr
 - 6 Dec 2026 ~15:38 SGT F4 inside-only RUN on phone: 1,834 lists / 76,397,040 phrases, 0 hits (716.6 s, ~148k/s).
 - 6 Dec 2026 ~19:41 SGT F6 Core + slip FINISHED on box: 1,721,990 lists / 51,873,094,944 phrases, 0 hits (fast script from 68,800 lists). Keep-alive routine paused.
 - 6 Dec 2026 ~19:49 SGT planted-answer test: all solver paths find a checksum-invalid win wallet; the risk is only the clue 9 eight / word 24 assumptions. Faster v2 engine prepared in f6_packs/common/v2/ (needs an approved real check).
+- 6 Dec 2026 ~20:12 SGT planted test #2 (random invalid 24th word, scattered, ~15M): all engines hit; BIP84 vector pass; hunt.py --fast single-thread slowdown noted.
