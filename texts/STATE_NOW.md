@@ -412,3 +412,10 @@ These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools alr
 - Against next_frames: F1 56,160; F2 103,680; F3 74,448 (all ×3 vs prior joint counts).
 - Sommaire print-photo risk: **no print photo on file** (Everand p002–p003 + Kindle sample only). Closed by **user ruling** « our sommaire is the same as the first print », not by a photo.
 - p34/p108 print photos: optional only (would catch print-vs-ebook wording on ch4/ch11 openings); 24-pair set stays locked without them.
+
+## 2026-12-06 12:21 SGT — F4/F5/F6 1–12 frames (user t1009u)
+- Analysis only (no solver). Doc: `hypotheses/F4_F5_F6.md`; generator `analysis/f4_f5_f6/`.
+- Multipliers: raw 181,440; no-repeat **103,680** (accepter-only historical 34,560).
+- F4 (classic7, near pool, 266 yields, reading order): **25,126,398** unique 1–12 lists; ×103,680 ≈ 2.61e12 phrases. Inside-only 2,567; ICA 360,510.
+- F5: C(12,7)=792 rosters; 120 with nonempty near pools; classic exact = F4 near. Full exact sum over all large rosters not expanded.
+- F6 core = ICA 360,510 lists → 37.4B phrases @103,680 → ~10.4 h gated @1e6/s (~62 d nogate @7k/s). Held sets unchanged.

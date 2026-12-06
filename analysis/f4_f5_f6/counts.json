@@ -1,0 +1,642 @@
+{
+  "generated_at": "2026-12-06 12:21+ SGT",
+  "frame_1324": {
+    "raw": 181440,
+    "norepeat": 103680,
+    "norepeat_accepter_only": 34560
+  },
+  "F1_F2_F3": {
+    "F1": {
+      "rule": "W1 sibling; within-pic repeat ban; énergie reserved; Source d'énergie kept",
+      "words": [
+        "échelle",
+        "libre",
+        "source",
+        "fossile",
+        "travail",
+        "manuel",
+        "physique",
+        "indice",
+        "pluie",
+        "soleil",
+        "joindre",
+        "métier"
+      ],
+      "tested": "0 hits (5 Dec)"
+    },
+    "F2": {
+      "rule": "12 rarest inside BIP39 over 8 pics (p291 in)",
+      "words": [
+        "manuel",
+        "indice",
+        "pluie",
+        "soleil",
+        "joindre",
+        "métier",
+        "automne",
+        "hiver",
+        "élève",
+        "silence",
+        "recevoir",
+        "donner"
+      ],
+      "tested": "0 hits"
+    },
+    "F3": {
+      "rule": "two words per picture; énergie reserved; credits in",
+      "words": [
+        "échelle",
+        "source",
+        "libre",
+        "fossile",
+        "travail",
+        "bilan",
+        "indice",
+        "baguette",
+        "pluie",
+        "soleil",
+        "joindre",
+        "métier"
+      ],
+      "tested": "0 hits"
+    }
+  },
+  "classic7": [
+    17,
+    37,
+    116,
+    151,
+    158,
+    165,
+    244
+  ],
+  "pools_near": {
+    "17": [
+      "énergie",
+      "échelle",
+      "source"
+    ],
+    "37": [
+      "énergie",
+      "libre",
+      "travail",
+      "chaleur",
+      "utile"
+    ],
+    "116": [
+      "source",
+      "énergie",
+      "fossile",
+      "travail",
+      "manuel",
+      "physique",
+      "central"
+    ],
+    "151": [
+      "exemple",
+      "bilan",
+      "actif"
+    ],
+    "158": [
+      "chose",
+      "indice",
+      "baguette",
+      "travail",
+      "acheter",
+      "source"
+    ],
+    "165": [
+      "pluie",
+      "soleil",
+      "utile",
+      "système",
+      "monnaie"
+    ],
+    "244": [
+      "appuyer",
+      "image",
+      "joindre",
+      "métier"
+    ]
+  },
+  "pools_inside": {
+    "17": [
+      "échelle",
+      "énergie"
+    ],
+    "37": [
+      "énergie",
+      "libre"
+    ],
+    "116": [
+      "source",
+      "énergie",
+      "fossile",
+      "travail",
+      "manuel",
+      "physique"
+    ],
+    "151": [
+      "bilan"
+    ],
+    "158": [
+      "indice",
+      "baguette",
+      "travail",
+      "acheter",
+      "source"
+    ],
+    "165": [
+      "pluie",
+      "soleil"
+    ],
+    "244": [
+      "joindre",
+      "métier"
+    ]
+  },
+  "pools_ica": {
+    "17": [
+      "échelle",
+      "énergie",
+      "source"
+    ],
+    "37": [
+      "énergie",
+      "libre"
+    ],
+    "116": [
+      "source",
+      "énergie",
+      "fossile",
+      "travail",
+      "manuel",
+      "physique",
+      "central"
+    ],
+    "151": [
+      "bilan",
+      "actif"
+    ],
+    "158": [
+      "indice",
+      "baguette",
+      "travail",
+      "acheter",
+      "source"
+    ],
+    "165": [
+      "pluie",
+      "soleil",
+      "utile",
+      "système",
+      "monnaie"
+    ],
+    "244": [
+      "joindre",
+      "métier"
+    ]
+  },
+  "pools_full": {
+    "17": [
+      "échelle",
+      "énergie",
+      "source",
+      "économie",
+      "chapitre",
+      "monnaie",
+      "mesure",
+      "optique",
+      "richesse",
+      "figure"
+    ],
+    "37": [
+      "énergie",
+      "libre",
+      "travail",
+      "chaleur",
+      "utile",
+      "mystère",
+      "esprit",
+      "grand",
+      "niveau",
+      "tangible",
+      "langage",
+      "physique",
+      "école",
+      "article",
+      "ouvrage",
+      "général",
+      "médecin",
+      "matière",
+      "nature",
+      "siècle",
+      "essence",
+      "hélium",
+      "figure"
+    ],
+    "116": [
+      "source",
+      "énergie",
+      "fossile",
+      "travail",
+      "manuel",
+      "physique",
+      "central",
+      "nature",
+      "vision",
+      "futur",
+      "argent",
+      "risque",
+      "miracle",
+      "ajuster",
+      "monnaie",
+      "mesure",
+      "assurer",
+      "exemple",
+      "système",
+      "service",
+      "réserve",
+      "figure"
+    ],
+    "151": [
+      "bilan",
+      "exemple",
+      "actif",
+      "acheter",
+      "réaliser",
+      "bénéfice",
+      "désigner",
+      "service",
+      "futur",
+      "utile",
+      "horizon",
+      "temporel",
+      "lointain",
+      "trésor",
+      "public",
+      "langage",
+      "nombreux",
+      "monnaie",
+      "figure"
+    ],
+    "158": [
+      "indice",
+      "baguette",
+      "travail",
+      "acheter",
+      "source",
+      "chose",
+      "figure"
+    ],
+    "165": [
+      "pluie",
+      "soleil",
+      "utile",
+      "système",
+      "monnaie",
+      "énergie",
+      "travail",
+      "situer",
+      "opérer",
+      "fossile",
+      "bilan",
+      "carbone",
+      "actif",
+      "exemple",
+      "décider",
+      "logique",
+      "dicter",
+      "amateur",
+      "figure"
+    ],
+    "244": [
+      "joindre",
+      "métier",
+      "appuyer",
+      "image",
+      "groupe",
+      "prénom",
+      "motif",
+      "animal",
+      "angle",
+      "science",
+      "énergie",
+      "enseigne",
+      "système",
+      "prédire",
+      "semaine",
+      "océan",
+      "humain",
+      "nature",
+      "source",
+      "propre",
+      "rester",
+      "mémoire",
+      "futur",
+      "observer",
+      "figure"
+    ]
+  },
+  "launch_interiors": [
+    "5",
+    "17",
+    "37",
+    "74",
+    "116",
+    "151",
+    "154",
+    "158",
+    "165",
+    "244",
+    "backphoto",
+    "291"
+  ],
+  "F4": {
+    "definition": "classic 7; 266 yield comps (each pic 1..3, sum 12); pool=near-picture BIP39 (before+inside+caption+after), clue-10 named out, first-occurrence order; reading-order = order-preserving subsequences; cross-pic no-repeat",
+    "near": {
+      "exact_unique_reading": 25126398,
+      "raw_reading": 91668150,
+      "raw_any": 4752669600,
+      "phrases_x_103680": 2605104944640,
+      "phrases_x_34560": 868368314880
+    },
+    "inside_baseline": {
+      "exact_unique_reading": 2567,
+      "raw_reading": 17415,
+      "raw_any": 968160,
+      "phrases_x_103680": 266146560,
+      "phrases_x_34560": 88715520,
+      "phrases_joint_norepeat": 103971600,
+      "lists_disjoint_held": 13
+    },
+    "ica_variant": {
+      "note": "inside+caption+after (no sentence-before)",
+      "exact_unique_reading": 360510,
+      "raw_reading": 1652175,
+      "phrases_x_103680": 37377676800,
+      "phrases_x_34560": 12459225600
+    }
+  },
+  "F5": {
+    "n_interiors": 12,
+    "n_rosters_C_12_7": 792,
+    "rule": "each 7-roster in launch order; same near-picture F4 yield rule",
+    "n_rosters_all_pools_nonempty": 120,
+    "lists_total_upper_mixed": 15315821676,
+    "lists_exact_sum_small_rosters": 4197752,
+    "n_rosters_counted_as_raw_upper": 110,
+    "classic7_exact": 25126398,
+    "phrases_classic_x_103680": 2605104944640,
+    "phrases_total_mixed_x_103680": 1587944391367680,
+    "phrases_total_mixed_x_34560": 529314797122560,
+    "samples": [
+      {
+        "roster": [
+          "17",
+          "37",
+          "116",
+          "151",
+          "158",
+          "165",
+          "244"
+        ],
+        "nlists": 25126398,
+        "raw": 91668150,
+        "sizes": [
+          3,
+          5,
+          7,
+          3,
+          6,
+          5,
+          4
+        ],
+        "exact": true
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "154",
+          "158"
+        ],
+        "nlists": 7143570,
+        "raw": 7143570,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          4,
+          6
+        ],
+        "exact": false
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "154",
+          "165"
+        ],
+        "nlists": 345835,
+        "raw": 4624900,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          4,
+          5
+        ],
+        "exact": true
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "154",
+          "244"
+        ],
+        "nlists": 317096,
+        "raw": 2797060,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          4,
+          4
+        ],
+        "exact": true
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "154",
+          "291"
+        ],
+        "nlists": 20041560,
+        "raw": 20041560,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          4,
+          9
+        ],
+        "exact": false
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "158",
+          "165"
+        ],
+        "nlists": 11522700,
+        "raw": 11522700,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          6,
+          5
+        ],
+        "exact": false
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "158",
+          "244"
+        ],
+        "nlists": 7143570,
+        "raw": 7143570,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          6,
+          4
+        ],
+        "exact": false
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "158",
+          "291"
+        ],
+        "nlists": 47123370,
+        "raw": 47123370,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          6,
+          9
+        ],
+        "exact": false
+      },
+      {
+        "roster": [
+          "17",
+          "37",
+          "74",
+          "116",
+          "151",
+          "165",
+          "244"
+        ],
+        "nlists": 442282,
+        "raw": 4624900,
+        "sizes": [
+          3,
+          5,
+          1,
+          7,
+          3,
+          5,
+          4
+        ],
+        "exact": true
+      }
+    ],
+    "note": "Rosters with raw reading product >5e6 contribute their RAW product to lists_total (upper bound), not exact unique. Classic 7 uses exact 25126398."
+  },
+  "F6": {
+    "definition": "Practical core = ICA yield sequences on classic 7 (inside+caption+after), covering inside+outside without sentence-before bloat; plus named F1/F2/F3 if missing. Optional add-ons documented, not in core count.",
+    "n_lists_core": 360510,
+    "phrases_x_103680": 37377676800,
+    "phrases_x_34560": 12459225600,
+    "runtime_nogate_7k_hours": 1483.2,
+    "runtime_nogate_7k_days": 61.8,
+    "runtime_gated_1M_hours": 10.4,
+    "alt_smaller_inside_only": {
+      "n": 2567,
+      "nogate_hours": 10.56,
+      "gated_min": 4.4
+    },
+    "risks_covered": [
+      "yield 266",
+      "inside+outside (caption/after)",
+      "cross-pic no-repeat",
+      "clue-10 named",
+      "classic roster"
+    ],
+    "risks_left": [
+      "full sentence-before near (F4 25.1M)",
+      "other rosters F5",
+      "wordless meaning",
+      "lemma slips",
+      "full-page uncapped",
+      "any-order within pic",
+      "print vs ebook",
+      "clue-9 / always-open"
+    ]
+  },
+  "judgment_calls": [
+    "F4 outside = figure-block before+caption+after (near), not whole-page BIP39 (full-page raw reading ~2e15).",
+    "Reading order = before→inside→caption→after; picks are order-preserving subsequences.",
+    "Clue-10 applied as named three out; exact-558 NFC match already drops pure plurals.",
+    "F5 n=12 interiors = launch 13 minus cover; p5/backphoto have empty near pools so every roster containing them yields 0 under F4.",
+    "F6 core = ICA not full near, so gated ~10.4h at 1e6/s; full F4 near ~25M lists is analysis-sized not run-sized."
+  ]
+}
