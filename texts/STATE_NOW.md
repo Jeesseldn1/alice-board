@@ -417,5 +417,5 @@ These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools alr
 - Analysis only (no solver). Doc: `hypotheses/F4_F5_F6.md`; generator `analysis/f4_f5_f6/`.
 - Multipliers: raw 181,440; no-repeat **103,680** (accepter-only historical 34,560).
 - F4 (classic7, near pool, 266 yields, reading order): **25,126,398** unique 1–12 lists; ×103,680 ≈ 2.61e12 phrases. Inside-only 2,567; ICA 360,510.
-- F5: C(12,7)=792 rosters; 120 with nonempty near pools; classic exact = F4 near. Full exact sum over all large rosters not expanded.
+- F5: C(12,7)=792 rosters; 120 with nonempty near pools; exact total 5,706,582,436 lists (×103,680 ≈ 5.92e+14); loose-12 rosters 0.
 - F6 core = ICA 360,510 lists → 37.4B phrases @103,680 → ~10.4 h gated @1e6/s (~62 d nogate @7k/s). Held sets unchanged.
