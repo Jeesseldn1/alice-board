@@ -1,0 +1,6 @@
+f4_inside Termux pack. Extract in ~ so you get:
+  ~/f6_packs/f4_inside/  ~/f6_packs/common/ (stream_run.py, enumerate_lists.py, f4_lists.py, held.py, run_box.sh)
+  ~/analysis/...  ~/everand/text/p0{17,37,116,151,158,165,244}.txt
+  ~/book_bip39_exact_558.tsv  ~/wordlists/  ~/bip39/wordlist/french.txt
+Requires separately: ~/hunt.py (with solvefile) and ~/fastsolve (or fastsolve.c).
+No passwords, seeds, or FOUND_SECRET in this archive.

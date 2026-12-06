@@ -1,0 +1,11 @@
+# F4 inside-only — box command (do NOT run until user says go)
+cd /workspace/noizat-hunt && \
+python3 f6_packs/common/stream_run.py f4_inside \
+  --pack-dir f6_packs/f4_inside \
+  --expected-lists 1834 \
+  --shard-lists 100 \
+  --path "m/84'/0'/0'/0/0" --gap 1 \
+  ${HUNTPW:+--password-file "$HOME/.huntpw"}
+
+# Optional gate-only throughput probe (no address derivation):
+#   ... --gate-only --max-shards 1 --force-restart

@@ -9,6 +9,7 @@ export PYTHONUNBUFFERED=1
 EXPECTED=0
 case "$VARIANT" in
   f6_core_slip) EXPECTED=1721990 ;;
+  f4_inside) EXPECTED=1834 ;;
   f6_plus_evidence) EXPECTED=9225285 ;;
   f6_plusplus) EXPECTED=33513561 ;;
   f6_hail_mary) EXPECTED=106533028 ;;

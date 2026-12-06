@@ -192,8 +192,9 @@ def main():
         state["matched"] = state.get("matched", False) or matched
         state["last_rate"] = int(rate)
         progress_path.write_text(json.dumps(state, indent=1))
-        print("\r%s %d lists | shard %d | %d combos @ %.0f/s | hits %d   " % (
-            label_prefix, state["done_lists"], shard_i, ncombo, rate, state["hits"]), end="", flush=True)
+        pct = (" (%.2f%%)" % (100.0 * state["done_lists"] / args.expected_lists)) if (args.variant.startswith("f4_") and args.expected_lists) else ""
+        print("\r%s %d lists%s | shard %d | %d combos @ %.0f/s | hits %d   " % (
+            label_prefix, state["done_lists"], pct, shard_i, ncombo, rate, state["hits"]), end="", flush=True)
         lists_in_shard = []
         combos_in_shard = []
         return matched

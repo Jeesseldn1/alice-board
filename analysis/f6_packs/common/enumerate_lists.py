@@ -26,6 +26,8 @@ VARIANTS = {
     "f6_plus_evidence": ("F6P", "plus_evidence", 3, True),
     "f6_plusplus": ("F6PP", "plusplus", 1, False),
     "f6_hail_mary": ("F6HM", "hail_mary", 3, False),
+    # F4 yield sequence (see f4_lists.py): kind "f4" is not used by iter_packed_lists
+    "f4_inside": ("F4I", "f4", 3, False),
 }
 
 def _set_hedge(noguess: bool):
@@ -83,6 +85,10 @@ def packed_to_words(packed: int):
     return [f6p.WNAME[i] for i in ids]
 
 def iter_word_lists(variant: str):
+    if variant.startswith("f4_"):
+        from f4_lists import iter_f4
+        yield from iter_f4(variant)
+        return
     for packed in iter_packed_lists(variant):
         yield packed_to_words(packed)
 
