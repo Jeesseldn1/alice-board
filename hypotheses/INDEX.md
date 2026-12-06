@@ -85,3 +85,6 @@ Three location-constrained candidate lists for words 1–12, none the classic lo
 - Closed (looked at, nothing found): 1
 
 Also in the source file: "Adopted from others" (22-24 = open/always/win; word 17 = accepter via Creuse 23; clue 10 as standing rule; Computah W1 prefix; reverse picture order). See `source_USER_HYPOTHESES.md`.
+
+| F6v | [F6 variants (four packs)](F6_variants.md) | user | 2026-12-06 | Built / not run | - |
+| HM | [Hail Mary updated (F6 full union)](HAIL_MARY.md) | user | 2026-12-06 | Open / long-shot | - |

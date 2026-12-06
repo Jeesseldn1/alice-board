@@ -1,0 +1,101 @@
+# F6 Core + one slip — one complete Termux paste (run ONLY after user says go)
+# Standing rules: unpack into ~ beside hunt.py (never run from Downloads);
+# force the good ~/hunt.py (solvefile); one in-place progress counter; skip-already-logged resume;
+# do not hide hunt.py / stream_run errors.
+
+f6c_run() {
+  set -e
+  cd "$HOME" || return 1
+  termux-wake-lock 2>/dev/null || true
+
+  # 1) move/unpack pack from Downloads into ~
+  local f
+  f=$(ls -t "$HOME"/storage/downloads/f6_core_slip*.tar.gz \
+           "$HOME"/storage/shared/Download/f6_core_slip*.tar.gz \
+           "$HOME"/downloads/f6_core_slip*.tar.gz 2>/dev/null | head -1)
+  if [ -n "$f" ]; then
+    echo "pack: $f"
+    { mv -f "$f" "$HOME/f6_core_slip.tar.gz" 2>/dev/null || cp -f "$f" "$HOME/f6_core_slip.tar.gz"; } \
+      || { echo "ERROR: cannot copy pack into ~"; return 1; }
+    tar xzf "$HOME/f6_core_slip.tar.gz" -C "$HOME" \
+      || { echo "ERROR: untar failed"; return 1; }
+  fi
+  [ -d "$HOME/f6_packs/f6_core_slip" ] || [ -d "$HOME/f6_core_slip" ] \
+    || { echo "ERROR: f6_core_slip pack not found under ~. Put f6_core_slip.tar.gz in Downloads and paste again."; return 1; }
+
+  # Prefer layout f6_packs/... (as built); allow flat f6_core_slip/ too
+  local PACK COMMON ROOT
+  if [ -d "$HOME/f6_packs/f6_core_slip" ]; then
+    PACK="$HOME/f6_packs/f6_core_slip"
+    COMMON="$HOME/f6_packs/common"
+    ROOT="$HOME"
+  else
+    PACK="$HOME/f6_core_slip"
+    COMMON="$PACK/../common"
+    ROOT="$HOME"
+  fi
+  [ -f "$COMMON/stream_run.py" ] || { echo "ERROR: missing $COMMON/stream_run.py"; return 1; }
+
+  # 2) force the good ~/hunt.py (the copy with solvefile; not ~/downloads/hunt.py)
+  local c good=""
+  for c in "$HOME/hunt.py" $(find "$HOME" -maxdepth 3 -name hunt.py -not -path "$HOME/hunt.py" 2>/dev/null); do
+    if [ -f "$c" ] && python3 "$c" solvefile -h >/dev/null 2>&1; then good="$c"; break; fi
+  done
+  [ -n "$good" ] || { echo "ERROR: no hunt.py with solvefile found under ~"; return 1; }
+  if [ "$good" != "$HOME/hunt.py" ]; then
+    cp -f "$good" "$HOME/hunt.py" || { echo "ERROR: cannot copy good hunt.py to ~"; return 1; }
+    echo "hunt.py forced from $good"
+  fi
+  # Need hunt.py + wordlists + fastsolve next to where stream_run imports from.
+  # stream_run expects ROOT = parent of f6_packs (= $HOME if pack lives at ~/f6_packs).
+  mkdir -p "$HOME/wordlists"
+  if [ ! -f "$HOME/wordlists/french.txt" ]; then
+    local w
+    w=$(find "$HOME" -maxdepth 4 -path '*/wordlists/french.txt' 2>/dev/null | head -1)
+    [ -n "$w" ] || { echo "ERROR: wordlists/french.txt not found"; return 1; }
+    cp -f "$(dirname "$w")/"*.txt "$HOME/wordlists/" || return 1
+  fi
+  if [ ! -x "$HOME/fastsolve" ]; then
+    local fs
+    fs=$(find "$HOME" -maxdepth 4 -type f -name fastsolve 2>/dev/null | head -1)
+    if [ -n "$fs" ]; then cp -f "$fs" "$HOME/fastsolve" && chmod +x "$HOME/fastsolve"
+    elif [ -f "$HOME/fastsolve.c" ]; then cc -O3 -pthread -o "$HOME/fastsolve" "$HOME/fastsolve.c" || return 1
+    else echo "ERROR: fastsolve binary/source not found"; return 1; fi
+  fi
+
+  local PWARG=()
+  if [ -f "$HOME/.huntpw" ]; then PWARG=(--password-file "$HOME/.huntpw"); fi
+
+  # smoke: import + enumerate 1 list (no search)
+  python3 - << PY || { echo "ERROR: enumerator smoke failed"; return 1; }
+import sys
+sys.path.insert(0, "$COMMON")
+sys.path.insert(0, "$HOME")
+from enumerate_lists import iter_word_lists
+print("smoke", next(iter_word_lists("f6_core_slip")))
+PY
+
+  touch "$HOME/.f6c_start"
+  export PYTHONUNBUFFERED=1
+  # 3) run with resume (progress.json). Errors are NOT hidden.
+  python3 "$COMMON/stream_run.py" f6_core_slip \
+    --pack-dir "$PACK" \
+    --expected-lists 1721990 \
+    --shard-lists 400 \
+    --path "m/84'/0'/0'/0/0" --gap 1 \
+    "${PWARG[@]}" \
+    2> "$PACK/run.err" | tee "$PACK/run.out"
+  local rc=${PIPESTATUS[0]}
+  if [ $rc -ne 0 ]; then
+    echo "ERROR: stream_run exited $rc. Last stderr:"
+    tail -20 "$PACK/run.err" 2>/dev/null
+    echo "STOPPED. Fix, then paste again (it resumes)."
+    return 1
+  fi
+  if [ -f "$HOME/FOUND_SECRET.txt" ] && [ "$HOME/FOUND_SECRET.txt" -nt "$HOME/.f6c_start" ]; then
+    echo "HIT — FOUND_SECRET.txt updated (contents not printed)."
+    return 0
+  fi
+  echo "ALLDONE F6C (see $PACK/progress.json). No hit."
+}
+f6c_run

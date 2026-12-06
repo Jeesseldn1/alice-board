@@ -1,0 +1,11 @@
+# F6 Core + one slip — box command (do NOT run until user says go)
+cd /workspace/noizat-hunt && \
+python3 f6_packs/common/stream_run.py f6_core_slip \
+  --pack-dir f6_packs/f6_core_slip \
+  --expected-lists 1721990 \
+  --shard-lists 400 \
+  --path "m/84'/0'/0'/0/0" --gap 1 \
+  ${HUNTPW:+--password-file "$HOME/.huntpw"}
+
+# Optional gate-only throughput probe (no address derivation):
+#   ... --gate-only --max-shards 1 --force-restart
