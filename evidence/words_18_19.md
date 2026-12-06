@@ -2,9 +2,11 @@
 
 Added 5 Dec 2026 ~18:45 SGT (Asia/Singapore). Audit only: no solver, no derivation, no phrase. `clues/SETTLED.md` wins. Part of [words_15_24_audit.md](words_15_24_audit.md).
 
-> **User decision 6 Dec 2026 (02:39 SGT):** 18–19 pool raised to the full sommaire 7 (amour, bonheur, économie, progrès, science, énergie, monnaie) → **42** ordered pairs. Held 13–24 frame is now ×336. The 5-word text below is the earlier state.
+**Current held 13–24 (SETTLED, 6 Dec 2026):** 13–14 = 30 ordered pairs; 15–16 = vision/vitesse both orders (2); 17 = accepter (1); 18–19 = full sommaire 7 → 42 ordered pairs; 20–21 = 24 within-chapter ordered pairs; 22–24 = open always win (1). Raw product **×60,480**; after standing no-repeat prune **×34,560**. Always/open swap still untested.
 
-**Earlier held candidate set (not one pair):** any ordered pair from `{amour, bonheur, économie, progrès, science}` → **20** orientations. That is the « sommaire 5 » piece of the held ×160 expansion (`pick amour bonheur economie progres science` = P(5,2) = 20).
+> **User decision 6 Dec 2026 (02:39 SGT):** 18–19 pool raised to the full sommaire 7 (amour, bonheur, économie, progrès, science, énergie, monnaie) → **42** ordered pairs (current). Interim frame that day was ×336 (historical).
+
+**Earlier held candidate set (historical, pre-6 Dec ×160 state — not current):** any ordered pair from `{amour, bonheur, économie, progrès, science}` → **20** orientations. That was the « sommaire 5 » piece of the held ×160 expansion (`pick amour bonheur economie progres science` = P(5,2) = 20).
 
 ## Exact clues
 
@@ -23,7 +25,7 @@ English gloss: “The 18th and 19th words are in the table of contents.” Resta
 ## How the held expansion is generated
 
 - Full inventory of exact French BIP39 words that appear as **chapter / part titles in the sommaire** (Everand p2–p3; also `images_text/sommaire.txt`): **énergie, économie, monnaie, progrès, amour, bonheur, science** (7 words). Re-checked 5 Dec 2026 against `french.txt` and `book_bip39_exact_558.tsv`. Other TOC titles (bitcoin, inflation, entropie, information, religion, confiance, …) are **not** French BIP39 words.
-- Team trim (interpretive, not in the clue): drop énergie and monnaie because they are used as held 13–14 / 20–21 under a no-repeat reading → leftover **5** → `pick` 2 of 5 = **20** ordered pairs.
+- Team trim to 5 (interpretive; **historical ×160 only**, superseded 6 Dec): drop énergie and monnaie → leftover **5** → `pick` 2 of 5 = **20** ordered pairs. Current held keeps all 7 → **42**.
 - Order inside the sommaire is **not** required by the clue; the held frame tries every orientation.
 - Ranks (1-based French): amour 97, bonheur 261, économie 618, progrès 1555, science 1728. All **yes** in the 558 list (body text; none of these five is a picture word).
 
@@ -32,7 +34,7 @@ English gloss: “The 18th and 19th words are in the table of contents.” Resta
 - Slot location is explicit twice (clue 4 then clue 12).
 - The 7-word inventory is exhaustive for chapter-title BIP39 words in the Everand sommaire (p2: Partie I–II titles; p3: 17 Amour … 23 Science, plus earlier économie / monnaie / progrès / énergie).
 - Hunters report the sommaire did not change between editions (`locked_words_audit_2026-11-19.md`).
-- Q1-wide templates used the full 7 (`pick energie economie monnaie progres amour bonheur science` = 42 pairs); the held ×160 uses the trimmed 5.
+- Q1-wide templates already used the full 7 (`pick energie economie monnaie progres amour bonheur science` = 42 pairs). The historical held ×160 used the trimmed 5; **current held 18–19 is the full 42**.
 
 ## Concrete weaknesses
 

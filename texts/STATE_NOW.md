@@ -334,3 +334,74 @@ Usage 61.6%, reset 09:13 SGT, stop still 97%. No hunter reply to @MarseilleBTC (
 ## 4 Dec 2026 06:10 SGT — hourly 6h-run check (routine)
 Usage 62.3%, reset 09:13 SGT, stop still 97%. No hunter reply to @MarseilleBTC (9 impressions, reply_count 0). No mentions to @iwhhto. No new Richot or Lead files since the last check. NG4 still running (gap=5 Q1: 12 of 16 templates done, all 0 so far; about 13 minutes left). No FOUND_SECRET. LinkedIn sign-in form still waiting on the user. Next insurance (NG5) is queued to start when NG4 finishes: no-gate gap=5 on Q1INV (~3.79M) then SLIP1 held (~7.05M), about two hours, due to finish before the 9:10 stop. No new outreach (too few impressions, late evening in France).
 
+## 4 Dec 2026 07:13 SGT — hourly 6h-run check
+Usage 66.3%, reset 09:13 SGT, stop still 97%. No new mentions; @MarseilleBTC's earlier reply still has reply_count 0 and 8 impressions (our first reply is at 15 impressions). Thank-you draft still waiting on the user's OK. No new Richot or Lead files. Labbani LinkedIn invite already sent (Pending). NG4 finished 06:31 SGT: remaining Q1 gap-5 templates all 0, no hit. NG5 pass 1 (Q1INV gap 5) running, 250/900 at 07:10 SGT, all 0; ETA about 08:54 SGT. Pass 2 (SLIP1 held, ~7.05M, ~76 min) would end around 10:10, past the 9:10 stop, so it will not be started after pass 1. No new hunter DMs (midnight in France). GitHub push still waiting on the user signing in on the box.
+
+## 4 Dec 2026 08:15 SGT — hourly 6h-run check
+- NG5 (no-gate, Q1INV gap 5) process gone; last log 07:29 SGT at ~360/900 (385 log lines), all address_match false, no FOUND_SECRET. Stopped early, cause unknown. Not restarted (remaining ~540 would overrun 9:10 test stop).
+- Weekly usage 71.9%. Words 1-12 rework rank 1 on user hold (t929u).
+
+## 2026-12-04 08:28 SGT — R1 page-text #41 (user go t938u)
+Rank 1 from analysis/rework_1to12_2026-12-04.md: p37 prose in (chaleur, utile), A0 credits-IN pool N=18, C(18,12)=18,564 twelves. Hardened hunt.py (4bf71a53) --fast clue-9 gate. Pack: `r1_pagetext/`.
+- **R1_pagetext_held** (held 15–24 ×160): **2,970,240** combos, 0 hits, 0.5s C engine, address_match=false, no FOUND_SECRET. Complete 08:28:14 SGT.
+- **R1_pagetext_q1_*** (Q1-wide: som7 × 8 pairs for 20–21): 8/8 templates, **24,950,016** combos, 0 gate survivors, ~3s total, no FOUND_SECRET. Complete 08:28:27 SGT.
+Clears Rank 1 under the clue-9 gate for held + Q1-wide frames. Does not clear print-vs-ebook or clue-9 itself.
+
+## 2026-12-04 08:31 SGT — R2/R3/R4 (user go t939u)
+From analysis/rework_1to12_2026-12-04.md. Packs: `r2_soft/`, `r3_local/`, `r4_fem/`. Hardened hunt.py --fast for gate; python-nogate for full derivation (nogate_c binary missing libsecp256k1.so.2 this session). All complete, 0 hits, no FOUND_SECRET.
+- **Rank 2 print-soft belly** (48 twelves × held): gated **7,680** (R2_soft_held_gated, C engine 0.2s, 08:30:11 SGT) 0; no-gate **7,680** derived (R2_soft_held_nogate, 23.2s) 0. Finish ~08:30:57 SGT.
+- **Rank 3 USER local-within source kept** (4 lists × 160 = 640): no-gate full derivation all 0 — drop_metier, drop_joindre, credout_drop_metier, credout_drop_joindre. Finish ~08:30:59 SGT.
+- **Rank 4 fem-in mondial** (160): no-gate full derivation 0 (R4_fem_mondial_nogate). Finish 08:31:00 SGT.
+- 2026-12-04 08:34 SGT: nogate_c FIXED. Installed libsecp256k1-2 (0.5.0-2+b1); ldd resolves libsecp256k1.so.2. Validated: BIP84 official vector h160 c0cebcd6… matches; 50/50 random 24-word phrases match python derive. NG5 not restarted (needs user go).
+
+## 2026-12-04 08:45 SGT — daily review
+- SETTLED: hypotheses count fixed to #1–#51; alice-board full archive push (07:25 SGT, box signed in to GitHub) recorded. The 07:13 line "GitHub push still waiting" is superseded.
+- 2026-12-04 10:41 SGT: User found MarseilleBTC post 1804057304662225115 (21 Jun 2024) with a print-copy photo of the book's spine. Saved spine/marseille_shelf.jpg + spine_zoom.png. Spine reads title (small, blurry) + PIERRE NOIZAT; second yellow copy shows PIERRE N... on its cover/back. 843x946, too low-res to read any extra mark or word. Spine stays on the print-check list (cover/spine/back) as partly seen, nothing new legible.
+- 2026-12-04 10:46 SGT: SPINE SETTLED (user read it from the MarseilleBTC photo): only PIERRE NOIZAT + title + Konsensus star (publisher) logo. No extra word, number or mark. Back cover not yet seen.
+- 2026-12-04 10:49 SGT: BACK COVER SETTLED: user cross-checked paperback, Kindle and hardcover; all identical (A propos du livre / A propos de l'auteur / Konsensus Network star / barcode). Image spine/back_cover.jpg. Outside of book fully checked, nothing hidden.
+
+## 2026-12-05 18:38 SGT — next_frames 1–12 (user go t993u)
+
+Three frames from `hypotheses/next_frames.md` (commit 1a42209) plus Frame 1's credit-in alternate (source in slot 2). Held 15–24 expansion ×160 each (13–14 perm monnaie/pierre, 15–16 perm vision/vitesse, 17 accepter, 18–19 pick 2 of sommaire 5, 20–21 perm énergie/physique, 22–24 open always win). Pack: `nf_frames/`. No FOUND_SECRET on either pass. Complete 18:38:19 SGT.
+
+**Duplicate convention:** `hunt.py` does not drop a word that already appears in another slot. W1 already ran with physique (and énergie) in 1–12 and again in 20–21 / 13–14. Frame 1 and the slot-2 alternate follow that: held 20–21 stays `perm energie physique`, so all 160 phrases of those two templates contain physique twice (slot 7 and slot 20 or 21). Frames 2 and 3 have no overlap with 20–21.
+
+**Self-test (before the run):** `nogate_c_v2` and `nogate_batch_v2` both PASS the official BIP84 vector (index 0 prefix c0cebcd6, index 1 prefix 9c90f934).
+
+**(a) Gated** — hardened hunt.py (sha 4bf71a53) `--fast` clue-9 C engine, gap=1, path `m/84'/0'/0'/0/0`:
+
+- **NF_F1_w1sib_held_gated**: 160 combos, 0 gate survivors, 0 hits, C engine 0.2s (wall 0.34s), address_match=false.
+- **NF_F1alt_source2_held_gated**: 160, 0 gate survivors, 0 hits, 0.1s (wall 0.21s).
+- **NF_F2_rarity_held_gated**: 160, 0 gate survivors, 0 hits, 0.1s (wall 0.20s).
+- **NF_F3_two_per_pic_held_gated**: 160, 0 gate survivors, 0 hits, 0.1s (wall 0.23s).
+
+Total gated: **640** combos, 0 gate survivors, 0 hits.
+
+**(b) No-gate** — `nogate_batch_v2` (seed-reuse), gap=5, path `m/84'/0'/0'/0/0..4`, 0 derive failures, BATCHDONE 4, rc=0, no JOBFAIL, no FOUND file, wall 0.887s:
+
+- **NF_F1_w1sib_held_nogate**: 160 derived (800 addresses), MISS, 0.
+- **NF_F1alt_source2_held_nogate**: 160 derived (800 addresses), MISS, 0.
+- **NF_F2_rarity_held_nogate**: 160 derived (800 addresses), MISS, 0.
+- **NF_F3_two_per_pic_held_nogate**: 160 derived (800 addresses), MISS, 0.
+
+Total no-gate: **640** phrases fully derived, **3,200** addresses, 0 hits.
+
+These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools already swept under the clue-9 gate with this same held frame; the gated zeros are therefore expected if clue 9 is trusted. The no-gate pass is new for these exact 12s and is independent of clue 9. Does not clear print-vs-ebook pictures, a different 15–24 frame, or 22–24 always/open swap.
+
+## 2026-12-06 02:40 SGT — 18–19 pool raised to 7 (user t995u)
+- Held 18–19 = any ordered pair from the full sommaire 7 (42), not 5 (20). Held frame ×336. No run started.
+
+## 2026-12-06 03:05 SGT — 20–21 held set = 8 ordered pairs (user t998u)
+- énergie/physique, physique/source, monnaie/pièce, pièce/métal, both orders. Held 13–24 ×1344. Repo clues/SETTLED.md also fixed for 18–19 = 7. No run started.
+
+## 2026-12-06 03:24 SGT — 20–21 held = 24 ordered pairs (user t1000u)
+- First four BIP39 words of ch4 p34 and ch11 p108, within-chapter, both orders. Held 13–24 ×4032. No run started.
+
+## 2026-12-06 03:40 SGT — 13–14 held = 30 ordered pairs (user t1002u)
+- Front monnaie/pierre lead + all ordered pairs of back-cover once-only six. Held 13–24 ×60480. No run started.
+
+## 2026-12-06 11:19 SGT — no-repeat standing rule (user t1003u)
+- Standing: no BIP39 word twice in one 24-word phrase (NFC). Default prune in hunt.py + nogate pack builders; `--allow-repeats` restores old behaviour.
+- Held 13–24: raw ×60480 → **×34560** after prune (25,920 dropped). Main collisions: économie/monnaie/science (13–14∩18–19), monnaie (13–14∩20–21), monnaie/énergie (18–19∩20–21).
+- Against next_frames 1–12 (no internal repeats in any): F1 18720 (physique+source collide 20–21), F2 34560 (no overlap), F3 24816 (source). No solver run.
+- Evidence `words_13_14.md` / `words_15_24_audit.md` updated to ×34560. SETTLED (box + clues/) updated.

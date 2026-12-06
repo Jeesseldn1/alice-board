@@ -24,13 +24,13 @@ Last corrected 2026-12-06 11:19 SGT (no-repeat standing rule, t1003u).
 - Do **not** sort the 14 clues into original vs patch until the user asks.
 
 ## How we talk and decide
-- Code name **Alice**. Repo https://github.com/Jeesseldn1/alice-board stays **private**. User X is @iwhhto; not “another hunter.”
+- Code name **Alice**. Repo https://github.com/Jeesseldn1/alice-board made **public** by the user 4 Dec 2026 18:26 SGT (was private). Full archive (daily records from 12 Nov, tools, 51 hypotheses, run tables, plain-language article with charts, clues, photos; no secrets) pushed there 4 Dec ~07:25 SGT; box is signed in to GitHub as Jeesseldn1, so later updates push directly. User X is @iwhhto; not “another hunter.”
 - Partner is **@Computah**. Richot rejoined for recon on 3 Dec (user t817u: "push hard together with @Richot").
 - Plain prose. Full clue template only when the message ends with **T**.
 - Interpret French from the **original French**, not English translations.
 - User forgets easily: restate settled context briefly. User **hates** this bot forgetting settled facts.
 - User brings judgment and tries to think like Pierre. This bot brings precision. Push back when evidence disagrees; still give weight to the user’s instinct.
-- User hypotheses live in `USER_HYPOTHESES.md` (#1–#40 as of 1 Dec). A user reading is **not a lock** unless they lock it.
+- User hypotheses live in `USER_HYPOTHESES.md` (#1–#51 as of 4 Dec; #48–#51 are bot-proposed, not locks). A user reading is **not a lock** unless they lock it.
 
 ## Held frame (soft where marked)
 - 1–12 classic loose-12: `échelle libre fossile manuel bilan indice baguette acheter pluie soleil joindre métier` — **NEXT TO REWORK**. Almost every later-slot 0 sat on this prefix, so those zeros do not clear 15–24 if 1–12 is wrong.
@@ -59,3 +59,8 @@ Last corrected 2026-12-06 11:19 SGT (no-repeat standing rule, t1003u).
 
 - 2026-12-04 03:32 SGT: F3 overlap rerun (print7p_p06_t017, recheck_p05_t027, print7p_p06_t018) under hardened hunt.py --fast: all 0, no FOUND_SECRET. Combos 1.219B + 2.032B + 0.203B.
 - 2026-12-04 04:59 SGT: NG1 no-gate full derivation (w2021, Q5, Q4, Q1INV, Q1, SLIP1-held) ~16.63M phrases, 0 hits, no FOUND_SECRET. Independent of clue-9. Path m/84h/0h/0h/0/0 gap=1.
+- 2026-12-04 08:28 SGT: R1 page-text #41 (p37 chaleur/utile, N=18) held frame 2,970,240 --fast: 0 hits, no FOUND_SECRET. Q1-wide extension 24,950,016 also 0 (same go t938u).
+- 2026-12-04 08:31 SGT: R2 print-soft belly 7,680 gated + 7,680 no-gate derived: 0, no FOUND_SECRET (t939u). R3 local-within 640 no-gate: 0. R4 mondial 160 no-gate: 0.
+
+- Spine (print, 4 Dec 2026, from @MarseilleBTC photo 1804057304662225115): only author name, title and Konsensus star logo; nothing hidden. Back cover still unseen.
+- Back cover (4 Dec 2026): identical across paperback, Kindle and hardcover (user cross-checked); standard blurb, author bio, Konsensus Network logo, barcode; nothing hidden. Whole outside (cover, spine, back) is now checked.

@@ -6,7 +6,7 @@ Written 6 Dec 2026 ~03:20 SGT (Asia/Singapore), user t999u. **Analysis only: no 
 
 **Images opened this pass (Read on the files):** `photos/everand_pages/p002.jpg`, `p003.jpg`, `p019.jpg`, `p034.jpg`, `p048.jpg`, `p069.jpg`, `p072.jpg`, `p099.jpg`, `p102.jpg`, `p108.jpg`. Cross-check TOC: `photos/sample_pages/p002.jpg` (Kindle/Amazon reader). Print spine/back only: `spine/back_cover.jpg`, `spine/marseille_shelf.jpg` (no chapter-opening photos of the May 2024 print in the repo). OCR companions: `everand/text/pNNN.txt`. Membership: official `french.txt` (NFC) + `book_bip39_exact_558.tsv`.
 
-**Held state (SETTLED, updated 6 Dec 2026):** 15–16 vision/vitesse both orders; 17 accepter; 18–19 any ordered pair of the full sommaire 7 (42); 20–21 eight ordered pairs (ch4 + ch11). Held 13–24 frame ×1344 (= 2×2×1×42×8×1).
+**Held state (SETTLED, updated 6 Dec 2026 11:19 SGT):** 13–14 = 30 ordered pairs; 15–16 vision/vitesse both orders (2); 17 accepter (1); 18–19 any ordered pair of the full sommaire 7 (42); 20–21 = **24** within-chapter ordered pairs (ch4 first-4 + ch11 first-4); 22–24 open always win (1). Raw 13–24 **×60,480**; after no-repeat **×34,560**. (The ×1344 / 8-pair line below this audit’s writing is historical.)
 
 ---
 
@@ -69,7 +69,7 @@ Written 6 Dec 2026 ~03:20 SGT (Asia/Singapore), user t999u. **Analysis only: no 
 - **Risks:** May 2024 **print** sommaire still not in the photo set (only Everand + Kindle). Hunters claimed TOC stable; unverified against paper.
 - **Coverage:** full 7 already held. No missing TOC BIP39 word found this pass.
 
-### 20–21 — chapter openings (8 pairs)
+### 20–21 — chapter openings (8 pairs) *(historical interim; current held = 24 pairs)*
 
 - **Held 8 ordered pairs:** énergie/physique, physique/énergie, physique/source, source/physique, monnaie/pièce, pièce/monnaie, pièce/métal, métal/pièce.
 
