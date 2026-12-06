@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+progress.json
+searches.log
+blocks.bin
+FOUND_SECRET*
+run.out
+run.err
+bench*.log
