@@ -60,6 +60,7 @@ Last corrected 2026-12-06 12:07 SGT (17 hedge ×3; sommaire risk closed by user 
 - 2026-12-04 03:32 SGT: F3 overlap rerun (print7p_p06_t017, recheck_p05_t027, print7p_p06_t018) under hardened hunt.py --fast: all 0, no FOUND_SECRET. Combos 1.219B + 2.032B + 0.203B.
 - 2026-12-04 04:59 SGT: NG1 no-gate full derivation (w2021, Q5, Q4, Q1INV, Q1, SLIP1-held) ~16.63M phrases, 0 hits, no FOUND_SECRET. Independent of clue-9. Path m/84h/0h/0h/0/0 gap=1.
 - 2026-12-04 08:28 SGT: R1 page-text #41 (p37 chaleur/utile, N=18) held frame 2,970,240 --fast: 0 hits, no FOUND_SECRET. Q1-wide extension 24,950,016 also 0 (same go t938u).
+- 2026-12-06 ~15:38 SGT: F4 inside-only (yield sequence, 7 classic pictures, words inside the picture only) × held 13–24 (103,680, no-repeat): all 1,834 lists / 76,397,040 phrases run on the phone (Termux, stream_run, path m/84h/0h/0h/0/0 gap=1, ~148k/s, 716.6 s): **0 hits**, no FOUND_SECRET. Subset of F6 Core (box run in progress).
 - 2026-12-04 08:31 SGT: R2 print-soft belly 7,680 gated + 7,680 no-gate derived: 0, no FOUND_SECRET (t939u). R3 local-within 640 no-gate: 0. R4 mondial 160 no-gate: 0.
 
 - Spine (print, 4 Dec 2026, from @MarseilleBTC photo 1804057304662225115): only author name, title and Konsensus star logo; nothing hidden. Back cover still unseen.
