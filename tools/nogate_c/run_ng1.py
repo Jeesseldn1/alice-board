@@ -5,7 +5,7 @@ ROOT = "/workspace/noizat-hunt"
 sys.path.insert(0, ROOT)
 sys.path.insert(0, os.path.join(ROOT, "nogate_c"))
 import hunt as H
-from nogate_c_lib import pack_blocks, count_total, ENG, WORDS, H160, WIN
+from nogate_c_lib import pack_blocks, count_total, prepare_blocks, ENG, WORDS, H160, WIN
 
 LOG = os.path.join(ROOT, "searches.log")
 FOUND = os.path.join(ROOT, "FOUND_SECRET.txt")
@@ -73,7 +73,7 @@ def run_template(path, label, done):
         raise SystemExit("bad final in %s" % path)
     if any(b[2] == "seq" and b[3] is None for b in blocks):
         raise SystemExit("seq in %s" % path)
-    total = count_total(blocks)
+    blocks, total = prepare_blocks(blocks, L)
     blob, _ = pack_blocks(blocks)
     return run_packed(label, blob, total)
 

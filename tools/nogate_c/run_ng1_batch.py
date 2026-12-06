@@ -5,7 +5,7 @@ ROOT = "/workspace/noizat-hunt"
 sys.path.insert(0, ROOT)
 sys.path.insert(0, ROOT + "/nogate_c")
 import hunt as H
-from nogate_c_lib import pack_blocks, count_total, WORDS, H160, WIN
+from nogate_c_lib import pack_blocks, count_total, prepare_blocks, WORDS, H160, WIN
 
 FOUND = os.path.join(ROOT, "FOUND_SECRET.txt")
 LOG = os.path.join(ROOT, "searches.log")
@@ -54,7 +54,9 @@ with open(ROOT + "/packs/q1inv/manifest.tsv") as fh:
             continue
         path = ROOT + "/packs/q1inv/tpl/%s.txt" % name
         blocks, final = H.parse_template(L, path, None)
-        total = count_total(blocks)
+        # Archived q1inv expected totals are raw (pre no-repeat). Pack with allow_repeats
+        # so resume manifests stay valid; new hunts use prepare_blocks default (no repeats).
+        blocks, total = prepare_blocks(blocks, L, allow_repeats=True)
         if total != int(exp):
             log_prog("ERROR total mismatch %s %s vs %s" % (name, total, exp))
             raise SystemExit(1)
@@ -110,7 +112,7 @@ for f in sorted(glob.glob(ROOT + "/q1204/q1/*.txt")):
         log_prog("SKIP %s" % label)
         continue
     blocks, _ = H.parse_template(L, f, None)
-    total = count_total(blocks)
+    blocks, total = prepare_blocks(blocks, L)
     blob, _ = pack_blocks(blocks)
     binf = os.path.join(ROOT, "nogate_c", "tmp_q1.bin")
     open(binf, "wb").write(blob)

@@ -45,13 +45,16 @@ Lead monnaie/pierre both orders (front). Plus every ordered pair from the 6 back
 | 29 | théorie | pierre | back cover |
 | 30 | théorie | science | back cover |
 
-Held 13–24 frame: 30 × 2 (15–16) × 1 (17) × 42 (18–19) × 24 (20–21) × 1 (22–24) = **60,480** per 1–12 list.
+Held 13–24 raw product: 30 × 2 (15–16) × 1 (17) × 42 (18–19) × 24 (20–21) × 1 (22–24) = **60,480** per 1–12 list.
+
+**Update 6 Dec 2026 (11:19 SGT, t1003u):** standing no-repeat rule — no BIP39 word twice in one phrase (NFC). After pruning cross-slot repeats the held 13–24 frame is **×34,560** (25,920 dropped). Main collisions: économie, monnaie, science (13–14∩18–19); monnaie (13–14∩20–21); monnaie, énergie (18–19∩20–21).
 
 ## Residual risks
 - « la couverture » most naturally means the front; the back is usually « quatrième de couverture ». Back is a hedge.
 - Clue 10 says « dans les images »; the back is running text plus a wordless author photo.
 - énergie (front cover) is not in the set: it repeats across pictures and is used in 20–21. Not re-added here.
 - Front+back read as one wrap: monnaie and pierre then repeat and would drop under a repeat ban (survivors économie, passion, science, théorie), all still inside this set.
+- If Pierre intended a cross-slot repeat (économie/monnaie/science/énergie), the standing no-repeat rule wrongly drops those 25,920 phrases.
 
 ## Earlier runs
 recon31/recon32 (23 Nov) and Q4 (4 Dec, science/théorie/économie only, gated and no-gate) — all 0, on older frames. passion never tested before.

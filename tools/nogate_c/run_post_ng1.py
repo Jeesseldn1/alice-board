@@ -4,7 +4,7 @@ ROOT="/workspace/noizat-hunt"
 sys.path.insert(0, ROOT)
 sys.path.insert(0, ROOT+"/nogate_c")
 import hunt as H
-from nogate_c_lib import pack_blocks, count_total, WORDS, H160, WIN
+from nogate_c_lib import pack_blocks, count_total, prepare_blocks, WORDS, H160, WIN
 FOUND=os.path.join(ROOT,"FOUND_SECRET.txt")
 LOG=os.path.join(ROOT,"searches.log")
 PROG=os.path.join(ROOT,"nogate_c/ng1_progress.txt")
@@ -49,7 +49,7 @@ log_prog("resout_gated ALLDONE")
 def run_ng(path, label, gap=1):
     L=H.Lists()
     blocks,_=H.parse_template(L,path,None)
-    total=count_total(blocks)
+    blocks, total = prepare_blocks(blocks, L)
     blob,_=pack_blocks(blocks)
     binf=os.path.join(ROOT,"nogate_c","tmp_post.bin")
     open(binf,"wb").write(blob)

@@ -74,6 +74,107 @@ def fold_index(words):
     return d
 
 
+
+def nfc(s):
+    return unicodedata.normalize("NFC", s)
+
+
+def opt_surface_words(L, p0, opt):
+    """NFC surface form of each index in opt for 1-based positions starting at p0.
+    Positions 1-21 use the French list word; 22-23 use English (as written in the template)."""
+    out = []
+    for j, idx in enumerate(opt):
+        pos = p0 + j
+        out.append(nfc(L.fr[idx] if pos <= 21 else L.en[idx]))
+    return out
+
+
+def raw_combination_count(blocks):
+    """Independent product of block option counts (old behaviour, allows repeats)."""
+    t = 1
+    for p0, p1, kind, opts, contribs in blocks:
+        if kind == "seq" and opts is None:
+            raise ValueError("streamed seq: count with seq_count separately")
+        t *= len(opts)
+    return t
+
+
+def norepeat_combination_count(blocks, L):
+    """Count assignments where no NFC surface word repeats across positions 1-23."""
+    blocks = sorted(blocks, key=lambda b: b[0])
+    n = [0]
+
+    def rec(i, used):
+        if i == len(blocks):
+            n[0] += 1
+            return
+        p0, p1, kind, opts, contribs = blocks[i]
+        if kind == "seq" and opts is None:
+            raise ValueError("streamed seq not supported with no-repeat prune")
+        for opt in opts:
+            ws = opt_surface_words(L, p0, opt)
+            if len(ws) != len(set(ws)):
+                continue
+            if used & set(ws):
+                continue
+            rec(i + 1, used | set(ws))
+
+    rec(0, set())
+    return n[0]
+
+
+def apply_norepeat(blocks, L):
+    """Rebuild blocks so the search product cannot produce a repeated NFC word.
+
+    Fixed (single-option) blocks stay as-is and seed the used set. All multi-option
+    blocks are replaced by one synthetic block whose contrib list is exactly the
+    jointly pruned combinations (OR of their contribs). Prunes while building — no
+    post-filter of a full cartesian product kept in memory beyond the recursive walk.
+    Returns (new_blocks, n_valid). If a fixed block already repeats, n_valid is 0.
+    """
+    blocks = sorted(blocks, key=lambda b: b[0])
+    fixed, variable = [], []
+    used = set()
+    for b in blocks:
+        p0, p1, kind, opts, contribs = b
+        if kind == "seq" and opts is None:
+            raise ValueError("streamed seq not supported with no-repeat prune")
+        if len(opts) == 1:
+            ws = opt_surface_words(L, p0, opts[0])
+            if len(ws) != len(set(ws)) or used & set(ws):
+                return blocks, 0
+            used |= set(ws)
+            fixed.append(b)
+        else:
+            variable.append(b)
+
+    if not variable:
+        return blocks, 1
+
+    valid_contribs = []
+
+    def rec(i, used_now, acc):
+        if i == len(variable):
+            valid_contribs.append(acc)
+            return
+        p0, p1, kind, opts, contribs = variable[i]
+        for opt, c in zip(opts, contribs):
+            ws = opt_surface_words(L, p0, opt)
+            if len(ws) != len(set(ws)):
+                continue
+            if used_now & set(ws):
+                continue
+            rec(i + 1, used_now | set(ws), acc | c)
+
+    rec(0, used, 0)
+    # Synthetic block: positions marker unused by search (contribs alone matter).
+    # Cover the first variable span for template bookkeeping displays.
+    p0 = variable[0][0]
+    p1 = variable[-1][1]
+    dummy_opts = [tuple() for _ in valid_contribs]  # length match only
+    synth = (p0, p1, "norepeat", dummy_opts, valid_contribs)
+    return fixed + [synth], len(valid_contribs)
+
 class Lists:
     def __init__(self):
         self.en = load("english")
@@ -1069,8 +1170,25 @@ def cmd_solvefile(a):
         else:
             others *= len(opts)
             print("  positions %2d-%-2d %-8s %d option(s)" % (p0, p1, kind, len(opts)))
-    total = others * n_seq
-    print("total combinations: %d\n" % total)
+    raw_total = others * n_seq
+    allow_repeats = getattr(a, "allow_repeats", False)
+    if lazy and not allow_repeats:
+        sys.exit("no-repeat prune does not support streamed seq yet; use --allow-repeats or shrink the seq")
+    if allow_repeats:
+        total = raw_total
+        print("total combinations: %d  (repeats allowed)\n" % total)
+    else:
+        total = norepeat_combination_count(blocks, L) if not lazy else raw_total
+        print("total combinations: %d  (no-repeat; raw product would be %d)\n" % (total, raw_total))
+        blocks, n_pruned = apply_norepeat(blocks, L)
+        if n_pruned != total:
+            sys.exit("internal no-repeat count mismatch: walk=%d prune=%d" % (total, n_pruned))
+        if total == 0:
+            print("no combinations left after no-repeat prune")
+            if a.dry_run:
+                return []
+            log_search(a, 0, 0, "none", 0, False)
+            return []
     if a.dump_options:
         with open(a.dump_options, "w") as f:
             json.dump([{"positions": [p0, p1], "kind": kind,
@@ -1262,6 +1380,8 @@ def main():
     p.add_argument("--print-secret", action="store_true", help="print the winning phrase (default: only save to FOUND_SECRET.txt)")
     p.add_argument("--dry-run", action="store_true", help="only show the block table and total, do not search")
     p.add_argument("--dump-options", help="write every block's expanded options to this JSON file (for testing)")
+    p.add_argument("--allow-repeats", action="store_true",
+                   help="allow the same BIP39 word in more than one slot (old behaviour). Default: no repeats (NFC surface form)")
     p.set_defaults(fn=cmd_solvefile)
 
     sp.add_parser("searches", help="list all completed solvefile searches").set_defaults(fn=cmd_searches)

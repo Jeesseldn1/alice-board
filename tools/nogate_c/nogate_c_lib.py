@@ -14,6 +14,14 @@ WORDS = os.path.join(HERE, "english.txt")
 H160 = "38924d398c5c2c2b22b08d626aa8244c7519ef32"  # prize
 WIN = 2010
 
+def prepare_blocks(blocks, L, allow_repeats=False):
+    """Apply no-repeat prune (default) then return blocks ready to pack."""
+    if allow_repeats:
+        return blocks, H.raw_combination_count(blocks)
+    blocks2, n = H.apply_norepeat(blocks, L)
+    return blocks2, n
+
+
 def pack_blocks(blocks):
     base = 0
     lists = []
@@ -46,13 +54,15 @@ def pack_blocks(blocks):
         parts.extend(struct.pack("<4Q", *[((c << 3) >> (64 * k)) & mask for k in range(4)]) for c in lst)
     return b"".join(parts), lists
 
-def count_total(blocks):
-    t = 1
-    for p0, p1, kind, opts, contribs in blocks:
-        if kind == "seq" and opts is None:
-            raise SystemExit("nogate_c.py: streamed seq not supported")
-        t *= len(opts)
-    return t
+def count_total(blocks, L=None, allow_repeats=False):
+    if any(kind == "seq" and opts is None for p0, p1, kind, opts, contribs in blocks):
+        raise SystemExit("nogate_c.py: streamed seq not supported")
+    if allow_repeats or L is None:
+        t = 1
+        for p0, p1, kind, opts, contribs in blocks:
+            t *= len(opts)
+        return t
+    return H.norepeat_combination_count(blocks, L)
 
 def main():
     ap = argparse.ArgumentParser()
@@ -61,6 +71,8 @@ def main():
     ap.add_argument("--gap", type=int, default=1)
     ap.add_argument("--target", default=H.TARGET)
     ap.add_argument("--found", default=os.path.join(ROOT, "FOUND_SECRET.txt"))
+    ap.add_argument("--allow-repeats", action="store_true",
+                    help="allow the same BIP39 word in more than one slot (old behaviour)")
     a = ap.parse_args()
     if a.target != H.TARGET:
         sys.exit("nogate_c currently hardcodes prize h160; refuse alternate --target")
@@ -77,7 +89,9 @@ def main():
     if any(b[2] == "seq" and b[3] is None for b in blocks):
         sys.exit("streamed seq not supported")
 
-    total = count_total(blocks)
+    blocks, total = prepare_blocks(blocks, L, allow_repeats=a.allow_repeats)
+    if total == 0:
+        sys.exit("no combinations left after no-repeat prune")
     blob, lists = pack_blocks(blocks)
     product = 1
     for lst in lists:
