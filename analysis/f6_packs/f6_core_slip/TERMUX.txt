@@ -4,7 +4,6 @@
 # do not hide hunt.py / stream_run errors.
 
 f6c_run() {
-  set -e
   cd "$HOME" || return 1
   termux-wake-lock 2>/dev/null || true
 

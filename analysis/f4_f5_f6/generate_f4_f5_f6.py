@@ -10,9 +10,16 @@ nf = lambda s: unicodedata.normalize("NFC", s)
 fold = lambda s: "".join(c for c in unicodedata.normalize("NFD", s.lower()) if unicodedata.category(c) != "Mn")
 
 def load_fr():
-    p = ROOT / "audit_kernel/.venv/lib/python3.13/site-packages/bip_utils/bip/bip39/wordlist/french.txt"
-    if not p.exists():
-        p = next(ROOT.glob("**/bip39/wordlist/french.txt"))
+    candidates = [
+        ROOT / "wordlists" / "french.txt",
+        ROOT / "bip39" / "wordlist" / "french.txt",
+        ROOT / "audit_kernel/.venv/lib/python3.13/site-packages/bip_utils/bip/bip39/wordlist/french.txt",
+    ]
+    p = next((c for c in candidates if c.exists()), None)
+    if p is None:
+        p = next(ROOT.glob("**/bip39/wordlist/french.txt"), None)
+    if p is None:
+        raise FileNotFoundError("French BIP39 wordlist not found under %s" % ROOT)
     return [nf(w.strip()) for w in p.read_text(encoding="utf8").splitlines() if w.strip()]
 
 FR = load_fr()

@@ -1,0 +1,6 @@
+f6_core_slip Termux pack (built on box as f6_packs/f6_core_slip.tar.gz; not always committed).
+Extract in ~ so you get:
+  ~/f6_packs/...  ~/analysis/...  ~/everand/text/p0{17,37,116,151,158,165,244}.txt
+  ~/book_bip39_exact_558.tsv  ~/wordlists/  ~/bip39/wordlist/french.txt
+Requires separately: ~/hunt.py (with solvefile) and ~/fastsolve (or fastsolve.c).
+No passwords, seeds, or FOUND_SECRET in the archive.
