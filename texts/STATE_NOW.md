@@ -419,3 +419,4 @@ These lists sit inside the N=16 (Frames 1, 1-alt, 3) or N=23 (Frame 2) pools alr
 - F4 (classic7, near pool, 266 yields, reading order): **25,126,398** unique 1–12 lists; ×103,680 ≈ 2.61e12 phrases. Inside-only 2,567; ICA 360,510.
 - F5: C(12,7)=792 rosters; 120 with nonempty near pools; exact total 5,706,582,436 lists (×103,680 ≈ 5.92e+14); loose-12 rosters 0.
 - F6 core = ICA 360,510 lists → 37.4B phrases @103,680 → ~10.4 h gated @1e6/s (~62 d nogate @7k/s). Held sets unchanged.
+- 6 Dec 2026 F6+ (counting only): F6 core is **319,205 distinct** ordered lists (360,510 was the parse count; F4 near 24,488,328 distinct, inside 1,834). F6+ main (swap one wordless p5/p74/p154 for one classic + ≤1 lemma slip) = **106,533,028** lists (3.27e12 exact joint; ×103,680 = 1.10e13; 127.8 d gated @1e6/s). No-GUESS version 9,225,285. Doc: `hypotheses/F6_plus.md`; generator `analysis/f6_plus/`. Held sets unchanged.

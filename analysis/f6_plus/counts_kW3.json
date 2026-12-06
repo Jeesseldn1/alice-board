@@ -1,0 +1,156 @@
+{
+ "hedge": {
+  "5": [
+   [
+    "énergie",
+    "PAGE"
+   ],
+   [
+    "monnaie",
+    "PAGE"
+   ],
+   [
+    "étoile",
+    "GUESS"
+   ],
+   [
+    "astre",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "GUESS"
+   ],
+   [
+    "label",
+    "GUESS"
+   ]
+  ],
+  "74": [
+   [
+    "énergie",
+    "ADJ"
+   ],
+   [
+    "cercle",
+    "GUESS"
+   ],
+   [
+    "harmonie",
+    "GUESS"
+   ],
+   [
+    "polaire",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "PAGE"
+   ]
+  ],
+  "154": [
+   [
+    "chiffre",
+    "GUESS"
+   ],
+   [
+    "papier",
+    "GUESS"
+   ],
+   [
+    "argent",
+    "GUESS"
+   ],
+   [
+    "monnaie",
+    "ADJ"
+   ]
+  ]
+ },
+ "slips": [
+  [
+   17,
+   "mondiale",
+   "mondial"
+  ],
+  [
+   116,
+   "future",
+   "futur"
+  ],
+  [
+   244,
+   "Achats",
+   "achat"
+  ],
+  [
+   244,
+   "passions",
+   "passion"
+  ]
+ ],
+ "slips_excluded_clue10": [
+  [
+   151,
+   "millions",
+   "million"
+  ],
+  [
+   158,
+   "minutes",
+   "minute"
+  ],
+  [
+   244,
+   "Opinions",
+   "opinion"
+  ]
+ ],
+ "kmax_wordless": 3,
+ "components_sequential_new": {
+  "core": {
+   "raw": 360510,
+   "new": 319205,
+   "newJ": 319205,
+   "sumJ": 9975958704,
+   "secs": 0.6,
+   "union_after": 319205
+  },
+  "swap": {
+   "raw": 30413521,
+   "new": 25340146,
+   "newJ": 25340146,
+   "sumJ": 801529090128,
+   "secs": 29.1,
+   "union_after": 25659351
+  },
+  "slip": {
+   "raw": 3029720,
+   "new": 1402785,
+   "newJ": 1402785,
+   "sumJ": 41897136240,
+   "secs": 2.4,
+   "union_after": 27062136
+  },
+  "swap_slip": {
+   "raw": 199977646,
+   "new": 79470892,
+   "newJ": 79470892,
+   "sumJ": 2413724365488,
+   "secs": 437.1,
+   "union_after": 106533028
+  }
+ },
+ "union_total": 106533028,
+ "union_lists_with_13_24_completion": 106533028,
+ "union_joint_phrases_exact": 3267126550560,
+ "union_phrases_naive_x103680": 11045344343040,
+ "attach_alt": {
+  "raw": 78692828,
+  "new": 58073460,
+  "newJ": 58073460,
+  "sumJ": 1918307837088,
+  "secs": 107.2,
+  "union_after": 58392665
+ }
+}

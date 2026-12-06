@@ -1,0 +1,148 @@
+{
+ "hedge": {
+  "5": [
+   [
+    "énergie",
+    "PAGE"
+   ],
+   [
+    "monnaie",
+    "PAGE"
+   ],
+   [
+    "étoile",
+    "GUESS"
+   ],
+   [
+    "astre",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "GUESS"
+   ],
+   [
+    "label",
+    "GUESS"
+   ]
+  ],
+  "74": [
+   [
+    "énergie",
+    "ADJ"
+   ],
+   [
+    "cercle",
+    "GUESS"
+   ],
+   [
+    "harmonie",
+    "GUESS"
+   ],
+   [
+    "polaire",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "PAGE"
+   ]
+  ],
+  "154": [
+   [
+    "chiffre",
+    "GUESS"
+   ],
+   [
+    "papier",
+    "GUESS"
+   ],
+   [
+    "argent",
+    "GUESS"
+   ],
+   [
+    "monnaie",
+    "ADJ"
+   ]
+  ]
+ },
+ "slips": [
+  [
+   17,
+   "mondiale",
+   "mondial"
+  ],
+  [
+   116,
+   "future",
+   "futur"
+  ],
+  [
+   244,
+   "Achats",
+   "achat"
+  ],
+  [
+   244,
+   "passions",
+   "passion"
+  ]
+ ],
+ "slips_excluded_clue10": [
+  [
+   151,
+   "millions",
+   "million"
+  ],
+  [
+   158,
+   "minutes",
+   "minute"
+  ],
+  [
+   244,
+   "Opinions",
+   "opinion"
+  ]
+ ],
+ "kmax_wordless": 1,
+ "components_sequential_new": {
+  "core": {
+   "raw": 360510,
+   "new": 319205,
+   "newJ": 319205,
+   "sumJ": 9975958704,
+   "secs": 0.6,
+   "union_after": 319205
+  },
+  "swap": {
+   "raw": 8051657,
+   "new": 6593183,
+   "newJ": 6593183,
+   "sumJ": 207353393136,
+   "secs": 6.8,
+   "union_after": 6912388
+  },
+  "slip": {
+   "raw": 3029720,
+   "new": 1402785,
+   "newJ": 1402785,
+   "sumJ": 41897136240,
+   "secs": 2.2,
+   "union_after": 8315173
+  },
+  "swap_slip": {
+   "raw": 58429049,
+   "new": 25198388,
+   "newJ": 25198388,
+   "sumJ": 766688761872,
+   "secs": 43.0,
+   "union_after": 33513561
+  }
+ },
+ "union_total": 33513561,
+ "union_lists_with_13_24_completion": 33513561,
+ "union_joint_phrases_exact": 1025915249952,
+ "union_phrases_naive_x103680": 3474686004480
+}

@@ -1,0 +1,156 @@
+{
+ "hedge": {
+  "5": [
+   [
+    "énergie",
+    "PAGE"
+   ],
+   [
+    "monnaie",
+    "PAGE"
+   ],
+   [
+    "étoile",
+    "GUESS"
+   ],
+   [
+    "astre",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "GUESS"
+   ],
+   [
+    "label",
+    "GUESS"
+   ]
+  ],
+  "74": [
+   [
+    "énergie",
+    "ADJ"
+   ],
+   [
+    "cercle",
+    "GUESS"
+   ],
+   [
+    "harmonie",
+    "GUESS"
+   ],
+   [
+    "polaire",
+    "GUESS"
+   ],
+   [
+    "symbole",
+    "PAGE"
+   ]
+  ],
+  "154": [
+   [
+    "chiffre",
+    "GUESS"
+   ],
+   [
+    "papier",
+    "GUESS"
+   ],
+   [
+    "argent",
+    "GUESS"
+   ],
+   [
+    "monnaie",
+    "ADJ"
+   ]
+  ]
+ },
+ "slips": [
+  [
+   17,
+   "mondiale",
+   "mondial"
+  ],
+  [
+   116,
+   "future",
+   "futur"
+  ],
+  [
+   244,
+   "Achats",
+   "achat"
+  ],
+  [
+   244,
+   "passions",
+   "passion"
+  ]
+ ],
+ "slips_excluded_clue10": [
+  [
+   151,
+   "millions",
+   "million"
+  ],
+  [
+   158,
+   "minutes",
+   "minute"
+  ],
+  [
+   244,
+   "Opinions",
+   "opinion"
+  ]
+ ],
+ "kmax_wordless": 3,
+ "components_sequential_new": {
+  "core": {
+   "raw": 360510,
+   "new": 319205,
+   "newJ": 319205,
+   "sumJ": 9975958704,
+   "secs": 0.6,
+   "union_after": 319205
+  },
+  "swap": {
+   "raw": 1902683,
+   "new": 1527808,
+   "newJ": 1527808,
+   "sumJ": 37367278272,
+   "secs": 1.6,
+   "union_after": 1847013
+  },
+  "slip": {
+   "raw": 3029720,
+   "new": 1402785,
+   "newJ": 1402785,
+   "sumJ": 41897136240,
+   "secs": 2.5,
+   "union_after": 3249798
+  },
+  "swap_slip": {
+   "raw": 14095742,
+   "new": 5975487,
+   "newJ": 5975487,
+   "sumJ": 138781016352,
+   "secs": 9.6,
+   "union_after": 9225285
+  }
+ },
+ "union_total": 9225285,
+ "union_lists_with_13_24_completion": 9225285,
+ "union_joint_phrases_exact": 228021389568,
+ "union_phrases_naive_x103680": 956477548800,
+ "attach_alt": {
+  "raw": 13849553,
+  "new": 4198057,
+  "newJ": 4198057,
+  "sumJ": 113560638336,
+  "secs": 9.7,
+  "union_after": 4517262
+ }
+}
