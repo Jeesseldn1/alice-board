@@ -45,6 +45,14 @@ f4i_run() {
     cp -f "$good" "$HOME/hunt.py" || { echo "ERROR: cannot copy good hunt.py to ~"; return 1; }
     echo "hunt.py forced from $good"
   fi
+  # 2b) upgrade ~/hunt.py if it lacks gate_staff (pack ships hunt_new.py; old copy kept as backup)
+  if ! grep -q "^def gate_staff(" "$HOME/hunt.py"; then
+    [ -f "$HOME/hunt_new.py" ] || { echo "ERROR: ~/hunt.py is too old (no gate_staff) and hunt_new.py is missing from the pack"; return 1; }
+    cp -f "$HOME/hunt.py" "$HOME/hunt.py.old_$(date +%Y%m%d_%H%M%S)" || { echo "ERROR: cannot back up old hunt.py"; return 1; }
+    cp -f "$HOME/hunt_new.py" "$HOME/hunt.py" || { echo "ERROR: cannot install hunt_new.py"; return 1; }
+    python3 "$HOME/hunt.py" solvefile -h >/dev/null 2>&1 || { echo "ERROR: upgraded hunt.py has no solvefile"; return 1; }
+    echo "hunt.py upgraded (old copy backed up)"
+  fi
   # Need hunt.py + wordlists + fastsolve next to where stream_run imports from.
   # stream_run expects ROOT = parent of f6_packs (= $HOME if pack lives at ~/f6_packs).
   mkdir -p "$HOME/wordlists"
